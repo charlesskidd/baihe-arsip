@@ -57,7 +57,7 @@ const CSS = `
 .fb-rank{flex:none;min-width:26px;height:26px;border-radius:8px;background:var(--roseBg);color:var(--accent);font-size:12.5px;font-weight:900;display:flex;align-items:center;justify-content:center;padding:0 5px;margin-top:2px}
 .fb-book{flex:none;width:38px;height:50px;border-radius:5px 9px 9px 5px;display:flex;align-items:center;justify-content:center;color:#ffffff;font-weight:900;font-size:17px;box-shadow:inset 4px 0 0 rgba(0,0,0,0.14)}
 .fb-h{flex:1;min-width:0}
-.fb-t{margin:0;font-size:16.5px;font-weight:800;line-height:1.3;color:var(--title);overflow-wrap:anywhere}
+.fb-t{margin:0;font-size:16.5px;font-weight:800;line-height:1.3;color:var(--title);word-break:normal;overflow-wrap:break-word}
 .fb-o{margin-top:2px;font-size:12.5px;color:var(--muted);line-height:1.4;overflow-wrap:anywhere}
 .fb-pages{flex:none;align-self:flex-start;font-size:12.5px;font-weight:900;color:#ffffff;background:#0f7a70;border-radius:999px;padding:5px 10px;white-space:nowrap;line-height:1.3}
 .fb-pages.none{color:var(--muted);background:var(--soft);border:1px solid var(--line);font-weight:700}
@@ -92,13 +92,12 @@ button.fb-tag.boost{border-style:solid;border-color:#b0446f;color:#ffffff;backgr
 .fb-cardactions{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
 .fb-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid #0f7a70;background:#0f7a70;color:#ffffff;font:inherit;font-size:13px;font-weight:800;border-radius:12px;padding:9px 12px;text-decoration:none;cursor:pointer;min-height:38px}
 .fb-btn.alt{background:transparent;border-color:var(--accent);color:var(--accent)}
-.fb-btn.alt.done{background:var(--tealBg, #e5f7f4);border-color:#0f7a70;color:#0f7a70}
 .fb-empty{padding:22px 14px;text-align:center;color:var(--muted);font-size:14.5px;border:1px dashed var(--toolB);border-radius:16px;margin-top:8px;line-height:1.5}
 .fb-more{display:flex;justify-content:center;margin:14px 0 4px}
 .fb-morebtn{border:0;background:#b0446f;color:#ffffff;font:inherit;font-size:14px;font-weight:800;border-radius:14px;padding:12px 18px;cursor:pointer}
 .fb-note{margin:10px 2px 0;font-size:12.5px;line-height:1.5;color:var(--muted)}
 .fb-foot{margin-top:22px;text-align:center;font-size:12.5px;color:var(--foot)}
-`;
+\n.fb-why .fb-pct{display:inline-flex;flex-direction:row;align-items:center;gap:4px;margin-right:6px;vertical-align:middle}\n.fb-why .fb-pct b{font-size:11.5px;padding:2px 8px}\n`;
 let TAGS = [];
 let SHELVES = [];
 let STATUSES = [];
@@ -150,63 +149,6 @@ function urlKey(raw) {
 function looksLikeUrl(q) {
   const s = (q || "").trim();
   return /52shuku/i.test(s) || /^https?:\/\//i.test(s) || /^[\w-]+_\d+(\.html?)?$/i.test(s) || /^[\w\/.-]+\.html?$/i.test(s);
-}
-function fallbackCopy(text) {
-  try {
-    const ta = document.createElement("textarea");
-    ta.value = text;
-    ta.setAttribute("readonly", "");
-    ta.style.position = "fixed";
-    ta.style.top = "0";
-    ta.style.left = "0";
-    ta.style.width = "2em";
-    ta.style.height = "2em";
-    ta.style.padding = "0";
-    ta.style.border = "none";
-    ta.style.outline = "none";
-    ta.style.boxShadow = "none";
-    ta.style.background = "transparent";
-    ta.style.opacity = "0";
-    ta.style.fontSize = "16px";
-    document.body.appendChild(ta);
-    ta.focus();
-    ta.select();
-    ta.setSelectionRange(0, ta.value.length);
-    let ok = false;
-    try {
-      ok = document.execCommand("copy");
-    } catch (_e) {
-      ok = false;
-    }
-    document.body.removeChild(ta);
-    return ok;
-  } catch (_e) {
-    return false;
-  }
-}
-function CopyLinkButton({ url }) {
-  const [copied, setCopied] = useState(false);
-  const showCopied = () => {
-    setCopied(true);
-    window.setTimeout(() => setCopied(false), 2e3);
-  };
-  const onCopy = () => {
-    const fallbackOk = fallbackCopy(url);
-    const clip = typeof navigator !== "undefined" ? navigator.clipboard : void 0;
-    if (clip && typeof clip.writeText === "function") {
-      clip.writeText(url).then(() => showCopied()).catch(() => {
-        if (fallbackOk || fallbackCopy(url)) showCopied();
-      });
-      if (fallbackOk) showCopied();
-    } else if (fallbackOk) {
-      showCopied();
-    }
-  };
-  return jsxDEV("button", { type: "button", className: "fb-btn alt" + (copied ? " done" : ""), onClick: onCopy, "aria-label": copied ? "Tautan tersalin" : "Salin tautan", title: url, children: copied ? "\u2713 Tersalin" : "Salin Tautan" }, void 0, false, {
-    fileName: "source.canvas.tsx",
-    lineNumber: 344,
-    columnNumber: 11
-  }, this);
 }
 function hostLabel(u) {
   if (u.indexOf("52shuku.net") >= 0) return "Baca di 52shuku \u2197";
@@ -970,7 +912,7 @@ function LoadedApp() {
               lineNumber: 596,
               columnNumber: 17
             }, this),
-            jsxDEV("span", { className: src.len ? "fb-pages" : "fb-pages none", children: src.len ? fmt(src.len) + " hlm" : "hlm ?" }, void 0, false, {
+            jsxDEV("span", { className: src.len ? "fb-pages" : "fb-pages none", children: src.len ? fmt(src.len) + " halaman" : "Halaman ?" }, void 0, false, {
               fileName: "source.canvas.tsx",
               lineNumber: 600,
               columnNumber: 17
@@ -1033,12 +975,11 @@ function LoadedApp() {
             lineNumber: 615,
             columnNumber: 15
           }, this),
-          src.u ? jsxDEV("div", { className: "fb-cardactions", children: [jsxDEV("a", { className: "fb-btn", href: src.u, target: "_blank", rel: "noopener noreferrer", children: hostLabel(src.u) }, void 0, false, {
+          src.u ? jsxDEV("div", { className: "fb-cardactions", children: jsxDEV("a", { className: "fb-btn", href: src.u, target: "_blank", rel: "noopener noreferrer", children: hostLabel(src.u) }, void 0, false, {
             fileName: "source.canvas.tsx",
             lineNumber: 618,
             columnNumber: 19
-          }, this), jsxDEV(CopyLinkButton, { url: src.u }, void 0, false, {
-          }, this)] }, void 0, true, {
+          }, this) }, void 0, false, {
             fileName: "source.canvas.tsx",
             lineNumber: 617,
             columnNumber: 17
@@ -1104,6 +1045,13 @@ function LoadedApp() {
                 lineNumber: 638,
                 columnNumber: 23
               }, this),
+              jsxDEV("span", { className: b.len ? "fb-pages" : "fb-pages none", children: b.len ? fmt(b.len) + " halaman" : "Halaman ?" }, void 0, false)
+            ] }, void 0, true, {
+              fileName: "source.canvas.tsx",
+              lineNumber: 635,
+              columnNumber: 21
+            }, this),
+            jsxDEV("div", { className: "fb-why", children: [
               jsxDEV("div", { className: "fb-pct", children: [
                 jsxDEV("b", { children: [
                   h.pct,
@@ -1122,13 +1070,7 @@ function LoadedApp() {
                 fileName: "source.canvas.tsx",
                 lineNumber: 642,
                 columnNumber: 23
-              }, this)
-            ] }, void 0, true, {
-              fileName: "source.canvas.tsx",
-              lineNumber: 635,
-              columnNumber: 21
-            }, this),
-            jsxDEV("div", { className: "fb-why", children: [
+              }, this), 
               why.length ? jsxDEV("span", { children: [
                 jsxDEV("b", { children: "Sama di:" }, void 0, false, {
                   fileName: "source.canvas.tsx",
@@ -1183,7 +1125,7 @@ function LoadedApp() {
                 lineNumber: 649,
                 columnNumber: 52
               }, this),
-              b.len ? " \xB7 " + fmt(b.len) + " halaman" : ""
+              ""
             ] }, void 0, true, {
               fileName: "source.canvas.tsx",
               lineNumber: 649,
@@ -1218,8 +1160,6 @@ function LoadedApp() {
                 fileName: "source.canvas.tsx",
                 lineNumber: 659,
                 columnNumber: 30
-              }, this) : null,
-              b.u ? jsxDEV(CopyLinkButton, { url: b.u }, void 0, false, {
               }, this) : null,
               jsxDEV("button", { type: "button", className: "fb-btn alt", onClick: () => {
                 choose(b);

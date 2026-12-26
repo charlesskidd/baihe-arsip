@@ -31,7 +31,7 @@
   var lastQuery = null;
   var translatedFrom = "";
   var showAllCollection = false;
-  var limit = 20;
+  var limit = 60;
   var renderToken = 0;
 
   function normText(s) {
@@ -52,6 +52,7 @@
     var at = low.indexOf("52shuku.net/");
     if (at >= 0) s = s.slice(at + "52shuku.net/".length);
     else if (/^gl\//i.test(s)) s = s;
+    else if (/^[a-z0-9]+(?:_\d+)?\.html?$/i.test(s)) s = "bare/" + s;
     else return "";
     s = s.replace(/^\/+|\/+$/g, "");
     s = s.replace(/\.html?$/i, "");
@@ -137,6 +138,18 @@
       if (slug) {
         hits = INDEX.bySlug.get(slug) || [];
         if (!hits.length) hits = INDEX.bySlugLow.get(slug.toLowerCase()) || [];
+        if (!hits.length && slug.indexOf("bare/") === 0) {
+          var tail = "/" + slug.slice(5).toLowerCase();
+          var seen = [];
+          INDEX.books.forEach(function (b) {
+            var ss = b._slugs || [];
+            for (var k = 0; k < ss.length; k++) {
+              var sl = String(ss[k]).toLowerCase();
+              if (sl === tail.slice(1) || sl.slice(-tail.length) === tail) { seen.push(b); break; }
+            }
+          });
+          hits = seen;
+        }
       }
       if (!hits.length) {
         var low = raw.toLowerCase();
@@ -148,7 +161,7 @@
       return { url: true, slug: slug, hits: hits.slice() };
     }
     var nq = normText(raw);
-    if (nq.length < 2) return { url: false, hits: [] };
+    if (nq.length < 1) return { url: false, hits: [] };
     var words = nq.split(/\s+/).filter(Boolean);
     var hits = [];
     INDEX.books.forEach(function (b) {
@@ -197,6 +210,20 @@
     return label;
   }
 
+  function pagePillLabel(info) {
+    var s = info == null ? "" : String(info);
+    var m = s.match(/(\d[\d.]*)\s*halaman/i);
+    if (m) return m[1] + " halaman";
+    m = s.match(/(\d[\d.]*)\s*(?:bab|chapters?)\b/i);
+    if (m) return m[1] + " bab";
+    m = s.match(/\bchapters?\s*\(\s*(\d[\d.]*)\s*\)/i);
+    if (m) return m[1] + " bab";
+    return "";
+  }
+  function infoWithoutLength(info) {
+    if (info == null || typeof info !== "string") return info;
+    return info.replace(/^\s*\d[\d.]*\s*halaman\s*(?:\u00B7\s*)?/i, "");
+  }
   function cardHtml(b, opts) {
     opts = opts || {};
     var shelves = b.sh.slice();
@@ -211,10 +238,11 @@
     var favBadge = b.fav ? '<span class="xs-badge">Favorit #' + esc(b.fav) + "</span>" : "";
     var hereBadge = here ? '<span class="xs-badge here">Ditemukan di rak ini</span>' : "";
     var read = b.u ? '<a class="xs-read" href="' + esc(b.u) + '" target="_blank" rel="noopener">Baca di 52shuku ↗</a>' : ((b.x && b.x[0]) ? '<a class="xs-read" href="' + esc(b.x[0]) + '" target="_blank" rel="noopener">Buka sumber ↗</a>' : "");
-    var meta = [b.g, b.info].filter(Boolean).join(" · ");
+    var pageLabel = pagePillLabel(b.info);
+    var meta = [b.g, infoWithoutLength(b.info)].filter(Boolean).join(" · ");
     return '<article class="xs-card" data-id="' + esc(b.id) + '">' +
       '<div class="xs-badges">' + favBadge + hereBadge + "</div>" +
-      '<h3 class="xs-title">' + esc(b.t) + "</h3>" +
+      '<div class="xs-top"><h3 class="xs-title">' + esc(b.t) + "</h3>" + (pageLabel ? '<span class="xs-pages">' + esc(pageLabel) + "</span>" : "") + "</div>" +
       (b.o ? '<div class="xs-orig">' + esc(origLine(b.o)) + "</div>" : "") +
       (b.a ? '<div class="xs-author">Penulis: <b>' + esc(b.a) + "</b></div>" : "") +
       (meta ? '<div class="xs-meta">' + esc(meta) + "</div>" : "") +
@@ -278,14 +306,14 @@
       }
       var more = ev.target.closest && ev.target.closest("[data-more]");
       if (more) {
-        limit += 30;
+        limit += 60;
         render(lastQuery, true);
         return;
       }
       var all = ev.target.closest && ev.target.closest("[data-all]");
       if (all) {
         showAllCollection = !showAllCollection;
-        limit = 20;
+        limit = 60;
         render(lastQuery, true);
       }
     };
@@ -300,7 +328,7 @@
   function render(q, keepLimit) {
     var token = ++renderToken;
     q = String(q || "");
-    if (!keepLimit) limit = 20;
+    if (!keepLimit) limit = 60;
     lastQuery = q;
     var trimmed = q.trim();
     ensurePanel();
@@ -330,7 +358,7 @@
           html += '<div class="xs-head"><h2>Novel Ditemukan di Koleksi</h2><span>' + res.hits.length + " novel</span></div>";
           if (res.url && res.hits.length === 1) html += '<p class="xs-note">Tautan dikenali sebagai halaman novel ini.</p>';
           html += res.hits.slice(0, limit).map(function (b) { return cardHtml(b, {}); }).join("");
-          if (res.hits.length > limit) html += '<button type="button" class="xs-more" data-more="1">Tampilkan lebih banyak</button>';
+          if (res.hits.length > limit) html += '<button type="button" class="xs-more" data-more="1">Muat lebih banyak (tersisa ' + (res.hits.length - limit) + ' novel)</button>';
           if (shelves.length) {
             html += '<div class="xs-head sub"><h2>Rak yang cocok</h2></div><div class="xs-pills">' + shelves.map(function (s) {
               return '<a class="xs-pill" href="' + esc(shelfHref(s.id)) + '">' + esc(s.name) + " →</a>";
@@ -345,7 +373,7 @@
           html += '<p class="xs-empty">' + (showAllCollection ? "Tidak ada novel yang cocok di seluruh koleksi." : "Tidak ditemukan di 5 Rak Favorit.") + "</p>";
         } else {
           html += favHits.slice(0, limit).map(function (b) { return cardHtml(b, { favOnlyShelves: !showAllCollection }); }).join("");
-          if (favHits.length > limit) html += '<button type="button" class="xs-more" data-more="1">Tampilkan lebih banyak</button>';
+          if (favHits.length > limit) html += '<button type="button" class="xs-more" data-more="1">Muat lebih banyak (tersisa ' + (favHits.length - limit) + ' novel)</button>';
         }
         html += '<button type="button" class="xs-toggle" data-all="1">' + (showAllCollection ? "Kembali ke pencarian Rak Favorit saja" : "Cari juga di seluruh Koleksi Baihe") + "</button>";
         setNativeHidden(true);
@@ -372,10 +400,10 @@
           if (shelfKind === "fav" && favOthers.length) title = "Ditemukan di rak lain (" + otherHits.length + " novel)";
           html += '<div class="xs-head"><h2>' + esc(title) + "</h2></div>";
           html += otherHits.slice(0, limit).map(function (b) { return cardHtml(b, { currentSi: si }); }).join("");
-          if (otherHits.length > limit) html += '<button type="button" class="xs-more" data-more="1">Tampilkan lebih banyak</button>';
+          if (otherHits.length > limit) html += '<button type="button" class="xs-more" data-more="1">Muat lebih banyak (tersisa ' + (otherHits.length - limit) + ' novel)</button>';
         } else if (!(all.url && hereHits.length) && hits.length && hereHits.length === hits.length) {
           html = "";
-        } else if (!hits.length && (all.url || normText(trimmed).length >= 2)) {
+        } else if (!hits.length && (all.url || normText(trimmed).length >= 1)) {
           html = '<div class="xs-head"><h2>Pencarian lintas rak</h2></div><p class="xs-empty">Tidak ditemukan di rak ini maupun rak lain.</p>';
         }
         setNativeHidden(false);
@@ -479,7 +507,10 @@
       ".xs-badges:empty{display:none}",
       ".xs-badge{font-size:11.5px;font-weight:800;border-radius:999px;padding:3px 9px;color:#b0446f;background:#fbeaf1}",
       ".xs-badge.here{color:#0f7f78;background:#e6f6f3}",
-      ".xs-title{margin:0;font-size:16.5px;line-height:1.3;font-weight:800;color:#5a2340;word-break:break-word}",
+      ".xs-top{display:flex;align-items:flex-start;gap:10px}",
+      ".xs-top .xs-title{flex:1;min-width:0;margin-top:0!important}",
+      ".xs-pages{flex:none;flex-shrink:0;align-self:flex-start;font-size:12.5px;font-weight:900;color:#ffffff;background:#0f7a70;border-radius:999px;padding:5px 10px;white-space:nowrap;line-height:1.3}",
+      ".xs-title{margin:0;font-size:16.5px;line-height:1.3;font-weight:800;color:#5a2340;word-break:normal;overflow-wrap:break-word}",
       ".xs-orig{margin-top:2px;font-size:12.5px;color:#5b6b73;line-height:1.4;word-break:break-word}",
       ".xs-author{margin-top:4px;font-size:13px;color:#4b5a63}",
       ".xs-author b{color:#1f2933}",

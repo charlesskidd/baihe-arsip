@@ -66,7 +66,7 @@ const CSS = `
 .fb-rank{flex:none;min-width:26px;height:26px;border-radius:8px;background:var(--roseBg);color:var(--accent);font-size:12.5px;font-weight:900;display:flex;align-items:center;justify-content:center;padding:0 5px;margin-top:2px}
 .fb-book{flex:none;width:38px;height:50px;border-radius:5px 9px 9px 5px;display:flex;align-items:center;justify-content:center;color:#ffffff;font-weight:900;font-size:17px;box-shadow:inset 4px 0 0 rgba(0,0,0,0.14)}
 .fb-h{flex:1;min-width:0}
-.fb-t{margin:0;font-size:16.5px;font-weight:800;line-height:1.3;color:var(--title);overflow-wrap:anywhere}
+.fb-t{margin:0;font-size:16.5px;font-weight:800;line-height:1.3;color:var(--title);word-break:normal;overflow-wrap:break-word}
 .fb-o{margin-top:2px;font-size:12.5px;color:var(--muted);line-height:1.4;overflow-wrap:anywhere}
 .fb-pages{flex:none;align-self:flex-start;font-size:12.5px;font-weight:900;color:#ffffff;background:#0f7a70;border-radius:999px;padding:5px 10px;white-space:nowrap;line-height:1.3}
 .fb-pages.none{color:var(--muted);background:var(--soft);border:1px solid var(--line);font-weight:700}
@@ -429,7 +429,7 @@ function NovelCard({ b, rank, sel, open, toggle }) {
         lineNumber: 368,
         columnNumber: 9
       }, this),
-      jsxDEV("span", { className: b.p ? "fb-pages" : "fb-pages none", children: b.p ? fmt(b.p) + " hlm" : "hlm ?" }, void 0, false, {
+      jsxDEV("span", { className: b.p ? "fb-pages" : "fb-pages none", children: b.p ? fmt(b.p) + " halaman" : "Halaman ?" }, void 0, false, {
         fileName: "source.canvas.tsx",
         lineNumber: 372,
         columnNumber: 9
@@ -459,7 +459,7 @@ function NovelCard({ b, rank, sel, open, toggle }) {
         lineNumber: 375,
         columnNumber: 38
       }, this),
-      b.p ? " \xB7 " + fmt(b.p) + " halaman" : ""
+      ""
     ] }, void 0, true, {
       fileName: "source.canvas.tsx",
       lineNumber: 375,
@@ -596,13 +596,13 @@ function LoadedApp() {
     }
     let cand = pool.filter((b) => !seen.current.has(b.i));
     let msg = "";
-    if (cand.length < Math.min(3, pool.length)) {
+    if (cand.length < Math.min(10, pool.length)) {
       for (const b of pool) seen.current.delete(b.i);
       cand = pool.filter((b) => current.indexOf(b.i) < 0);
-      if (cand.length < Math.min(3, pool.length)) cand = pool.slice();
+      if (cand.length < Math.min(10, pool.length)) cand = pool.slice();
       msg = "Semua novel yang cocok sudah pernah muncul, jadi acakan dimulai lagi dari awal.";
     }
-    const picks = pickRandom(cand, Math.min(3, cand.length));
+    const picks = pickRandom(cand, Math.min(10, cand.length));
     for (const b of picks) seen.current.add(b.i);
     const n = rollNo + 1;
     setRollNo(n);
@@ -636,12 +636,12 @@ function LoadedApp() {
         }, this),
         jsxDEV("p", { className: "fb-sub", children: [
           "Lagi bingung mau baca apa? Pilih latar, mood atau genre, dan panjang halaman, lalu tekan ",
-          jsxDEV("b", { children: "Acak 3 Rekomendasi" }, void 0, false, {
+          jsxDEV("b", { children: "Acak 10 Rekomendasi" }, void 0, false, {
             fileName: "source.canvas.tsx",
             lineNumber: 501,
             columnNumber: 122
           }, this),
-          " untuk mendapat 3 novel Baihe acak yang cocok dari ",
+          " untuk mendapat 10 novel Baihe acak yang cocok dari ",
           favOnly ? "koleksi Favorit Baihe Link" : "seluruh " + fmt(TOTAL) + " novel",
           ", lengkap dengan sinopsis panjang bahasa Indonesia."
         ] }, void 0, true, {
@@ -875,7 +875,7 @@ function LoadedApp() {
               lineNumber: 558,
               columnNumber: 15
             }, this),
-            rollNo ? "Acak 3 Lagi" : "Acak 3 Rekomendasi"
+            rollNo ? "Acak 10 Lagi" : "Acak 10 Rekomendasi"
           ] }, void 0, true, {
             fileName: "source.canvas.tsx",
             lineNumber: 557,
@@ -921,11 +921,13 @@ function LoadedApp() {
             lineNumber: 568,
             columnNumber: 50
           }, this),
-          " \xB7 3 rekomendasi dari ",
+          " \xB7 ",
+          current.length,
+          " rekomendasi dari ",
           jsxDEV("b", { children: selLabel }, void 0, false, {
             fileName: "source.canvas.tsx",
             lineNumber: 568,
-            columnNumber: 88
+            columnNumber: 103
           }, this)
         ] }, void 0, true, {
           fileName: "source.canvas.tsx",
@@ -951,7 +953,7 @@ function LoadedApp() {
         columnNumber: 13
       }, this) : jsxDEV("div", { className: "fb-empty", children: [
         "Belum ada acakan. Pilih mood, lalu tekan ",
-        jsxDEV("b", { children: "Acak 3 Rekomendasi" }, void 0, false, {
+        jsxDEV("b", { children: "Acak 10 Rekomendasi" }, void 0, false, {
           fileName: "source.canvas.tsx",
           lineNumber: 578,
           columnNumber: 80
