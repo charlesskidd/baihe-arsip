@@ -1,0 +1,1082 @@
+globalThis.__cursorCanvasSourceAnchors={"sourceFile":"source.canvas.tsx"};
+
+
+const HOME = "../index.html";
+const STORE = "";
+const MIRIP = "./f8938233-caee-4e71-9ae4-53e151af82b3.html";
+const COVERS = ["#c2557f", "#7c6bd6", "#0f8a7a", "#d4762a", "#4f6fd8", "#b0446f", "#2f8f5b", "#a8558f"];
+const PREVIEW_JSON = '{"v":1,"preview":true,"tags":["Modern","Romantis Manis","Cinta Sejati","Dunia Hiburan","Kuno / Kerajaan","ABO","Pasangan Serasi","Terlahir Kembali","Pasangan Lebih Muda","Horor & Supranatural","Bikin Puas","Saling Dominan","Kiamat","Pernikahan Kontrak","Tokoh Utama Seme","Masa Remaja","Kakak Perempuan Dewasa","Kiamat & Sci-Fi","Anak Kesayangan Langit","Aliran Tak Terbatas","Sudut pandang uke","Bertahan Hidup","Kemampuan Khusus"],"authors":["Ju\xE9 G\u0113 (\u7EDD\u6B4C)","L S\xEC X X\u012B Y (L\u6CD7X\u6C50Y)","Y\u0101o Y\u01D4 Zh\xE9 (\u592D\u4E0E\u6298)","M\xF9 Xu\u011B H\xE9ng (\u7A46\u96EA\u8861)","F\xE8ng \u0100 F\xE8ng (\u51E4\u963F\u51E4)","Y\xEC Xi\u01CEng B\xF9 D\xE0o (\u610F\u60F3\u4E0D\u5230)","Q\xEDn S\xEC (\u79E6\u5BFA)","W\u016B Zi Sh\xEC Gu\u01D0 (\u5DEB\u5B50\u662F\u9B3C)"],"genres":["Modern","Infinite Flow / Survival","Dunia Hiburan","Kiamat","ABO"],"statuses":["Tamat","Berlanjut","Dihentikan"],"shelves":[["ac29e7fc-30f7-4d90-b743-5aee33bcaf3b","Rak 4 \xB7 Baihe Infinite Flow & Misteri/Horor","rak"],["6535072f-a839-480a-9eb2-1a81f475f3e1","Rak 12 \xB7 Baihe Dunia Kiamat & Survival","rak"],["31633dd6-eaac-439b-88b1-3dfa1e80ee90","Rak 32 \xB7 Baihe Dunia Hiburan, Selebriti & Musik (Part 3)","rak"],["5ed1697a-5adb-41c3-a02f-3475addbf577","Rak 44 \xB7 Baihe Koleksi Pilihan 52shuku (Part 6)","rak"],["e565203f-30f4-44fb-b70a-603c67b3039a","Rak 79 \xB7 Baihe Romansa Modern dari 52shuku (Bagian 18)","rak"],["e6e19c6d-2f7b-47a4-8bcb-fbc99b590ca9","Rak 86 \xB7 Baihe Romansa Modern dari 52shuku (Bagian 25)","rak"],["dfb88fa8-4b98-4a4f-a790-84459d32759e","Rak 94 \xB7 Baihe Dunia Hiburan dari 52shuku (Bagian 6)","rak"],["1e823379-c876-408e-9af9-956bcade6db9","Rak 112 \xB7 Baihe Fantasi, Kultivasi, dan Dunia Lain dari 52shuku (Bagian 1)","rak"],["e6add9d7-9a91-4859-bd17-c4d7f5d2f798","Rak Favorit 01","fav"],["39b4fe9b-489a-4a27-98ec-994d287346e5","Baihe Terbaru Update","baru"]],"books":[["Lampu Latar [Terlahir Kembali]","\u9006\u5149[\u91CD\u751F] \xB7 N\xEC Gu\u0101ng [ Zh\xF2ng Sh\u0113ng ]",2,2,467,4352,6,0,[1,3,7,10,14,16],[[8,"Favorit #6"],[6,""]],"https://www.52shuku.net/gl/h1tT.html","n94-038",0,{}],["Memang Kenapa Kalau Aku Dingin di Kiamat? Siapa pun yang Mengganggu Istriku Harus Mati","\u672B\u4E16\u51B7\u8840\u600E\u4E48\u4E86\uFF1F\u60F9\u6211\u8001\u5A46\u90FD\u5F97\u6B7B \xB7 M\xF2 Sh\xEC L\u011Bng Xu\xE8 Z\u011Bn Me Le\uFF1F R\u011B W\u01D2 L\u01CEo P\xF3 D\u014Du D\xE9 S\u01D0",3,3,373,4098,7,0,[12,17,20,21,22],[[8,"Favorit #7"],[1,""]],"https://www.52shuku.net/gl/08_b/bkb9E.html","r15-28",0,{"alt":["Apa salahnya berdarah dingin di kiamat? Mengacaukan istri saya sudah mati"]}],["Infinite: Aku Punya Sosok Berbaju Merah","\u65E0\u9650\u4E4B\u6211\u6709\u7EA2\u8863gl \xB7 W\xFA Xi\xE0n Zh\u012B W\u01D2 Y\u01D2u H\xF3ng Y\u012B",1,1,277,5048,3,0,[9,17,19,21],[[8,"Favorit #3"],[0,""]],"https://www.52shuku.net/gl/h0Ll.html","r7-10-infinite-i-have-the-woman-in-red",0,{"alt":["Infinite: I Have the Woman in Red","Tanpa batas, saya punya Red Clothes"]}],["Masih Ada Cara Seperti Ini di Dunia Hiburan?","\u5A31\u4E50\u5708\u8FD8\u6709\u8FD9\u79CD\u64CD\u4F5C\uFF1F \xB7 Y\xFA L\xE8 Qu\u0101n H\xE1i Y\u01D2u Zh\xE8 Zh\u01D2ng C\u0101o Zu\xF2\uFF1F",4,2,151,8172,10,0,[0,3,4],[[8,"Favorit #10"],[2,""]],"https://www.52shuku.net/gl/19279.html","r35-085",0,{"alt":["Apakah benar-benar ada hal seperti itu di dunia hiburan?"]}],["Kelanjutan Jiwa yang Kembali","\u5F52\u9B42\u7EED \xB7 Gu\u012B H\xFAn X\xF9",0,0,202,11982,1,0,[0],[[8,"Favorit #1"],[3,""]],"https://www.52shuku.net/gl/6110.html","r47-012",0,{"alt":["Jiwa yang kembali terus berlanjut"]}],["Bermigrasi sebagai A untuk melarikan diri dari plot dan ditipu oleh tokoh utama wanita","\u7A7F\u6210\u6E23A\u9003\u907F\u5267\u60C5\u88AB\u5973\u4E3B\u5957\u8DEF\u4E86GL \xB7 Chu\u0101n Ch\xE9ng Zh\u0101 A T\xE1o B\xEC J\xF9 Q\xEDng B\xE8i N\u01DA Zh\u01D4 T\xE0o L\xF9 Le GL",5,4,140,911,12,0,[0,5,8,11,13,18],[[8,"Favorit #12"],[7,""],[9,""]],"https://www.52shuku.net/gl/19_b/bkg1p.html","n112-002",20261219973,{"alt":["Menjelma Jadi Alpha Brengsek untuk Menghindari Alur, Malah Dijebak Tokoh Utama"]}],["Apa pun yang aku inginkan","\u987A\u6211\u5FC3\u610F \xB7 Sh\xF9n W\u01D2 X\u012Bn Y\xEC",6,0,168,0,0,0,[0,1,2,6],[[4,""]],"https://www.52shuku.net/gl/b/bjKSF.html","n79-027",0,{}],["Pemandangan salju","\u96EA\u666F \xB7 Xu\u011B J\u01D0ng",7,0,20,0,0,0,[0,15],[[5,""]],"https://www.52shuku.net/gl/19928.html","n86-011",0,{}]],"syn":{"n94-038":"Sinopsis satu kalimat: Dunia melihatku tak berharga, tapi aku mekar seperti mawar Pengingat ramah: Novel ini dramatis, tolong jangan terlalu serius. Jika ada kekurangan logis, tolong diskusikan secara rasional. Jauhi troll! Atasan kelas atas yang menakjubkan d","r15-28":"[Seri Alam Ilahi Bagian 4 | Tokoh utama wanita ganda + perspektif bawah utama + kemampuan supranatural + 1V1HE + Karakter Ganda Murni | Dasar lembut yang bisa meniru apa saja dan memiliki energi batin yang kuat X Atasan berdarah dingin yang membunuh secara lia","r7-10-infinite-i-have-the-woman-in-red":"Jiang Xiaoli baru saja terbangun tengah malam dengan menahan urin dan mendorong pintu kamar mandi saat dia pergi ke kamar mandi, lalu dia berakhir di dunia yang menakutkan. Dan fakta membuktikan bahwa ketika seseorang sial, mereka akan tetap sial dalam apa pun","r35-085":"Sebelum Kesusahan Kematian\u2014 Yan Zhen berkata kepada Zhao Baoshang: Putri! Tolong pastikan aku tetap di sisimu. Yan Zhen berkata kepada wartawan dan media: Benar, Zhao Baoshang adalah dewiku. Aku masuk ke industri hiburan hanya karena dia. Yan Zhen berkata kepa","r47-012":"Salinan sementara: Cerita ini tentang apa yang terjadi setelah jiwa kembali, dengan You Qingwei sebagai protagonis, menggambarkan kehidupan mereka setelah kembali ke kota, dengan tema emosional sebagai fokus utama dan drama sebagai pelengkap. Baiklah, meskipun","n112-002":"Setelah delapan tahun berjuang di industri hiburan, Du Bai, sebagai orang yang tidak dikenal, memutuskan untuk meninggalkan industri dan membiarkan dirinya pergi, tidak ingin memanjakan siapa pun. Dalam sebuah acara varietas, rekan-rekannya bertanya apakah dia","n79-027":"Pertama kali Meng Buqing bertemu Ji Wan, Wanita itu, delapan tahun lebih tua darinya, berambut lurus panjang, bibir merah menawan, dan koper yang ia bawa bernilai lima digit. Indah dan penuh kehidupan, seperti ratu jahat dari dongeng. Dia berkata,\\"Kamu bisa me","n86-011":"Pada malam yang sangat bising, saya melarikan diri dari rumah.\\n\\nHari musim dingin. Pada malam yang sangat bising, saya melarikan diri dari rumah. Saya buru-buru mengemas barang bawaan, begitu cemas sampai saya bahkan tidak mengenakan mantel, dan menyeret baran"}}';
+const CSS = `
+.fb-root{--bg:#ffffff;--ink:#1f2933;--card:#ffffff;--hero2:#ffffff;--heroB:#f3d6e2;--title:#5a2340;--sub:#4b5a63;--statB:#f0dde6;--accent:#b0446f;--muted:#5b6b73;--sbB:#f0cddd;--sbBg:#fffafb;--clearBg:#fbeaf1;--toolB:#ecd9e2;--secB:#eee1e7;--chipBg:#ffffff;--chipInk:#5b4a53;--soft:#fdf6f9;--line:#f1e4ea;--foot:#8a979c;--teal:#0f7f78;--tealBg:#e6f6f3;--rose:#b0446f;--roseBg:#fbeaf1;--shadow:rgba(90,35,64,0.06);background:var(--bg);color:var(--ink);min-height:100vh;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans",sans-serif;-webkit-text-size-adjust:100%;overflow-x:hidden}
+.fb-root.fb-dark{--bg:BG;--ink:INK;--card:CARD;--hero2:BG;--heroB:color-mix(in srgb,#c2557f 38%,BG);--title:color-mix(in srgb,#f6c6d8 80%,INK);--sub:SUB;--statB:BORDER;--accent:#f09bbb;--muted:SUB;--sbB:color-mix(in srgb,#c2557f 42%,BG);--sbBg:SUBTLE;--clearBg:color-mix(in srgb,#c2557f 20%,BG);--toolB:BORDER;--secB:BORDER;--chipBg:SUBTLE;--chipInk:SUB;--soft:SUBTLE;--line:BORDER;--foot:SUB;--teal:#4fd1c5;--tealBg:color-mix(in srgb,#0f9d94 20%,BG);--rose:#f09bbb;--roseBg:color-mix(in srgb,#c2557f 20%,BG);--shadow:rgba(0,0,0,0.3)}
+.fb-root *{box-sizing:border-box}
+.fb-wrap{max-width:860px;margin:0 auto;padding:16px 14px 48px}
+.fb-hero{border-radius:20px;padding:22px 20px 20px;background:linear-gradient(135deg,#fdeef4 0%,var(--hero2) 55%,#e6faf7 100%);border:1px solid var(--heroB);box-shadow:0 6px 20px rgba(194,85,127,0.08)}
+.fb-dark .fb-hero{background:linear-gradient(135deg,color-mix(in srgb,#c2557f 20%,BG) 0%,BG 55%,color-mix(in srgb,#0f9d94 14%,BG) 100%)}
+.fb-kicker{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#c2557f}
+.fb-dark .fb-kicker{color:#f09bbb}
+.fb-title{margin:4px 0 6px;font-size:27px;line-height:1.18;font-weight:900;color:var(--title)}
+.fb-sub{margin:0;font-size:14.5px;line-height:1.55;color:var(--sub)}
+.fb-stats{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.fb-stat{flex:1 1 90px;background:var(--card);border:1px solid var(--statB);border-radius:14px;padding:10px 12px}
+.fb-stat b{display:block;font-size:21px;font-weight:900;color:var(--accent)}
+.fb-stat span{font-size:12.5px;color:var(--muted)}
+.fb-back{display:inline-flex;align-items:center;gap:6px;margin:12px 2px 0;font-size:13.5px;font-weight:700;color:var(--accent);text-decoration:none}
+.fb-panel{margin-top:14px;border:1px solid var(--secB);border-radius:18px;background:var(--card);padding:14px 12px 12px;box-shadow:0 2px 10px var(--shadow)}
+.fb-label{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:0 2px 8px;font-size:13px;font-weight:800;color:var(--title)}
+.fb-label small{font-weight:600;color:var(--muted);font-size:12px}
+.fb-group{margin-top:12px}
+.fb-group:first-of-type{margin-top:0}
+.fb-chips{display:flex;flex-wrap:wrap;gap:7px}
+.fb-chip{border:1px solid var(--toolB);background:var(--chipBg);color:var(--chipInk);font:inherit;font-size:13px;font-weight:700;border-radius:999px;padding:7px 12px;cursor:pointer;line-height:1.3;min-height:38px;max-width:100%;display:inline-flex;align-items:center;gap:6px}
+.fb-chip.on{background:#b0446f;border-color:#b0446f;color:#ffffff}
+.fb-dark .fb-chip.on{background:#c2557f;border-color:#c2557f}
+.fb-chip .tick{font-weight:900}
+.fb-chip .cnt{font-size:11.5px;font-weight:800;border-radius:999px;padding:1px 7px;background:var(--roseBg);color:var(--accent)}
+.fb-chip.on .cnt{background:rgba(255,255,255,0.22);color:#ffffff}
+.fb-chip .emo{font-size:15px;line-height:1}
+.fb-moodhint{margin:8px 2px 0;font-size:12.5px;color:var(--muted);line-height:1.45}
+.fb-switch{display:flex;align-items:center;gap:12px;width:100%;margin-top:12px;border:1px solid var(--toolB);border-radius:14px;background:var(--soft);padding:10px 12px;cursor:pointer;font:inherit;text-align:left;color:var(--ink)}
+.fb-switch.on{border-color:#c2557f}
+.fb-switch .txt{flex:1;min-width:0}
+.fb-switch .txt b{display:block;font-size:14px;color:var(--title)}
+.fb-switch .txt span{display:block;font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.fb-track{flex:none;width:46px;height:26px;border-radius:999px;background:#d8c6cf;position:relative;transition:background .2s}
+.fb-dark .fb-track{background:#4a3a42}
+.fb-switch.on .fb-track{background:#b0446f}
+.fb-knob{position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#ffffff;box-shadow:0 1px 3px rgba(0,0,0,0.25);transition:left .2s}
+.fb-switch.on .fb-knob{left:23px}
+.fb-rollwrap{margin-top:14px}
+.fb-roll{width:100%;border:0;border-radius:16px;background:linear-gradient(135deg,#c2557f 0%,#b0446f 55%,#8e3a86 100%);color:#ffffff;font:inherit;font-size:17px;font-weight:900;padding:15px 16px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;box-shadow:0 8px 20px rgba(176,68,111,0.28);min-height:54px}
+.fb-roll:disabled{opacity:.55;cursor:default;box-shadow:none}
+.fb-roll .dice{display:inline-block;font-size:22px;line-height:1}
+.fb-roll.spin .dice{animation:fb-dice .55s ease}
+@keyframes fb-dice{0%{transform:rotate(0) scale(1)}40%{transform:rotate(160deg) scale(1.25)}100%{transform:rotate(360deg) scale(1)}}
+.fb-pool{margin:8px 2px 0;text-align:center;font-size:13.5px;color:var(--sub);line-height:1.45}
+.fb-pool b{color:var(--accent);font-weight:900}
+.fb-msg{margin:10px 2px 0;padding:10px 12px;border-radius:12px;background:#fff3dc;color:#7a4a00;font-size:13.5px;line-height:1.5;overflow-wrap:anywhere}
+.fb-dark .fb-msg{background:color-mix(in srgb,#d4762a 25%,BG);color:#ffd28a}
+.fb-summary{margin:14px 0 10px;padding:10px 12px;border-radius:14px;background:var(--roseBg);border:1px solid var(--statB);color:var(--ink);font-size:14px;line-height:1.5;overflow-wrap:anywhere}
+.fb-summary b{color:var(--accent);font-weight:900}
+.fb-sec{margin:18px 2px 8px;font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.fb-grid{display:flex;flex-direction:column;gap:12px}
+.fb-card{border:1px solid var(--secB);border-left:5px solid var(--acc);border-radius:18px;background:var(--card);padding:14px 14px 12px;box-shadow:0 2px 10px var(--shadow);display:flex;flex-direction:column;gap:8px;min-width:0;animation:fb-pop .35s ease both}
+@keyframes fb-pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.fb-top{display:flex;align-items:flex-start;gap:10px}
+.fb-rank{flex:none;min-width:26px;height:26px;border-radius:8px;background:var(--roseBg);color:var(--accent);font-size:12.5px;font-weight:900;display:flex;align-items:center;justify-content:center;padding:0 5px;margin-top:2px}
+.fb-book{flex:none;width:38px;height:50px;border-radius:5px 9px 9px 5px;display:flex;align-items:center;justify-content:center;color:#ffffff;font-weight:900;font-size:17px;box-shadow:inset 4px 0 0 rgba(0,0,0,0.14)}
+.fb-h{flex:1;min-width:0}
+.fb-t{margin:0;font-size:16.5px;font-weight:800;line-height:1.3;color:var(--title);overflow-wrap:anywhere}
+.fb-o{margin-top:2px;font-size:12.5px;color:var(--muted);line-height:1.4;overflow-wrap:anywhere}
+.fb-pages{flex:none;align-self:flex-start;font-size:12.5px;font-weight:900;color:#ffffff;background:#0f7a70;border-radius:999px;padding:5px 10px;white-space:nowrap;line-height:1.3}
+.fb-pages.none{color:var(--muted);background:var(--soft);border:1px solid var(--line);font-weight:700}
+.fb-a{font-size:13px;color:var(--sub);overflow-wrap:anywhere}
+.fb-a b{font-weight:700;color:var(--ink)}
+.fb-why{font-size:13px;line-height:1.5;color:var(--sub);background:var(--soft);border-radius:10px;padding:7px 10px;overflow-wrap:anywhere}
+.fb-why b{color:var(--accent)}
+.fb-badges{display:flex;flex-wrap:wrap;gap:6px}
+.fb-b{font-size:11.5px;font-weight:800;border-radius:999px;padding:3px 9px;line-height:1.4}
+.fb-b-done{color:var(--teal);background:var(--tealBg)}
+.fb-b-genre{color:var(--rose);background:var(--roseBg)}
+.fb-b-fav{color:#ffffff;background:#c2557f}
+.fb-b-like{color:#9a5b00;background:#fff3dc}
+.fb-dark .fb-b-like{color:#ffd28a;background:color-mix(in srgb,#d4762a 25%,BG)}
+.fb-b-new{color:#3b4bb8;background:#e9ecff}
+.fb-dark .fb-b-new{color:#b9c2ff;background:color-mix(in srgb,#4f6fd8 25%,BG)}
+.fb-shelves{display:flex;flex-wrap:wrap;gap:6px;align-items:flex-start}
+.fb-shelf{display:inline-block;font-size:12.5px;font-weight:700;color:var(--accent);text-decoration:none;border:1px solid var(--toolB);border-radius:14px;padding:5px 10px;background:var(--soft);max-width:100%;overflow-wrap:anywhere;line-height:1.35}
+.fb-syn{margin:0;font-size:14px;line-height:1.6;color:var(--ink);white-space:pre-line;overflow-wrap:anywhere}
+.fb-synlbl{font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:-4px}
+.fb-more-syn{align-self:flex-start;border:0;background:transparent;color:var(--accent);font:inherit;font-size:13px;font-weight:800;padding:2px 0;cursor:pointer}
+.fb-tags{display:flex;flex-wrap:wrap;gap:5px}
+.fb-tag{font-size:11.5px;color:var(--muted);border:1px dashed var(--toolB);border-radius:8px;padding:2px 7px;background:transparent;font-family:inherit}
+.fb-tag.shared{border-style:solid;border-color:#e2a9c2;color:var(--accent);font-weight:700}
+.fb-cardactions{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
+.fb-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid #0f7a70;background:#0f7a70;color:#ffffff;font:inherit;font-size:13px;font-weight:800;border-radius:12px;padding:9px 12px;text-decoration:none;cursor:pointer;min-height:38px}
+.fb-btn.alt{background:transparent;border-color:var(--accent);color:var(--accent)}
+.fb-empty{padding:22px 14px;text-align:center;color:var(--muted);font-size:14.5px;border:1px dashed var(--toolB);border-radius:16px;margin-top:8px;line-height:1.5}
+.fb-hist{margin-top:18px;border:1px solid var(--secB);border-radius:18px;background:var(--card);overflow:hidden}
+.fb-histhead{width:100%;display:flex;align-items:center;gap:8px;border:0;background:transparent;color:var(--title);font:inherit;font-size:14px;font-weight:800;padding:13px 14px;cursor:pointer;text-align:left}
+.fb-histhead .cnt{font-size:11.5px;font-weight:800;border-radius:999px;padding:1px 8px;background:var(--roseBg);color:var(--accent)}
+.fb-histhead .chev{margin-left:auto;color:var(--muted);transition:transform .2s}
+.fb-histhead .chev.open{transform:rotate(90deg)}
+.fb-histbody{border-top:1px solid var(--line);padding:6px 12px 12px}
+.fb-rollgrp{margin-top:8px}
+.fb-rolllbl{font-size:12px;font-weight:800;color:var(--muted);margin:4px 2px 6px}
+.fb-hitem{display:flex;align-items:center;gap:10px;padding:8px 2px;border-bottom:1px solid var(--line);min-width:0}
+.fb-hitem:last-child{border-bottom:0}
+.fb-hbook{flex:none;width:26px;height:34px;border-radius:4px 7px 7px 4px;display:flex;align-items:center;justify-content:center;color:#ffffff;font-weight:900;font-size:13px;box-shadow:inset 3px 0 0 rgba(0,0,0,0.14)}
+.fb-htext{flex:1;min-width:0}
+.fb-htext b{display:block;font-size:13.5px;color:var(--title);overflow-wrap:anywhere;line-height:1.35}
+.fb-htext span{display:block;font-size:12px;color:var(--muted);margin-top:1px;overflow-wrap:anywhere}
+.fb-hlinks{flex:none;display:flex;gap:6px}
+.fb-hlinks a{font-size:12px;font-weight:800;color:var(--accent);text-decoration:none;border:1px solid var(--toolB);border-radius:10px;padding:5px 8px;white-space:nowrap}
+.fb-histtools{display:flex;justify-content:flex-end;margin-top:8px}
+.fb-linkbtn{border:0;background:transparent;color:var(--accent);font:inherit;font-size:12.5px;font-weight:800;cursor:pointer;padding:4px 2px}
+.fb-note{margin:10px 2px 0;font-size:12.5px;line-height:1.5;color:var(--muted)}
+.fb-foot{margin-top:22px;text-align:center;font-size:12.5px;color:var(--foot)}
+@media (max-width:420px){.fb-title{font-size:24px}.fb-hero{padding:18px 16px 16px}.fb-hlinks a.mirip{display:none}}
+`;
+const MOODS = [
+  { id: "semua", label: "Semua Mood", emo: "\u{1F3B2}", hint: "seluruh koleksi", tags: [], genres: [], kw: [] },
+  { id: "manis", label: "Manis & Santai", emo: "\u{1F338}", hint: "Romantis Manis, Kehidupan Sehari-hari, Hangat, Ringan, Kocak", tags: ["Romantis Manis", "Kehidupan Sehari-hari", "Hangat", "Menghangatkan Hati", "Santai tanpa ambisi", "Hidup santai", "Ringan", "Kisah Ringan", "Kocak", "Komedi", "Komedi romantis", "Menyembuhkan Hati"], genres: ["Slice of Life / Healing", "Modern / Slice of Life", "Pernikahan Kontrak / Manis"], kw: ["menghangatkan hati", "hangat", "santai", "manis"] },
+  { id: "tegang", label: "Tegang / Kiamat", emo: "\u26A1", hint: "Kiamat, Zombi, Bertahan Hidup, Misteri, Horor, Aliran Tak Terbatas", tags: ["Kiamat", "Kiamat & Sci-Fi", "Bertahan Hidup", "Bertahan di Alam Liar", "Permainan Bertahan Hidup", "Misteri / Detektif", "Horor & Supranatural", "Aliran Tak Terbatas", "Menegangkan", "Menegangkan & Misteri", "Thriller Psikologis", "Cthulhu", "Dunia horor", "Horor Aturan Aneh"], genres: ["Kiamat", "Dunia Kiamat", "Zombie", "Infinite Flow / Survival", "Misteri", "Detektif", "Supranatural", "Thriller Psikologis", "Misteri / Supranatural", "Kriminal", "Hantu & Dunia Arwah", "Tanah Tandus"], kw: ["zombi", "zombie", "kiamat", "horor", "misteri", "bertahan hidup"] },
+  { id: "dendam", label: "Balas Dendam / Bikin Puas", emo: "\u{1F525}", hint: "Bikin Puas, Balas Dendam, Terlahir Kembali, Menampar Wajah", tags: ["Bikin Puas", "Balas Dendam", "Terlahir Kembali", "Balas Menampar Muka", "Cerita memuaskan", "Dendam & Cinta", "Keduanya terlahir kembali", "Balas dendam kecil"], genres: ["Balas Dendam", "Reinkarnasi"], kw: ["balas dendam", "menampar", "bikin puas", "terlahir kembali", "membalas"] },
+  { id: "hiburan", label: "Dunia Hiburan", emo: "\u{1F3AC}", hint: "Dunia Hiburan, Aktris, Sutradara, Varietas, Idola", tags: ["Dunia Hiburan", "Hiburan Korea", "Hiburan Amerika", "Siaran Langsung", "Influencer", "Sulih Suara Online"], genres: ["Dunia Hiburan", "Modern / Entertainment", "Aktris & Film", "Aktris", "Entertainment / Idola", "Idola", "Musik"], kw: ["aktris", "sutradara", "varietas", "dunia hiburan", "selebriti", "idola"] },
+  { id: "kuno", label: "Kerajaan / Kuno", emo: "\u{1F3EF}", hint: "Zaman Kuno, Istana, Kerajaan, Xianxia, Wuxia", tags: ["Kuno / Kerajaan", "Kultivasi / Xianxia", "Wuxia / Persilatan", "Wuxia", "Novel Kuno", "Kuno Dunia Alternatif", "Putri", "Jenderal", "Kaisar perempuan", "Kaisar", "Peperangan & Jenderal", "Era Republik Tiongkok", "Gaya Klasik Lama"], genres: ["Sejarah", "Kultivasi & Xianxia", "Istana & Kerajaan", "Putri & Bangsawan", "Historical / Istana", "Istana", "Kerajaan", "Xianxia", "Wuxia & Persilatan", "Xianxia / Kultivasi", "Kultivasi", "Dunia Persilatan", "Kuno", "Fantasi Timur", "Fantasi & Kultivasi", "Fantasi / Kultivasi"], kw: ["istana", "kaisar", "kerajaan", "kultivasi", "zaman kuno", "dinasti"] },
+  { id: "abo", label: "ABO / Fantasi", emo: "\u2728", hint: "ABO, Alpha, Omega, Fantasi, Siluman & Iblis", tags: ["ABO", "Fantasi", "Ruang Fantasi", "Siluman & Iblis", "Dua Alpha", "Alpha pujaan", "Manusia dan siluman", "Kucing siluman", "Kekuatan Super", "Vampir", "Penguasa iblis"], genres: ["ABO", "Fantasi", "Siluman & Iblis", "Dunia Iblis & Siluman", "Dunia Sihir", "Siluman", "Iblis", "Fantasi Timur"], kw: ["alpha", "omega", "abo", "siluman", "sihir"] },
+  { id: "cepat", label: "Lintas Dunia Cepat", emo: "\u{1F300}", hint: "Lintas Dunia Cepat, Cepat Lewat, Sistem, Transmigrasi, Masuk ke Novel", tags: ["Cepat Lewat", "Sistem", "Transmigrasi", "Masuk ke Novel", "Lintas Dunia", "Dunia paralel"], genres: ["Lintas Dunia Cepat", "Quick Wear", "Transmigrasi / Quick Wear", "Sistem & Jelajah Dunia", "Sistem", "Masuk ke Novel", "Masuk Novel", "Transmigrasi"], kw: ["lintas dunia", "quick wear"] }
+];
+const LENS = [
+  { id: "bebas", label: "Bebas" },
+  { id: "pendek", label: "Pendek (< 100 hal.)" },
+  { id: "sedang", label: "Sedang (100\u2013250 hal.)" },
+  { id: "panjang", label: "Panjang (250+ hal.)" }
+];
+let TAGS = [];
+let SHELVES = [];
+let STATUSES = [];
+let BOOKS = [];
+let PREVIEW = false;
+let TOTAL = 0;
+let PREVIEW_SYN = {};
+let FAV_TOTAL = 0;
+function fmt(n) {
+  return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+}
+function coverColor(s) {
+  let h = 0;
+  for (let i = 0; i < s.length; i++) h = h * 31 + s.charCodeAt(i) >>> 0;
+  return COVERS[h % COVERS.length];
+}
+function initial(s) {
+  const m = (s || "").replace(/^[^0-9A-Za-z\u00c0-\u024f\u3400-\u9fff]+/, "");
+  return (m.charAt(0) || "?").toUpperCase();
+}
+function hostLabel(u) {
+  if (u.indexOf("52shuku.net") >= 0) return "Baca di 52shuku \u2197";
+  if (u.indexOf("novelupdates.com") >= 0) return "Lihat di NovelUpdates \u2197";
+  if (u.indexOf("jjwxc.net") >= 0) return "Baca di JJWXC \u2197";
+  return "Baca terjemahan \u2197";
+}
+async function loadFilterIndex() {
+  const url = new URL("../data/filter-index.json.gz", location.href).href;
+  const ctrl = typeof AbortController !== "undefined" ? new AbortController() : null;
+  const timer = ctrl ? setTimeout(() => ctrl.abort(), 90000) : null;
+  try {
+    const res = await fetch(url, ctrl ? { signal: ctrl.signal } : undefined);
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    const buf = new Uint8Array(await res.arrayBuffer());
+    let text;
+    if (buf.length > 2 && buf[0] === 31 && buf[1] === 139) {
+      if (typeof DecompressionStream === "undefined") throw new Error("DecompressionStream tidak didukung");
+      const stream = new Blob([buf]).stream().pipeThrough(new DecompressionStream("gzip"));
+      text = await new Response(stream).text();
+    } else {
+      text = new TextDecoder("utf-8").decode(buf);
+    }
+    return JSON.parse(text);
+  } finally {
+    if (timer) clearTimeout(timer);
+  }
+}
+async function loadFullSynopses() {
+  const url = new URL("../data/synopses.json.gz", location.href).href;
+  const ctrl = typeof AbortController !== "undefined" ? new AbortController() : null;
+  const timer = ctrl ? setTimeout(() => ctrl.abort(), 90000) : null;
+  try {
+    const res = await fetch(url, ctrl ? { signal: ctrl.signal } : undefined);
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    const buf = new Uint8Array(await res.arrayBuffer());
+    let text;
+    if (buf.length > 2 && buf[0] === 31 && buf[1] === 139) {
+      if (typeof DecompressionStream === "undefined") throw new Error("DecompressionStream tidak didukung");
+      const stream = new Blob([buf]).stream().pipeThrough(new DecompressionStream("gzip"));
+      text = await new Response(stream).text();
+    } else {
+      text = new TextDecoder("utf-8").decode(buf);
+    }
+    return JSON.parse(text);
+  } finally {
+    if (timer) clearTimeout(timer);
+  }
+}
+const WORD_RE = {};
+function hasWord(txt, k) {
+  let re = WORD_RE[k];
+  if (!re) {
+    re = new RegExp("(^|[^a-z])" + k.replace(/[^a-z0-9 ]/g, "") + "([^a-z]|$)");
+    WORD_RE[k] = re;
+  }
+  return re.test(txt);
+}
+function textOf(b) {
+  return (b.t + " " + b.tg.map((t) => TAGS[t] || "").join(" ") + " " + b.g + " " + (b.syn || "")).toLowerCase();
+}
+function prepare(d, syn) {
+  TAGS = d.tags || [];
+  SHELVES = d.shelves || [];
+  STATUSES = d.statuses || ["Tamat", "Berlanjut", "Dihentikan"];
+  PREVIEW = !!d.preview;
+  PREVIEW_SYN = d.syn || {};
+  const authors = d.authors || [];
+  const genres = d.genres || [];
+  const synMap = syn || PREVIEW_SYN;
+  BOOKS = (d.books || []).map((r, i) => {
+    const b = {
+      i,
+      t: r[0] || "",
+      o: r[1] || "",
+      a: authors[r[2]] || "",
+      g: genres[r[3]] || "",
+      p: r[4] || 0,
+      l: r[5] || 0,
+      f: r[6] || 0,
+      st: r[7] || 0,
+      tg: (r[8] || []).slice(),
+      sh: r[9] || [],
+      u: r[10] || "",
+      sid: r[11] || "",
+      n: r[12] || 0,
+      syn: synMap[r[11]] || PREVIEW_SYN[r[11]] || "",
+      text: "",
+      titleText: ((r[0] || "") + " " + (r[1] || "")).toLowerCase()
+    };
+    b.text = textOf(b);
+    return b;
+  });
+  TOTAL = BOOKS.length;
+  FAV_TOTAL = BOOKS.filter((b) => b.f > 0).length;
+}
+function attachSynopses(syn) {
+  for (const b of BOOKS) {
+    if (syn[b.sid]) b.syn = syn[b.sid];
+    b.text = textOf(b);
+  }
+}
+function moodMatch(b, m) {
+  if (m.id === "semua") return true;
+  for (const t of b.tg) if (m.tags.indexOf(TAGS[t]) >= 0) return true;
+  if (m.genres.indexOf(b.g) >= 0) return true;
+  for (const k of m.kw) if (hasWord(b.titleText, k)) return true;
+  return false;
+}
+function lenMatch(b, len) {
+  if (len === "bebas") return true;
+  if (!b.p) return false;
+  if (len === "pendek") return b.p < 100;
+  if (len === "sedang") return b.p >= 100 && b.p <= 250;
+  return b.p > 250;
+}
+function moodReasons(b, sel) {
+  const out = [];
+  for (const id of sel) {
+    const m = MOODS.find((x) => x.id === id);
+    if (!m || m.id === "semua") continue;
+    if (!moodMatch(b, m)) continue;
+    const hit = b.tg.map((t) => TAGS[t]).filter((t) => m.tags.indexOf(t) >= 0);
+    out.push(m.label + (hit.length ? " (" + hit.slice(0, 3).join(", ") + ")" : m.genres.indexOf(b.g) >= 0 ? " (" + b.g + ")" : ""));
+  }
+  return out;
+}
+function pickRandom(arr, k) {
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    const tmp = a[i];
+    a[i] = a[j];
+    a[j] = tmp;
+  }
+  return a.slice(0, k);
+}
+function useThemeCss() {
+  const theme = useGrokTheme();
+  const css = CSS.replace(/BG/g, theme.bg.base).replace(/INK/g, theme.text.primary).replace(/CARD/g, theme.bg.elevated).replace(/SUBTLE/g, theme.bg.subtle).replace(/SUB\b/g, theme.text.secondary).replace(/BORDER/g, theme.border.default);
+  return { dark: theme.kind === "dark", css };
+}
+function Badges({ b }) {
+  return jsxDEV("div", { className: "fb-badges", children: [
+    b.g ? jsxDEV("span", { className: "fb-b fb-b-genre", children: b.g }, void 0, false, {
+      fileName: "source.canvas.tsx",
+      lineNumber: 267,
+      columnNumber: 14
+    }, this) : null,
+    STATUSES[b.st] ? jsxDEV("span", { className: "fb-b fb-b-done", children: STATUSES[b.st] }, void 0, false, {
+      fileName: "source.canvas.tsx",
+      lineNumber: 268,
+      columnNumber: 25
+    }, this) : null,
+    b.f ? jsxDEV("span", { className: "fb-b fb-b-fav", children: [
+      "Favorit #",
+      b.f
+    ] }, void 0, true, {
+      fileName: "source.canvas.tsx",
+      lineNumber: 269,
+      columnNumber: 14
+    }, this) : null,
+    b.l ? jsxDEV("span", { className: "fb-b fb-b-like", children: [
+      "\u2665 ",
+      fmt(b.l),
+      " suka"
+    ] }, void 0, true, {
+      fileName: "source.canvas.tsx",
+      lineNumber: 270,
+      columnNumber: 14
+    }, this) : null,
+    b.n ? jsxDEV("span", { className: "fb-b fb-b-new", children: "Terbaru" }, void 0, false, {
+      fileName: "source.canvas.tsx",
+      lineNumber: 271,
+      columnNumber: 14
+    }, this) : null
+  ] }, void 0, true, {
+    fileName: "source.canvas.tsx",
+    lineNumber: 266,
+    columnNumber: 5
+  }, this);
+}
+function Shelves({ b }) {
+  if (!b.sh.length) return null;
+  return jsxDEV("div", { className: "fb-shelves", children: b.sh.map((s) => jsxDEV("a", { className: "fb-shelf", href: "./" + (SHELVES[s[0]] ? SHELVES[s[0]][0] : "") + ".html", target: "_top", children: [
+    SHELVES[s[0]] ? SHELVES[s[0]][1] : "Rak",
+    s[1] ? " \xB7 " + s[1] : "",
+    "\xA0\u2192"
+  ] }, s[0], true, {
+    fileName: "source.canvas.tsx",
+    lineNumber: 281,
+    columnNumber: 9
+  }, this)) }, void 0, false, {
+    fileName: "source.canvas.tsx",
+    lineNumber: 279,
+    columnNumber: 5
+  }, this);
+}
+function Synopsis({ text, open, toggle }) {
+  const long = text.length > 320;
+  const shown = open || !long ? text : text.slice(0, 300).replace(/\s+\S*$/, "") + "\u2026";
+  if (!text) return jsxDEV("p", { className: "fb-note", style: { margin: 0 }, children: "Sinopsis belum tersedia." }, void 0, false, {
+    fileName: "source.canvas.tsx",
+    lineNumber: 290,
+    columnNumber: 21
+  }, this);
+  return jsxDEV("div", { children: [
+    jsxDEV("div", { className: "fb-synlbl", children: "Sinopsis" }, void 0, false, {
+      fileName: "source.canvas.tsx",
+      lineNumber: 293,
+      columnNumber: 7
+    }, this),
+    jsxDEV("p", { className: "fb-syn", children: shown }, void 0, false, {
+      fileName: "source.canvas.tsx",
+      lineNumber: 294,
+      columnNumber: 7
+    }, this),
+    long ? jsxDEV("button", { type: "button", className: "fb-more-syn", onClick: toggle, children: open ? "Ringkas sinopsis" : "Baca sinopsis lengkap" }, void 0, false, {
+      fileName: "source.canvas.tsx",
+      lineNumber: 295,
+      columnNumber: 15
+    }, this) : null
+  ] }, void 0, true, {
+    fileName: "source.canvas.tsx",
+    lineNumber: 292,
+    columnNumber: 5
+  }, this);
+}
+function miripHref(b) {
+  return MIRIP + "?q=" + encodeURIComponent(b.u || b.t);
+}
+function NovelCard({ b, rank, sel, open, toggle }) {
+  const why = moodReasons(b, sel);
+  return jsxDEV("article", { className: "fb-card", "data-id": b.i, "data-pages": b.p, "data-fav": b.f ? "1" : "0", style: { ["--acc"]: coverColor(b.t) }, children: [
+    jsxDEV("div", { className: "fb-top", children: [
+      jsxDEV("div", { className: "fb-rank", children: rank }, void 0, false, {
+        fileName: "source.canvas.tsx",
+        lineNumber: 309,
+        columnNumber: 9
+      }, this),
+      jsxDEV("div", { className: "fb-book", style: { background: coverColor(b.t) }, "aria-hidden": "true", children: initial(b.t) }, void 0, false, {
+        fileName: "source.canvas.tsx",
+        lineNumber: 310,
+        columnNumber: 9
+      }, this),
+      jsxDEV("div", { className: "fb-h", children: [
+        jsxDEV("h3", { className: "fb-t", children: b.t }, void 0, false, {
+          fileName: "source.canvas.tsx",
+          lineNumber: 312,
+          columnNumber: 11
+        }, this),
+        b.o ? jsxDEV("div", { className: "fb-o", children: b.o }, void 0, false, {
+          fileName: "source.canvas.tsx",
+          lineNumber: 313,
+          columnNumber: 18
+        }, this) : null
+      ] }, void 0, true, {
+        fileName: "source.canvas.tsx",
+        lineNumber: 311,
+        columnNumber: 9
+      }, this),
+      jsxDEV("span", { className: b.p ? "fb-pages" : "fb-pages none", children: b.p ? fmt(b.p) + " hlm" : "hlm ?" }, void 0, false, {
+        fileName: "source.canvas.tsx",
+        lineNumber: 315,
+        columnNumber: 9
+      }, this)
+    ] }, void 0, true, {
+      fileName: "source.canvas.tsx",
+      lineNumber: 308,
+      columnNumber: 7
+    }, this),
+    why.length ? jsxDEV("div", { className: "fb-why", children: [
+      jsxDEV("b", { children: "Cocok untuk:" }, void 0, false, {
+        fileName: "source.canvas.tsx",
+        lineNumber: 317,
+        columnNumber: 45
+      }, this),
+      " ",
+      why.join(" \xB7 ")
+    ] }, void 0, true, {
+      fileName: "source.canvas.tsx",
+      lineNumber: 317,
+      columnNumber: 21
+    }, this) : null,
+    jsxDEV("div", { className: "fb-a", children: [
+      "Penulis: ",
+      jsxDEV("b", { children: b.a || "\u2014" }, void 0, false, {
+        fileName: "source.canvas.tsx",
+        lineNumber: 318,
+        columnNumber: 38
+      }, this),
+      b.p ? " \xB7 " + fmt(b.p) + " halaman" : ""
+    ] }, void 0, true, {
+      fileName: "source.canvas.tsx",
+      lineNumber: 318,
+      columnNumber: 7
+    }, this),
+    jsxDEV(Badges, { b }, void 0, false, {
+      fileName: "source.canvas.tsx",
+      lineNumber: 319,
+      columnNumber: 7
+    }, this),
+    b.tg.length ? jsxDEV("div", { className: "fb-tags", children: b.tg.map((t) => jsxDEV("span", { className: "fb-tag", children: TAGS[t] }, t, false, {
+      fileName: "source.canvas.tsx",
+      lineNumber: 322,
+      columnNumber: 28
+    }, this)) }, void 0, false, {
+      fileName: "source.canvas.tsx",
+      lineNumber: 321,
+      columnNumber: 9
+    }, this) : null,
+    jsxDEV(Shelves, { b }, void 0, false, {
+      fileName: "source.canvas.tsx",
+      lineNumber: 325,
+      columnNumber: 7
+    }, this),
+    jsxDEV(Synopsis, { text: b.syn, open, toggle }, void 0, false, {
+      fileName: "source.canvas.tsx",
+      lineNumber: 326,
+      columnNumber: 7
+    }, this),
+    jsxDEV("div", { className: "fb-cardactions", children: [
+      b.u ? jsxDEV("a", { className: "fb-btn", href: b.u, target: "_blank", rel: "noopener noreferrer", children: hostLabel(b.u) }, void 0, false, {
+        fileName: "source.canvas.tsx",
+        lineNumber: 328,
+        columnNumber: 16
+      }, this) : null,
+      jsxDEV("a", { className: "fb-btn alt", href: miripHref(b), target: "_top", children: "Cari yang mirip" }, void 0, false, {
+        fileName: "source.canvas.tsx",
+        lineNumber: 329,
+        columnNumber: 9
+      }, this)
+    ] }, void 0, true, {
+      fileName: "source.canvas.tsx",
+      lineNumber: 327,
+      columnNumber: 7
+    }, this)
+  ] }, void 0, true, {
+    fileName: "source.canvas.tsx",
+    lineNumber: 307,
+    columnNumber: 5
+  }, this);
+}
+function LoadedApp() {
+  const { dark, css } = useThemeCss();
+  const [sel, setSel] = useState([]);
+  const [len, setLen] = useState("bebas");
+  const [favOnly, setFavOnly] = useState(false);
+  const [current, setCurrent] = useState([]);
+  const [rollNo, setRollNo] = useState(0);
+  const [history, setHistory] = useState([]);
+  const [histOpen, setHistOpen] = useState(false);
+  const [spin, setSpin] = useState(false);
+  const [note, setNote] = useState("");
+  const [openSyn, setOpenSyn] = useState({});
+  const seen = useRef(new Set());
+  const resultsRef = useRef(null);
+  const [, force] = useState(0);
+  useEffect(() => {
+    let alive = true;
+    if (PREVIEW) return;
+    loadFullSynopses().then((d) => {
+      if (!alive || !d) return;
+      attachSynopses(Object.assign({}, d.byId || d));
+      force((x) => x + 1);
+    }).catch(() => {
+    });
+    return () => {
+      alive = false;
+    };
+  }, []);
+  const base = useMemo(() => BOOKS.filter((b) => lenMatch(b, len) && (!favOnly || b.f > 0)), [len, favOnly]);
+  const moodCounts = useMemo(() => {
+    const c = {};
+    for (const m of MOODS) c[m.id] = m.id === "semua" ? base.length : base.filter((b) => moodMatch(b, m)).length;
+    return c;
+  }, [base]);
+  const pool = useMemo(() => {
+    if (!sel.length) return base;
+    const ms = MOODS.filter((m) => sel.indexOf(m.id) >= 0);
+    return base.filter((b) => ms.some((m) => moodMatch(b, m)));
+  }, [base, sel]);
+  const selLabel = (sel.length ? sel.map((id) => (MOODS.find((m) => m.id === id) || MOODS[0]).label) : ["Semua Mood"]).join(" + ") + (len !== "bebas" ? " \xB7 " + (LENS.find((l) => l.id === len) || LENS[0]).label : "") + (favOnly ? " \xB7 Favorit Baihe Link" : "");
+  function toggleMood(id) {
+    setNote("");
+    if (id === "semua") {
+      setSel([]);
+      return;
+    }
+    setSel((cur) => cur.indexOf(id) >= 0 ? cur.filter((x) => x !== id) : cur.concat([id]));
+  }
+  function roll() {
+    if (!pool.length) {
+      setNote("Tidak ada novel yang cocok dengan pilihan ini. Coba ubah mood atau panjang halaman.");
+      return;
+    }
+    let cand = pool.filter((b) => !seen.current.has(b.i));
+    let msg = "";
+    if (cand.length < Math.min(3, pool.length)) {
+      for (const b of pool) seen.current.delete(b.i);
+      cand = pool.filter((b) => current.indexOf(b.i) < 0);
+      if (cand.length < Math.min(3, pool.length)) cand = pool.slice();
+      msg = "Semua novel yang cocok sudah pernah muncul, jadi acakan dimulai lagi dari awal.";
+    }
+    const picks = pickRandom(cand, Math.min(3, cand.length));
+    for (const b of picks) seen.current.add(b.i);
+    const n = rollNo + 1;
+    setRollNo(n);
+    setCurrent(picks.map((b) => b.i));
+    setHistory((h) => [{ n, label: selLabel, ids: picks.map((b) => b.i) }].concat(h));
+    setNote(msg);
+    setSpin(true);
+    setTimeout(() => setSpin(false), 600);
+    setTimeout(() => {
+      if (resultsRef.current) resultsRef.current.scrollIntoView({ behavior: "smooth", block: "start" });
+    }, 60);
+  }
+  const unseen = pool.filter((b) => !seen.current.has(b.i)).length;
+  return jsxDEV("div", { className: dark ? "fb-root fb-dark" : "fb-root", children: [
+    jsxDEV("style", { children: css }, void 0, false, {
+      fileName: "source.canvas.tsx",
+      lineNumber: 410,
+      columnNumber: 7
+    }, this),
+    jsxDEV("div", { className: "fb-wrap", children: [
+      jsxDEV("header", { className: "fb-hero", children: [
+        jsxDEV("div", { className: "fb-kicker", children: "Koleksi Baihe \xB7 Gacha Bacaan" }, void 0, false, {
+          fileName: "source.canvas.tsx",
+          lineNumber: 413,
+          columnNumber: 11
+        }, this),
+        jsxDEV("h1", { className: "fb-title", children: "Pemilih Bacaan Sesuai Mood" }, void 0, false, {
+          fileName: "source.canvas.tsx",
+          lineNumber: 414,
+          columnNumber: 11
+        }, this),
+        jsxDEV("p", { className: "fb-sub", children: [
+          "Lagi bingung mau baca apa? Pilih mood dan panjang halaman, lalu tekan ",
+          jsxDEV("b", { children: "Acak 3 Rekomendasi" }, void 0, false, {
+            fileName: "source.canvas.tsx",
+            lineNumber: 415,
+            columnNumber: 103
+          }, this),
+          " untuk mendapat 3 novel Baihe acak yang cocok dari ",
+          favOnly ? "koleksi Favorit Baihe Link" : "seluruh " + fmt(TOTAL) + " novel",
+          ", lengkap dengan sinopsis panjang bahasa Indonesia."
+        ] }, void 0, true, {
+          fileName: "source.canvas.tsx",
+          lineNumber: 415,
+          columnNumber: 11
+        }, this),
+        jsxDEV("div", { className: "fb-stats", children: [
+          jsxDEV("div", { className: "fb-stat", children: [
+            jsxDEV("b", { children: fmt(TOTAL) }, void 0, false, {
+              fileName: "source.canvas.tsx",
+              lineNumber: 417,
+              columnNumber: 38
+            }, this),
+            jsxDEV("span", { children: "novel dalam koleksi" }, void 0, false, {
+              fileName: "source.canvas.tsx",
+              lineNumber: 417,
+              columnNumber: 57
+            }, this)
+          ] }, void 0, true, {
+            fileName: "source.canvas.tsx",
+            lineNumber: 417,
+            columnNumber: 13
+          }, this),
+          jsxDEV("div", { className: "fb-stat", children: [
+            jsxDEV("b", { children: fmt(FAV_TOTAL) }, void 0, false, {
+              fileName: "source.canvas.tsx",
+              lineNumber: 418,
+              columnNumber: 38
+            }, this),
+            jsxDEV("span", { children: "Favorit Baihe Link" }, void 0, false, {
+              fileName: "source.canvas.tsx",
+              lineNumber: 418,
+              columnNumber: 61
+            }, this)
+          ] }, void 0, true, {
+            fileName: "source.canvas.tsx",
+            lineNumber: 418,
+            columnNumber: 13
+          }, this),
+          jsxDEV("div", { className: "fb-stat", children: [
+            jsxDEV("b", { children: MOODS.length - 1 }, void 0, false, {
+              fileName: "source.canvas.tsx",
+              lineNumber: 419,
+              columnNumber: 38
+            }, this),
+            jsxDEV("span", { children: "pilihan mood" }, void 0, false, {
+              fileName: "source.canvas.tsx",
+              lineNumber: 419,
+              columnNumber: 63
+            }, this)
+          ] }, void 0, true, {
+            fileName: "source.canvas.tsx",
+            lineNumber: 419,
+            columnNumber: 13
+          }, this)
+        ] }, void 0, true, {
+          fileName: "source.canvas.tsx",
+          lineNumber: 416,
+          columnNumber: 11
+        }, this)
+      ] }, void 0, true, {
+        fileName: "source.canvas.tsx",
+        lineNumber: 412,
+        columnNumber: 9
+      }, this),
+      jsxDEV("a", { className: "fb-back", href: HOME, target: "_top", children: "\u2039 Kembali ke Beranda Koleksi Baihe" }, void 0, false, {
+        fileName: "source.canvas.tsx",
+        lineNumber: 422,
+        columnNumber: 9
+      }, this),
+      jsxDEV("section", { className: "fb-panel", children: [
+        jsxDEV("div", { className: "fb-group", children: [
+          jsxDEV("div", { className: "fb-label", children: [
+            "Mood bacaan ",
+            jsxDEV("small", { children: "boleh pilih lebih dari satu" }, void 0, false, {
+              fileName: "source.canvas.tsx",
+              lineNumber: 426,
+              columnNumber: 51
+            }, this)
+          ] }, void 0, true, {
+            fileName: "source.canvas.tsx",
+            lineNumber: 426,
+            columnNumber: 13
+          }, this),
+          jsxDEV("div", { className: "fb-chips", children: MOODS.map((m) => {
+            const on = m.id === "semua" ? sel.length === 0 : sel.indexOf(m.id) >= 0;
+            return jsxDEV("button", { type: "button", className: on ? "fb-chip on" : "fb-chip", "aria-pressed": on, "data-mood": m.id, onClick: () => toggleMood(m.id), children: [
+              jsxDEV("span", { className: "emo", "aria-hidden": "true", children: m.emo }, void 0, false, {
+                fileName: "source.canvas.tsx",
+                lineNumber: 432,
+                columnNumber: 21
+              }, this),
+              m.label,
+              jsxDEV("span", { className: "cnt", children: fmt(moodCounts[m.id] || 0) }, void 0, false, {
+                fileName: "source.canvas.tsx",
+                lineNumber: 432,
+                columnNumber: 85
+              }, this)
+            ] }, m.id, true, {
+              fileName: "source.canvas.tsx",
+              lineNumber: 431,
+              columnNumber: 19
+            }, this);
+          }) }, void 0, false, {
+            fileName: "source.canvas.tsx",
+            lineNumber: 427,
+            columnNumber: 13
+          }, this),
+          jsxDEV("p", { className: "fb-moodhint", children: sel.length ? sel.map((id) => {
+            const m = MOODS.find((x) => x.id === id);
+            return m ? m.label + ": " + m.hint : "";
+          }).join(" \xB7 ") : "Angka di setiap mood menunjukkan jumlah novel yang cocok dengan panjang halaman dan pilihan favorit saat ini." }, void 0, false, {
+            fileName: "source.canvas.tsx",
+            lineNumber: 437,
+            columnNumber: 13
+          }, this)
+        ] }, void 0, true, {
+          fileName: "source.canvas.tsx",
+          lineNumber: 425,
+          columnNumber: 11
+        }, this),
+        jsxDEV("div", { className: "fb-group", children: [
+          jsxDEV("div", { className: "fb-label", children: "Panjang halaman" }, void 0, false, {
+            fileName: "source.canvas.tsx",
+            lineNumber: 441,
+            columnNumber: 13
+          }, this),
+          jsxDEV("div", { className: "fb-chips", children: LENS.map((l) => jsxDEV("button", { type: "button", className: len === l.id ? "fb-chip on" : "fb-chip", "aria-pressed": len === l.id, "data-len": l.id, onClick: () => {
+            setLen(l.id);
+            setNote("");
+          }, children: l.label }, l.id, false, {
+            fileName: "source.canvas.tsx",
+            lineNumber: 444,
+            columnNumber: 17
+          }, this)) }, void 0, false, {
+            fileName: "source.canvas.tsx",
+            lineNumber: 442,
+            columnNumber: 13
+          }, this)
+        ] }, void 0, true, {
+          fileName: "source.canvas.tsx",
+          lineNumber: 440,
+          columnNumber: 11
+        }, this),
+        jsxDEV("button", { type: "button", className: favOnly ? "fb-switch on" : "fb-switch", role: "switch", "aria-checked": favOnly, onClick: () => {
+          setFavOnly(!favOnly);
+          setNote("");
+        }, children: [
+          jsxDEV("span", { className: "txt", children: [
+            jsxDEV("b", { children: "Utamakan Favorit Baihe Link" }, void 0, false, {
+              fileName: "source.canvas.tsx",
+              lineNumber: 450,
+              columnNumber: 35
+            }, this),
+            jsxDEV("span", { children: favOnly ? "Aktif \xB7 hanya dari " + fmt(FAV_TOTAL) + " novel Favorit Baihe Link" : "Nonaktif \xB7 dari seluruh " + fmt(TOTAL) + " novel" }, void 0, false, {
+              fileName: "source.canvas.tsx",
+              lineNumber: 450,
+              columnNumber: 69
+            }, this)
+          ] }, void 0, true, {
+            fileName: "source.canvas.tsx",
+            lineNumber: 450,
+            columnNumber: 13
+          }, this),
+          jsxDEV("span", { className: "fb-track", "aria-hidden": "true", children: jsxDEV("span", { className: "fb-knob" }, void 0, false, {
+            fileName: "source.canvas.tsx",
+            lineNumber: 451,
+            columnNumber: 59
+          }, this) }, void 0, false, {
+            fileName: "source.canvas.tsx",
+            lineNumber: 451,
+            columnNumber: 13
+          }, this)
+        ] }, void 0, true, {
+          fileName: "source.canvas.tsx",
+          lineNumber: 449,
+          columnNumber: 11
+        }, this),
+        jsxDEV("div", { className: "fb-rollwrap", children: [
+          jsxDEV("button", { type: "button", className: spin ? "fb-roll spin" : "fb-roll", onClick: roll, disabled: !pool.length, children: [
+            jsxDEV("span", { className: "dice", "aria-hidden": "true", children: "\u{1F3B2}" }, void 0, false, {
+              fileName: "source.canvas.tsx",
+              lineNumber: 456,
+              columnNumber: 15
+            }, this),
+            rollNo ? "Acak 3 Lagi" : "Acak 3 Rekomendasi"
+          ] }, void 0, true, {
+            fileName: "source.canvas.tsx",
+            lineNumber: 455,
+            columnNumber: 13
+          }, this),
+          jsxDEV("p", { className: "fb-pool", children: [
+            "Acak dari ",
+            jsxDEV("b", { children: fmt(pool.length) }, void 0, false, {
+              fileName: "source.canvas.tsx",
+              lineNumber: 458,
+              columnNumber: 46
+            }, this),
+            " novel yang cocok",
+            rollNo && pool.length ? " \xB7 " + fmt(unseen) + " belum muncul di sesi ini" : ""
+          ] }, void 0, true, {
+            fileName: "source.canvas.tsx",
+            lineNumber: 458,
+            columnNumber: 13
+          }, this)
+        ] }, void 0, true, {
+          fileName: "source.canvas.tsx",
+          lineNumber: 454,
+          columnNumber: 11
+        }, this),
+        note ? jsxDEV("div", { className: "fb-msg", children: note }, void 0, false, {
+          fileName: "source.canvas.tsx",
+          lineNumber: 460,
+          columnNumber: 19
+        }, this) : null
+      ] }, void 0, true, {
+        fileName: "source.canvas.tsx",
+        lineNumber: 424,
+        columnNumber: 9
+      }, this),
+      jsxDEV("div", { ref: resultsRef, children: current.length ? jsxDEV("div", { children: [
+        jsxDEV("div", { className: "fb-summary", children: [
+          "Acakan ",
+          jsxDEV("b", { children: [
+            "#",
+            rollNo
+          ] }, void 0, true, {
+            fileName: "source.canvas.tsx",
+            lineNumber: 466,
+            columnNumber: 50
+          }, this),
+          " \xB7 3 rekomendasi dari ",
+          jsxDEV("b", { children: selLabel }, void 0, false, {
+            fileName: "source.canvas.tsx",
+            lineNumber: 466,
+            columnNumber: 88
+          }, this)
+        ] }, void 0, true, {
+          fileName: "source.canvas.tsx",
+          lineNumber: 466,
+          columnNumber: 15
+        }, this),
+        jsxDEV("div", { className: "fb-grid", children: current.map((id, idx) => {
+          const b = BOOKS[id];
+          const k = rollNo + ":" + id;
+          return jsxDEV(NovelCard, { b, rank: idx + 1, sel, open: !!openSyn[k], toggle: () => setOpenSyn((o) => ({ ...o, [k]: !o[k] })) }, k, false, {
+            fileName: "source.canvas.tsx",
+            lineNumber: 471,
+            columnNumber: 26
+          }, this);
+        }) }, rollNo, false, {
+          fileName: "source.canvas.tsx",
+          lineNumber: 467,
+          columnNumber: 15
+        }, this)
+      ] }, void 0, true, {
+        fileName: "source.canvas.tsx",
+        lineNumber: 465,
+        columnNumber: 13
+      }, this) : jsxDEV("div", { className: "fb-empty", children: [
+        "Belum ada acakan. Pilih mood, lalu tekan ",
+        jsxDEV("b", { children: "Acak 3 Rekomendasi" }, void 0, false, {
+          fileName: "source.canvas.tsx",
+          lineNumber: 476,
+          columnNumber: 80
+        }, this),
+        "."
+      ] }, void 0, true, {
+        fileName: "source.canvas.tsx",
+        lineNumber: 476,
+        columnNumber: 13
+      }, this) }, void 0, false, {
+        fileName: "source.canvas.tsx",
+        lineNumber: 463,
+        columnNumber: 9
+      }, this),
+      history.length ? jsxDEV("section", { className: "fb-hist", children: [
+        jsxDEV("button", { type: "button", className: "fb-histhead", "aria-expanded": histOpen, onClick: () => setHistOpen(!histOpen), children: [
+          "Riwayat Acakan Sesi Ini ",
+          jsxDEV("span", { className: "cnt", children: [
+            history.reduce((s, r) => s + r.ids.length, 0),
+            " novel"
+          ] }, void 0, true, {
+            fileName: "source.canvas.tsx",
+            lineNumber: 483,
+            columnNumber: 39
+          }, this),
+          jsxDEV("span", { className: histOpen ? "chev open" : "chev", "aria-hidden": "true", children: "\u25B6" }, void 0, false, {
+            fileName: "source.canvas.tsx",
+            lineNumber: 484,
+            columnNumber: 15
+          }, this)
+        ] }, void 0, true, {
+          fileName: "source.canvas.tsx",
+          lineNumber: 482,
+          columnNumber: 13
+        }, this),
+        histOpen ? jsxDEV("div", { className: "fb-histbody", children: [
+          history.map((r) => jsxDEV("div", { className: "fb-rollgrp", children: [
+            jsxDEV("div", { className: "fb-rolllbl", children: [
+              "Acakan #",
+              r.n,
+              " \xB7 ",
+              r.label
+            ] }, void 0, true, {
+              fileName: "source.canvas.tsx",
+              lineNumber: 490,
+              columnNumber: 21
+            }, this),
+            r.ids.map((id) => {
+              const b = BOOKS[id];
+              return jsxDEV("div", { className: "fb-hitem", children: [
+                jsxDEV("div", { className: "fb-hbook", style: { background: coverColor(b.t) }, "aria-hidden": "true", children: initial(b.t) }, void 0, false, {
+                  fileName: "source.canvas.tsx",
+                  lineNumber: 495,
+                  columnNumber: 27
+                }, this),
+                jsxDEV("div", { className: "fb-htext", children: [
+                  jsxDEV("b", { children: b.t }, void 0, false, {
+                    fileName: "source.canvas.tsx",
+                    lineNumber: 496,
+                    columnNumber: 53
+                  }, this),
+                  jsxDEV("span", { children: [
+                    b.a || "\u2014",
+                    b.p ? " \xB7 " + fmt(b.p) + " halaman" : "",
+                    b.f ? " \xB7 Favorit #" + b.f : ""
+                  ] }, void 0, true, {
+                    fileName: "source.canvas.tsx",
+                    lineNumber: 496,
+                    columnNumber: 65
+                  }, this)
+                ] }, void 0, true, {
+                  fileName: "source.canvas.tsx",
+                  lineNumber: 496,
+                  columnNumber: 27
+                }, this),
+                jsxDEV("div", { className: "fb-hlinks", children: [
+                  b.u ? jsxDEV("a", { href: b.u, target: "_blank", rel: "noopener noreferrer", children: "Baca \u2197" }, void 0, false, {
+                    fileName: "source.canvas.tsx",
+                    lineNumber: 498,
+                    columnNumber: 36
+                  }, this) : null,
+                  jsxDEV("a", { className: "mirip", href: miripHref(b), target: "_top", children: "Mirip" }, void 0, false, {
+                    fileName: "source.canvas.tsx",
+                    lineNumber: 499,
+                    columnNumber: 29
+                  }, this)
+                ] }, void 0, true, {
+                  fileName: "source.canvas.tsx",
+                  lineNumber: 497,
+                  columnNumber: 27
+                }, this)
+              ] }, id, true, {
+                fileName: "source.canvas.tsx",
+                lineNumber: 494,
+                columnNumber: 25
+              }, this);
+            })
+          ] }, r.n, true, {
+            fileName: "source.canvas.tsx",
+            lineNumber: 489,
+            columnNumber: 19
+          }, this)),
+          jsxDEV("div", { className: "fb-histtools", children: jsxDEV("button", { type: "button", className: "fb-linkbtn", onClick: () => {
+            setHistory([]);
+            setHistOpen(false);
+            seen.current = new Set();
+          }, children: "Hapus riwayat & mulai ulang acakan" }, void 0, false, {
+            fileName: "source.canvas.tsx",
+            lineNumber: 506,
+            columnNumber: 47
+          }, this) }, void 0, false, {
+            fileName: "source.canvas.tsx",
+            lineNumber: 506,
+            columnNumber: 17
+          }, this)
+        ] }, void 0, true, {
+          fileName: "source.canvas.tsx",
+          lineNumber: 487,
+          columnNumber: 15
+        }, this) : null
+      ] }, void 0, true, {
+        fileName: "source.canvas.tsx",
+        lineNumber: 481,
+        columnNumber: 11
+      }, this) : null,
+      jsxDEV("p", { className: "fb-note", children: "Mood dicocokkan dari genre & trope novel, ditambah kata kunci pada judul novel. Jika memilih beberapa mood, novel yang cocok dengan salah satunya ikut masuk. Novel yang sudah muncul tidak diulang sampai semua novel yang cocok habis diacak." }, void 0, false, {
+        fileName: "source.canvas.tsx",
+        lineNumber: 512,
+        columnNumber: 9
+      }, this),
+      jsxDEV("div", { className: "fb-foot", children: [
+        "Koleksi Baihe \xB7 ",
+        fmt(TOTAL),
+        " novel"
+      ] }, void 0, true, {
+        fileName: "source.canvas.tsx",
+        lineNumber: 513,
+        columnNumber: 9
+      }, this)
+    ] }, void 0, true, {
+      fileName: "source.canvas.tsx",
+      lineNumber: 411,
+      columnNumber: 7
+    }, this)
+  ] }, void 0, true, {
+    fileName: "source.canvas.tsx",
+    lineNumber: 409,
+    columnNumber: 5
+  }, this);
+}
+function App() {
+  const [ready, setReady] = useState(false);
+  const [failed, setFailed] = useState(false);
+  useEffect(() => {
+    let alive = true;
+    (async () => {
+      try {
+        const d = await loadFilterIndex();
+        let syn = null;
+        if (d) {
+          try {
+            const s = await loadFullSynopses();
+            if (s) syn = Object.assign({}, s.byId || s);
+          } catch (e) {
+            syn = null;
+          }
+        }
+        prepare(d || JSON.parse(PREVIEW_JSON), syn);
+        if (alive) setReady(true);
+      } catch (e) {
+        try {
+          prepare(JSON.parse(PREVIEW_JSON), null);
+          if (alive) setReady(true);
+        } catch (e2) {
+          if (alive) setFailed(true);
+        }
+      }
+    })();
+    return () => {
+      alive = false;
+    };
+  }, []);
+  const { dark, css } = useThemeCss();
+  if (!ready) {
+    return jsxDEV("div", { className: dark ? "fb-root fb-dark" : "fb-root", children: [
+      jsxDEV("style", { children: css }, void 0, false, {
+        fileName: "source.canvas.tsx",
+        lineNumber: 543,
+        columnNumber: 9
+      }, this),
+      jsxDEV("div", { className: "fb-wrap", children: [
+        jsxDEV("a", { className: "fb-back", href: HOME, target: "_top", children: "\u2039 Kembali ke Beranda Koleksi Baihe" }, void 0, false, {
+          fileName: "source.canvas.tsx",
+          lineNumber: 545,
+          columnNumber: 11
+        }, this),
+        jsxDEV("div", { className: "fb-empty", children: failed ? "Data koleksi gagal dimuat. Coba muat ulang halaman." : "Memuat koleksi novel\u2026" }, void 0, false, {
+          fileName: "source.canvas.tsx",
+          lineNumber: 546,
+          columnNumber: 11
+        }, this)
+      ] }, void 0, true, {
+        fileName: "source.canvas.tsx",
+        lineNumber: 544,
+        columnNumber: 9
+      }, this)
+    ] }, void 0, true, {
+      fileName: "source.canvas.tsx",
+      lineNumber: 542,
+      columnNumber: 7
+    }, this);
+  }
+  return jsxDEV(LoadedApp, {}, void 0, false, {
+    fileName: "source.canvas.tsx",
+    lineNumber: 551,
+    columnNumber: 10
+  }, this);
+}
+export {
+  App as default
+};

@@ -151,7 +151,6 @@ function looksLikeUrl(q) {
   const s = (q || "").trim();
   return /52shuku/i.test(s) || /^https?:\/\//i.test(s) || /^[\w-]+_\d+(\.html?)?$/i.test(s) || /^[\w\/.-]+\.html?$/i.test(s);
 }
-
 function fallbackCopy(text) {
   try {
     const ta = document.createElement("textarea");
@@ -615,6 +614,13 @@ function LoadedApp() {
       alive = false;
     };
   }, []);
+  useEffect(() => {
+    try {
+      const pq = new URLSearchParams(location.search).get("q");
+      if (pq && pq.trim()) runQuery(pq.trim());
+    } catch (e) {
+    }
+  }, []);
   const suggestions = useMemo(() => showSug ? suggest(q) : [], [q, showSug, full]);
   function choose(b, label) {
     setRefId(b.i);
@@ -672,19 +678,19 @@ function LoadedApp() {
   return jsxDEV("div", { className: dark ? "fb-root fb-dark" : "fb-root", children: [
     jsxDEV("style", { children: css }, void 0, false, {
       fileName: "source.canvas.tsx",
-      lineNumber: 509,
+      lineNumber: 516,
       columnNumber: 7
     }, this),
     jsxDEV("div", { className: "fb-wrap", children: [
       jsxDEV("header", { className: "fb-hero", children: [
         jsxDEV("div", { className: "fb-kicker", children: "Koleksi Baihe \xB7 Alat Pencari" }, void 0, false, {
           fileName: "source.canvas.tsx",
-          lineNumber: 512,
+          lineNumber: 519,
           columnNumber: 11
         }, this),
         jsxDEV("h1", { className: "fb-title", children: "Pencari Baihe Paling Mirip" }, void 0, false, {
           fileName: "source.canvas.tsx",
-          lineNumber: 513,
+          lineNumber: 520,
           columnNumber: 11
         }, this),
         jsxDEV("p", { className: "fb-sub", children: [
@@ -693,71 +699,71 @@ function LoadedApp() {
           " novel, lengkap dengan persen kemiripan, alasan kemiripan, dan sinopsis panjang bahasa Indonesia."
         ] }, void 0, true, {
           fileName: "source.canvas.tsx",
-          lineNumber: 514,
+          lineNumber: 521,
           columnNumber: 11
         }, this),
         jsxDEV("div", { className: "fb-stats", children: [
           jsxDEV("div", { className: "fb-stat", children: [
             jsxDEV("b", { children: fmt(TOTAL) }, void 0, false, {
               fileName: "source.canvas.tsx",
-              lineNumber: 516,
+              lineNumber: 523,
               columnNumber: 38
             }, this),
             jsxDEV("span", { children: "novel dibandingkan" }, void 0, false, {
               fileName: "source.canvas.tsx",
-              lineNumber: 516,
+              lineNumber: 523,
               columnNumber: 57
             }, this)
           ] }, void 0, true, {
             fileName: "source.canvas.tsx",
-            lineNumber: 516,
+            lineNumber: 523,
             columnNumber: 13
           }, this),
           jsxDEV("div", { className: "fb-stat", children: [
             jsxDEV("b", { children: fmt(TAGS.length) }, void 0, false, {
               fileName: "source.canvas.tsx",
-              lineNumber: 517,
+              lineNumber: 524,
               columnNumber: 38
             }, this),
             jsxDEV("span", { children: "genre & trope" }, void 0, false, {
               fileName: "source.canvas.tsx",
-              lineNumber: 517,
+              lineNumber: 524,
               columnNumber: 63
             }, this)
           ] }, void 0, true, {
             fileName: "source.canvas.tsx",
-            lineNumber: 517,
+            lineNumber: 524,
             columnNumber: 13
           }, this),
           jsxDEV("div", { className: "fb-stat", children: [
             jsxDEV("b", { children: "Top 50" }, void 0, false, {
               fileName: "source.canvas.tsx",
-              lineNumber: 518,
+              lineNumber: 525,
               columnNumber: 38
             }, this),
             jsxDEV("span", { children: "novel paling mirip" }, void 0, false, {
               fileName: "source.canvas.tsx",
-              lineNumber: 518,
+              lineNumber: 525,
               columnNumber: 51
             }, this)
           ] }, void 0, true, {
             fileName: "source.canvas.tsx",
-            lineNumber: 518,
+            lineNumber: 525,
             columnNumber: 13
           }, this)
         ] }, void 0, true, {
           fileName: "source.canvas.tsx",
-          lineNumber: 515,
+          lineNumber: 522,
           columnNumber: 11
         }, this)
       ] }, void 0, true, {
         fileName: "source.canvas.tsx",
-        lineNumber: 511,
+        lineNumber: 518,
         columnNumber: 9
       }, this),
       jsxDEV("a", { className: "fb-back", href: HOME, target: "_top", children: "\u2039 Kembali ke Beranda Koleksi Baihe" }, void 0, false, {
         fileName: "source.canvas.tsx",
-        lineNumber: 521,
+        lineNumber: 528,
         columnNumber: 9
       }, this),
       jsxDEV("section", { className: "fb-panel", children: [
@@ -765,19 +771,19 @@ function LoadedApp() {
           "Novel acuan ",
           jsxDEV("small", { children: "tautan 52shuku atau judul" }, void 0, false, {
             fileName: "source.canvas.tsx",
-            lineNumber: 524,
+            lineNumber: 531,
             columnNumber: 49
           }, this)
         ] }, void 0, true, {
           fileName: "source.canvas.tsx",
-          lineNumber: 524,
+          lineNumber: 531,
           columnNumber: 11
         }, this),
         jsxDEV("div", { className: "fb-searchwrap", children: [
           jsxDEV("div", { className: "fb-searchbox", children: [
             jsxDEV("span", { className: "fb-ico", "aria-hidden": "true", children: "\u2315" }, void 0, false, {
               fileName: "source.canvas.tsx",
-              lineNumber: 527,
+              lineNumber: 534,
               columnNumber: 15
             }, this),
             jsxDEV(
@@ -810,7 +816,7 @@ function LoadedApp() {
               false,
               {
                 fileName: "source.canvas.tsx",
-                lineNumber: 528,
+                lineNumber: 535,
                 columnNumber: 15
               },
               this
@@ -824,18 +830,18 @@ function LoadedApp() {
               if (inputRef.current) inputRef.current.focus();
             }, children: "\xD7" }, void 0, false, {
               fileName: "source.canvas.tsx",
-              lineNumber: 551,
+              lineNumber: 558,
               columnNumber: 17
             }, this) : null
           ] }, void 0, true, {
             fileName: "source.canvas.tsx",
-            lineNumber: 526,
+            lineNumber: 533,
             columnNumber: 13
           }, this),
           suggestions.length ? jsxDEV("ul", { className: "fb-suggest", children: suggestions.map((b) => jsxDEV("li", { children: jsxDEV("button", { type: "button", className: "fb-sug", onClick: () => choose(b), children: [
             jsxDEV("b", { children: b.t }, void 0, false, {
               fileName: "source.canvas.tsx",
-              lineNumber: 559,
+              lineNumber: 566,
               columnNumber: 23
             }, this),
             jsxDEV("span", { children: [
@@ -844,25 +850,25 @@ function LoadedApp() {
               b.tg.length ? " \xB7 " + b.tg.slice(0, 3).map((t) => TAGS[t]).join(", ") : ""
             ] }, void 0, true, {
               fileName: "source.canvas.tsx",
-              lineNumber: 560,
+              lineNumber: 567,
               columnNumber: 23
             }, this)
           ] }, void 0, true, {
             fileName: "source.canvas.tsx",
-            lineNumber: 558,
+            lineNumber: 565,
             columnNumber: 21
           }, this) }, b.i, false, {
             fileName: "source.canvas.tsx",
-            lineNumber: 557,
+            lineNumber: 564,
             columnNumber: 19
           }, this)) }, void 0, false, {
             fileName: "source.canvas.tsx",
-            lineNumber: 555,
+            lineNumber: 562,
             columnNumber: 15
           }, this) : null
         ] }, void 0, true, {
           fileName: "source.canvas.tsx",
-          lineNumber: 525,
+          lineNumber: 532,
           columnNumber: 11
         }, this),
         jsxDEV("div", { className: "fb-toggles", children: [
@@ -872,13 +878,13 @@ function LoadedApp() {
           }, children: [
             jsxDEV("span", { className: "tick", children: usePages ? "\u2713" : "\u25CB" }, void 0, false, {
               fileName: "source.canvas.tsx",
-              lineNumber: 568,
+              lineNumber: 575,
               columnNumber: 168
             }, this),
             "Panjang halaman mirip"
           ] }, void 0, true, {
             fileName: "source.canvas.tsx",
-            lineNumber: 568,
+            lineNumber: 575,
             columnNumber: 13
           }, this),
           jsxDEV("button", { type: "button", className: hideSame ? "fb-chip on" : "fb-chip", "aria-pressed": hideSame, onClick: () => {
@@ -887,29 +893,29 @@ function LoadedApp() {
           }, children: [
             jsxDEV("span", { className: "tick", children: hideSame ? "\u2713" : "\u25CB" }, void 0, false, {
               fileName: "source.canvas.tsx",
-              lineNumber: 569,
+              lineNumber: 576,
               columnNumber: 168
             }, this),
             "Sembunyikan penulis yang sama"
           ] }, void 0, true, {
             fileName: "source.canvas.tsx",
-            lineNumber: 569,
+            lineNumber: 576,
             columnNumber: 13
           }, this)
         ] }, void 0, true, {
           fileName: "source.canvas.tsx",
-          lineNumber: 567,
+          lineNumber: 574,
           columnNumber: 11
         }, this),
         !src ? jsxDEV("div", { className: "fb-examples", children: [
           jsxDEV("span", { className: "lbl", children: "Coba:" }, void 0, false, {
             fileName: "source.canvas.tsx",
-            lineNumber: 573,
+            lineNumber: 580,
             columnNumber: 15
           }, this),
           jsxDEV("button", { type: "button", className: "fb-chip", onClick: () => runQuery("https://www.52shuku.net/gl/h1tT_2.html"), children: "Tautan bab h1tT_2.html" }, void 0, false, {
             fileName: "source.canvas.tsx",
-            lineNumber: 574,
+            lineNumber: 581,
             columnNumber: 15
           }, this),
           examples.map((t) => jsxDEV("button", { type: "button", className: "fb-chip", onClick: () => {
@@ -917,78 +923,78 @@ function LoadedApp() {
             if (b) choose(b);
           }, children: t }, t, false, {
             fileName: "source.canvas.tsx",
-            lineNumber: 576,
+            lineNumber: 583,
             columnNumber: 17
           }, this))
         ] }, void 0, true, {
           fileName: "source.canvas.tsx",
-          lineNumber: 572,
+          lineNumber: 579,
           columnNumber: 13
         }, this) : null,
         msg ? jsxDEV("div", { className: "fb-msg", children: msg }, void 0, false, {
           fileName: "source.canvas.tsx",
-          lineNumber: 580,
+          lineNumber: 587,
           columnNumber: 18
         }, this) : null
       ] }, void 0, true, {
         fileName: "source.canvas.tsx",
-        lineNumber: 523,
+        lineNumber: 530,
         columnNumber: 9
       }, this),
       src ? jsxDEV("div", { children: [
         jsxDEV("div", { className: "fb-sec", children: "Novel acuan" }, void 0, false, {
           fileName: "source.canvas.tsx",
-          lineNumber: 585,
+          lineNumber: 592,
           columnNumber: 13
         }, this),
         jsxDEV("article", { className: "fb-card ref", style: { ["--acc"]: coverColor(src.t) }, children: [
           jsxDEV("div", { className: "fb-top", children: [
             jsxDEV("div", { className: "fb-book", style: { background: coverColor(src.t) }, "aria-hidden": "true", children: initial(src.t) }, void 0, false, {
               fileName: "source.canvas.tsx",
-              lineNumber: 588,
+              lineNumber: 595,
               columnNumber: 17
             }, this),
             jsxDEV("div", { className: "fb-h", children: [
               jsxDEV("h3", { className: "fb-t", children: src.t }, void 0, false, {
                 fileName: "source.canvas.tsx",
-                lineNumber: 590,
+                lineNumber: 597,
                 columnNumber: 19
               }, this),
               src.o ? jsxDEV("div", { className: "fb-o", children: src.o }, void 0, false, {
                 fileName: "source.canvas.tsx",
-                lineNumber: 591,
+                lineNumber: 598,
                 columnNumber: 28
               }, this) : null
             ] }, void 0, true, {
               fileName: "source.canvas.tsx",
-              lineNumber: 589,
+              lineNumber: 596,
               columnNumber: 17
             }, this),
             jsxDEV("span", { className: src.len ? "fb-pages" : "fb-pages none", children: src.len ? fmt(src.len) + " hlm" : "hlm ?" }, void 0, false, {
               fileName: "source.canvas.tsx",
-              lineNumber: 593,
+              lineNumber: 600,
               columnNumber: 17
             }, this)
           ] }, void 0, true, {
             fileName: "source.canvas.tsx",
-            lineNumber: 587,
+            lineNumber: 594,
             columnNumber: 15
           }, this),
           jsxDEV("div", { className: "fb-a", children: [
             "Penulis: ",
             jsxDEV("b", { children: src.a || "\u2014" }, void 0, false, {
               fileName: "source.canvas.tsx",
-              lineNumber: 595,
+              lineNumber: 602,
               columnNumber: 46
             }, this)
           ] }, void 0, true, {
             fileName: "source.canvas.tsx",
-            lineNumber: 595,
+            lineNumber: 602,
             columnNumber: 15
           }, this),
           jsxDEV(Badges, { b: src }, void 0, false, {
             fileName: "source.canvas.tsx",
-            lineNumber: 596,
+            lineNumber: 603,
             columnNumber: 15
           }, this),
           src.tg.length ? jsxDEV("div", { children: [
@@ -997,11 +1003,11 @@ function LoadedApp() {
               TAGS[t]
             ] }, t, true, {
               fileName: "source.canvas.tsx",
-              lineNumber: 601,
+              lineNumber: 608,
               columnNumber: 23
             }, this)) }, void 0, false, {
               fileName: "source.canvas.tsx",
-              lineNumber: 599,
+              lineNumber: 606,
               columnNumber: 19
             }, this),
             jsxDEV("p", { className: "fb-hint", children: [
@@ -1009,65 +1015,62 @@ function LoadedApp() {
               boost.length ? " Ditekankan: " + boost.map((t) => TAGS[t]).join(", ") + "." : ""
             ] }, void 0, true, {
               fileName: "source.canvas.tsx",
-              lineNumber: 604,
+              lineNumber: 611,
               columnNumber: 19
             }, this)
           ] }, void 0, true, {
             fileName: "source.canvas.tsx",
-            lineNumber: 598,
+            lineNumber: 605,
             columnNumber: 17
           }, this) : null,
           jsxDEV(Shelves, { b: src }, void 0, false, {
             fileName: "source.canvas.tsx",
-            lineNumber: 607,
+            lineNumber: 614,
             columnNumber: 15
           }, this),
           jsxDEV(Synopsis, { text: synopsisOf(src, full), open: !!openSyn[-1], toggle: () => setOpenSyn((o) => ({ ...o, [-1]: !o[-1] })), loading: loadingSyn }, void 0, false, {
             fileName: "source.canvas.tsx",
-            lineNumber: 608,
+            lineNumber: 615,
             columnNumber: 15
           }, this),
           src.u ? jsxDEV("div", { className: "fb-cardactions", children: [jsxDEV("a", { className: "fb-btn", href: src.u, target: "_blank", rel: "noopener noreferrer", children: hostLabel(src.u) }, void 0, false, {
             fileName: "source.canvas.tsx",
-            lineNumber: 611,
+            lineNumber: 618,
             columnNumber: 19
           }, this), jsxDEV(CopyLinkButton, { url: src.u }, void 0, false, {
-            fileName: "source.canvas.tsx",
-            lineNumber: 611,
-            columnNumber: 40
           }, this)] }, void 0, true, {
             fileName: "source.canvas.tsx",
-            lineNumber: 610,
+            lineNumber: 617,
             columnNumber: 17
           }, this) : null
         ] }, void 0, true, {
           fileName: "source.canvas.tsx",
-          lineNumber: 586,
+          lineNumber: 593,
           columnNumber: 13
         }, this),
         jsxDEV("div", { className: "fb-summary", children: [
           jsxDEV("b", { children: visible.length }, void 0, false, {
             fileName: "source.canvas.tsx",
-            lineNumber: 617,
+            lineNumber: 624,
             columnNumber: 15
           }, this),
           " dari ",
           jsxDEV("b", { children: ranked.length }, void 0, false, {
             fileName: "source.canvas.tsx",
-            lineNumber: 617,
+            lineNumber: 624,
             columnNumber: 44
           }, this),
           " novel paling mirip dengan ",
           jsxDEV("b", { children: src.t }, void 0, false, {
             fileName: "source.canvas.tsx",
-            lineNumber: 617,
+            lineNumber: 624,
             columnNumber: 93
           }, this),
           hideSame ? " \xB7 penulis yang sama disembunyikan" : " \xB7 termasuk penulis yang sama",
           usePages ? " \xB7 panjang halaman ikut diperhitungkan" : ""
         ] }, void 0, true, {
           fileName: "source.canvas.tsx",
-          lineNumber: 616,
+          lineNumber: 623,
           columnNumber: 13
         }, this),
         jsxDEV("div", { className: "fb-grid", children: visible.map((h, idx) => {
@@ -1077,28 +1080,28 @@ function LoadedApp() {
             jsxDEV("div", { className: "fb-top", children: [
               jsxDEV("div", { className: "fb-rank", children: idx + 1 }, void 0, false, {
                 fileName: "source.canvas.tsx",
-                lineNumber: 629,
+                lineNumber: 636,
                 columnNumber: 23
               }, this),
               jsxDEV("div", { className: "fb-book", style: { background: coverColor(b.t) }, "aria-hidden": "true", children: initial(b.t) }, void 0, false, {
                 fileName: "source.canvas.tsx",
-                lineNumber: 630,
+                lineNumber: 637,
                 columnNumber: 23
               }, this),
               jsxDEV("div", { className: "fb-h", children: [
                 jsxDEV("h3", { className: "fb-t", children: b.t }, void 0, false, {
                   fileName: "source.canvas.tsx",
-                  lineNumber: 632,
+                  lineNumber: 639,
                   columnNumber: 25
                 }, this),
                 b.o ? jsxDEV("div", { className: "fb-o", children: b.o }, void 0, false, {
                   fileName: "source.canvas.tsx",
-                  lineNumber: 633,
+                  lineNumber: 640,
                   columnNumber: 32
                 }, this) : null
               ] }, void 0, true, {
                 fileName: "source.canvas.tsx",
-                lineNumber: 631,
+                lineNumber: 638,
                 columnNumber: 23
               }, this),
               jsxDEV("div", { className: "fb-pct", children: [
@@ -1107,48 +1110,48 @@ function LoadedApp() {
                   "%"
                 ] }, void 0, true, {
                   fileName: "source.canvas.tsx",
-                  lineNumber: 635,
+                  lineNumber: 642,
                   columnNumber: 47
                 }, this),
                 jsxDEV("span", { children: "mirip" }, void 0, false, {
                   fileName: "source.canvas.tsx",
-                  lineNumber: 635,
+                  lineNumber: 642,
                   columnNumber: 62
                 }, this)
               ] }, void 0, true, {
                 fileName: "source.canvas.tsx",
-                lineNumber: 635,
+                lineNumber: 642,
                 columnNumber: 23
               }, this)
             ] }, void 0, true, {
               fileName: "source.canvas.tsx",
-              lineNumber: 628,
+              lineNumber: 635,
               columnNumber: 21
             }, this),
             jsxDEV("div", { className: "fb-why", children: [
               why.length ? jsxDEV("span", { children: [
                 jsxDEV("b", { children: "Sama di:" }, void 0, false, {
                   fileName: "source.canvas.tsx",
-                  lineNumber: 638,
+                  lineNumber: 645,
                   columnNumber: 43
                 }, this),
                 " ",
                 why.join(", ")
               ] }, void 0, true, {
                 fileName: "source.canvas.tsx",
-                lineNumber: 638,
+                lineNumber: 645,
                 columnNumber: 37
               }, this) : jsxDEV("span", { children: [
                 jsxDEV("b", { children: "Mirip di:" }, void 0, false, {
                   fileName: "source.canvas.tsx",
-                  lineNumber: 638,
+                  lineNumber: 645,
                   columnNumber: 91
                 }, this),
                 " nuansa sinopsis",
                 h.words.length ? " (" + h.words.join(", ") + ")" : ""
               ] }, void 0, true, {
                 fileName: "source.canvas.tsx",
-                lineNumber: 638,
+                lineNumber: 645,
                 columnNumber: 85
               }, this),
               why.length && h.words.length ? jsxDEV("span", { children: [
@@ -1156,7 +1159,7 @@ function LoadedApp() {
                 h.words.join(", ")
               ] }, void 0, true, {
                 fileName: "source.canvas.tsx",
-                lineNumber: 639,
+                lineNumber: 646,
                 columnNumber: 55
               }, this) : null,
               h.pageClose ? jsxDEV("span", { children: [
@@ -1165,83 +1168,80 @@ function LoadedApp() {
                 " hlm)"
               ] }, void 0, true, {
                 fileName: "source.canvas.tsx",
-                lineNumber: 640,
+                lineNumber: 647,
                 columnNumber: 38
               }, this) : null
             ] }, void 0, true, {
               fileName: "source.canvas.tsx",
-              lineNumber: 637,
+              lineNumber: 644,
               columnNumber: 21
             }, this),
             jsxDEV("div", { className: "fb-a", children: [
               "Penulis: ",
               jsxDEV("b", { children: b.a || "\u2014" }, void 0, false, {
                 fileName: "source.canvas.tsx",
-                lineNumber: 642,
+                lineNumber: 649,
                 columnNumber: 52
               }, this),
               b.len ? " \xB7 " + fmt(b.len) + " halaman" : ""
             ] }, void 0, true, {
               fileName: "source.canvas.tsx",
-              lineNumber: 642,
+              lineNumber: 649,
               columnNumber: 21
             }, this),
             jsxDEV(Badges, { b }, void 0, false, {
               fileName: "source.canvas.tsx",
-              lineNumber: 643,
+              lineNumber: 650,
               columnNumber: 21
             }, this),
             b.tg.length ? jsxDEV("div", { className: "fb-tags", children: b.tg.map((t) => jsxDEV("span", { className: h.shared.indexOf(t) >= 0 ? "fb-tag shared" : "fb-tag", children: TAGS[t] }, t, false, {
               fileName: "source.canvas.tsx",
-              lineNumber: 646,
+              lineNumber: 653,
               columnNumber: 42
             }, this)) }, void 0, false, {
               fileName: "source.canvas.tsx",
-              lineNumber: 645,
+              lineNumber: 652,
               columnNumber: 23
             }, this) : null,
             jsxDEV(Shelves, { b }, void 0, false, {
               fileName: "source.canvas.tsx",
-              lineNumber: 649,
+              lineNumber: 656,
               columnNumber: 21
             }, this),
             jsxDEV(Synopsis, { text: synopsisOf(b, full), open: !!openSyn[b.i], toggle: () => setOpenSyn((o) => ({ ...o, [b.i]: !o[b.i] })), loading: loadingSyn }, void 0, false, {
               fileName: "source.canvas.tsx",
-              lineNumber: 650,
+              lineNumber: 657,
               columnNumber: 21
             }, this),
             jsxDEV("div", { className: "fb-cardactions", children: [
               b.u ? jsxDEV("a", { className: "fb-btn", href: b.u, target: "_blank", rel: "noopener noreferrer", children: hostLabel(b.u) }, void 0, false, {
                 fileName: "source.canvas.tsx",
-                lineNumber: 652,
+                lineNumber: 659,
                 columnNumber: 30
               }, this) : null,
               b.u ? jsxDEV(CopyLinkButton, { url: b.u }, void 0, false, {
-                fileName: "source.canvas.tsx",
-                lineNumber: 652,
-                columnNumber: 60
               }, this) : null,
               jsxDEV("button", { type: "button", className: "fb-btn alt", onClick: () => {
                 choose(b);
                 window.scrollTo({ top: 0, behavior: "smooth" });
               }, children: "Cari yang mirip ini" }, void 0, false, {
                 fileName: "source.canvas.tsx",
-                lineNumber: 653,
+                lineNumber: 660,
                 columnNumber: 23
               }, this)
             ] }, void 0, true, {
               fileName: "source.canvas.tsx",
-              lineNumber: 651,
+              lineNumber: 658,
               columnNumber: 21
             }, this)
           ] }, b.i, true, {
             fileName: "source.canvas.tsx",
-            lineNumber: 627,
+            lineNumber: 634,
             columnNumber: 19
           }, this);
         }) }, void 0, false, {
           fileName: "source.canvas.tsx",
-          lineNumber: 622,
+          lineNumber: 629,
           columnNumber: 13
         }, this),
         ranked.length > limit ? jsxDEV("div", { className: "fb-more", children: jsxDEV("button", { type: "button", className: "fb-morebtn", onClick: () => setLimit(MAXR), children: [
@@ -1250,30 +1250,30 @@ function LoadedApp() {
           " novel"
         ] }, void 0, true, {
           fileName: "source.canvas.tsx",
-          lineNumber: 660,
+          lineNumber: 667,
           columnNumber: 40
         }, this) }, void 0, false, {
           fileName: "source.canvas.tsx",
-          lineNumber: 660,
+          lineNumber: 667,
           columnNumber: 15
         }, this) : null,
         !ranked.length ? jsxDEV("div", { className: "fb-empty", children: "Tidak ada novel lain yang bisa dibandingkan untuk acuan ini." }, void 0, false, {
           fileName: "source.canvas.tsx",
-          lineNumber: 662,
+          lineNumber: 669,
           columnNumber: 31
         }, this) : null
       ] }, void 0, true, {
         fileName: "source.canvas.tsx",
-        lineNumber: 584,
+        lineNumber: 591,
         columnNumber: 11
       }, this) : jsxDEV("div", { className: "fb-empty", children: "Belum ada novel acuan. Tempel tautan 52shuku atau ketik judul novel untuk melihat Baihe yang paling mirip." }, void 0, false, {
         fileName: "source.canvas.tsx",
-        lineNumber: 665,
+        lineNumber: 672,
         columnNumber: 11
       }, this),
       jsxDEV("p", { className: "fb-note", children: "Persentase kemiripan dihitung di perangkatmu dari kesamaan genre & trope (bobot terbesar), kemiripan kata pada judul dan sinopsis bahasa Indonesia, serta kedekatan jumlah halaman bila opsi itu aktif. Novel peringkat teratas dijadikan patokan 99%." }, void 0, false, {
         fileName: "source.canvas.tsx",
-        lineNumber: 668,
+        lineNumber: 675,
         columnNumber: 9
       }, this),
       jsxDEV("div", { className: "fb-foot", children: [
@@ -1282,17 +1282,17 @@ function LoadedApp() {
         " novel"
       ] }, void 0, true, {
         fileName: "source.canvas.tsx",
-        lineNumber: 669,
+        lineNumber: 676,
         columnNumber: 9
       }, this)
     ] }, void 0, true, {
       fileName: "source.canvas.tsx",
-      lineNumber: 510,
+      lineNumber: 517,
       columnNumber: 7
     }, this)
   ] }, void 0, true, {
     fileName: "source.canvas.tsx",
-    lineNumber: 508,
+    lineNumber: 515,
     columnNumber: 5
   }, this);
 }
@@ -1325,34 +1325,34 @@ function App() {
     return jsxDEV("div", { className: dark ? "fb-root fb-dark" : "fb-root", children: [
       jsxDEV("style", { children: css }, void 0, false, {
         fileName: "source.canvas.tsx",
-        lineNumber: 697,
+        lineNumber: 704,
         columnNumber: 9
       }, this),
       jsxDEV("div", { className: "fb-wrap", children: [
         jsxDEV("a", { className: "fb-back", href: HOME, target: "_top", children: "\u2039 Kembali ke Beranda Koleksi Baihe" }, void 0, false, {
           fileName: "source.canvas.tsx",
-          lineNumber: 699,
+          lineNumber: 706,
           columnNumber: 11
         }, this),
         jsxDEV("div", { className: "fb-empty", children: failed ? "Data koleksi gagal dimuat. Coba muat ulang halaman." : "Memuat indeks novel\u2026" }, void 0, false, {
           fileName: "source.canvas.tsx",
-          lineNumber: 700,
+          lineNumber: 707,
           columnNumber: 11
         }, this)
       ] }, void 0, true, {
         fileName: "source.canvas.tsx",
-        lineNumber: 698,
+        lineNumber: 705,
         columnNumber: 9
       }, this)
     ] }, void 0, true, {
       fileName: "source.canvas.tsx",
-      lineNumber: 696,
+      lineNumber: 703,
       columnNumber: 7
     }, this);
   }
   return jsxDEV(LoadedApp, {}, void 0, false, {
     fileName: "source.canvas.tsx",
-    lineNumber: 705,
+    lineNumber: 712,
     columnNumber: 10
   }, this);
 }
