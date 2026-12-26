@@ -323,6 +323,24 @@ def main():
         'books': out_rows,
         'fields': ['title', 'orig', 'author', 'genre', 'pages', 'likes', 'fav', 'status', 'tags', 'shelves', 'url', 'synId', 'newest', 'extra'],
     }
+    # Tag kurasi: Menyamar Jadi Laki-Laki (tokoh perempuan yang menyamar sebagai laki-laki).
+    # Daftar URL disimpan di scripts/menyamar-jadi-laki-laki-urls.json agar tag tidak hilang saat indeks dibangun ulang.
+    disguise_path = os.path.join(ROOT, 'scripts', 'menyamar-jadi-laki-laki-urls.json')
+    if os.path.exists(disguise_path):
+        disguise_urls = set(json.load(open(disguise_path, encoding='utf-8')))
+        disguise_name = 'Menyamar Jadi Laki-Laki'
+        if disguise_name not in tidx:
+            intern(tags, tidx, disguise_name)
+            data['tagCounts'].append(0)
+        did = tidx[disguise_name]
+        added = 0
+        for row in data['books']:
+            if row[10] in disguise_urls and did not in row[8]:
+                row[8] = sorted(row[8] + [did])
+                added += 1
+        data['tagCounts'][did] = sum(1 for row in data['books'] if did in row[8])
+        data['tags'] = tags
+
     raw = json.dumps(data, ensure_ascii=False, separators=(',', ':')).encode('utf-8')
     with gzip.open(OUT, 'wb', compresslevel=9) as f:
         f.write(raw)
