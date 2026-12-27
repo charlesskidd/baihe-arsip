@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#9D174D"/>
+  <!-- gold lower page edges -->
+  <path d="M256 352
+           C210 326 156 322 108 340
+           L108 366
+           C156 348 210 352 256 380
+           C302 352 356 348 404 366
+           L404 340
+           C356 322 302 326 256 352 Z"
+        fill="#EAB308"/>
+  <!-- cream open pages -->
+  <path d="M256 156
+           C214 128 160 122 108 142
+           L108 338
+           C156 320 210 324 256 350
+           C302 324 356 320 404 338
+           L404 142
+           C352 122 298 128 256 156 Z"
+        fill="#F5E6C8"/>
+  <!-- gold spine, joining both pages -->
+  <path d="M256 158 C252 220 252 292 256 348" fill="none" stroke="#EAB308" stroke-width="16" stroke-linecap="round"/>
+  <!-- bold page rules -->
+  <g fill="none" stroke="#1B2A4A" stroke-width="14" stroke-linecap="round" opacity="0.22">
+    <path d="M146 206 C180 194 214 198 234 212"/>
+    <path d="M146 252 C180 240 214 244 234 258"/>
+    <path d="M146 298 C180 286 214 290 234 304"/>
+    <path d="M366 206 C332 194 298 198 278 212"/>
+    <path d="M366 252 C332 240 298 244 278 258"/>
+    <path d="M366 298 C332 286 298 290 278 304"/>
+  </g>
+</svg>
