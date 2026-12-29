@@ -8,17 +8,17 @@ function isQuickWear(b) {
 const HOME = "../index.html";
 const STORE = "";
 const MIRIP = "./f8938233-caee-4e71-9ae4-53e151af82b3.html";
-const COVERS = ["#c2557f", "#7c6bd6", "#0f8a7a", "#d4762a", "#4f6fd8", "#b0446f", "#2f8f5b", "#a8558f"];
+const COVERS = ["var(--cover-1)", "var(--cover-2)", "var(--cover-3)", "var(--cover-4)", "var(--cover-5)", "var(--cover-6)", "var(--cover-7)", "var(--cover-8)"];
 const PREVIEW_JSON = '{"v":1,"preview":true,"tags":["Modern","Romantis Manis","Cinta Sejati","Dunia Hiburan","Kuno / Kerajaan","ABO","Pasangan Serasi","Terlahir Kembali","Pasangan Lebih Muda","Horor & Supranatural","Bikin Puas","Saling Dominan","Kiamat","Pernikahan Kontrak","Tokoh Utama Seme","Masa Remaja","Kakak Perempuan Dewasa","Kiamat & Sci-Fi","Anak Kesayangan Langit","Aliran Tak Terbatas","Sudut pandang uke","Bertahan Hidup","Kemampuan Khusus"],"authors":["Ju\xE9 G\u0113 (\u7EDD\u6B4C)","L S\xEC X X\u012B Y (L\u6CD7X\u6C50Y)","Y\u0101o Y\u01D4 Zh\xE9 (\u592D\u4E0E\u6298)","M\xF9 Xu\u011B H\xE9ng (\u7A46\u96EA\u8861)","F\xE8ng \u0100 F\xE8ng (\u51E4\u963F\u51E4)","Y\xEC Xi\u01CEng B\xF9 D\xE0o (\u610F\u60F3\u4E0D\u5230)","Q\xEDn S\xEC (\u79E6\u5BFA)","W\u016B Zi Sh\xEC Gu\u01D0 (\u5DEB\u5B50\u662F\u9B3C)"],"genres":["Modern","Infinite Flow / Survival","Dunia Hiburan","Kiamat","ABO"],"statuses":["Tamat","Berlanjut","Dihentikan"],"shelves":[["ac29e7fc-30f7-4d90-b743-5aee33bcaf3b","Rak 4 \xB7 Baihe Infinite Flow & Misteri/Horor","rak"],["6535072f-a839-480a-9eb2-1a81f475f3e1","Rak 12 \xB7 Baihe Dunia Kiamat & Survival","rak"],["31633dd6-eaac-439b-88b1-3dfa1e80ee90","Rak 32 \xB7 Baihe Dunia Hiburan, Selebriti & Musik (Part 3)","rak"],["5ed1697a-5adb-41c3-a02f-3475addbf577","Rak 44 \xB7 Baihe Koleksi Pilihan 52shuku (Part 6)","rak"],["e565203f-30f4-44fb-b70a-603c67b3039a","Rak 79 \xB7 Baihe Romansa Modern dari 52shuku (Bagian 18)","rak"],["e6e19c6d-2f7b-47a4-8bcb-fbc99b590ca9","Rak 86 \xB7 Baihe Romansa Modern dari 52shuku (Bagian 25)","rak"],["dfb88fa8-4b98-4a4f-a790-84459d32759e","Rak 94 \xB7 Baihe Dunia Hiburan dari 52shuku (Bagian 6)","rak"],["1e823379-c876-408e-9af9-956bcade6db9","Rak 112 \xB7 Baihe Fantasi, Kultivasi, dan Dunia Lain dari 52shuku (Bagian 1)","rak"],["e6add9d7-9a91-4859-bd17-c4d7f5d2f798","Rak Favorit 01","fav"],["39b4fe9b-489a-4a27-98ec-994d287346e5","Baihe Terbaru Update","baru"]],"books":[["Lampu Latar [Terlahir Kembali]","\u9006\u5149[\u91CD\u751F] \xB7 N\xEC Gu\u0101ng [ Zh\xF2ng Sh\u0113ng ]",2,2,467,4352,6,0,[1,3,7,10,14,16],[[8,"Favorit #6"],[6,""]],"https://www.52shuku.net/gl/h1tT.html","n94-038",0,{}],["Memang Kenapa Kalau Aku Dingin di Kiamat? Siapa pun yang Mengganggu Istriku Harus Mati","\u672B\u4E16\u51B7\u8840\u600E\u4E48\u4E86\uFF1F\u60F9\u6211\u8001\u5A46\u90FD\u5F97\u6B7B \xB7 M\xF2 Sh\xEC L\u011Bng Xu\xE8 Z\u011Bn Me Le\uFF1F R\u011B W\u01D2 L\u01CEo P\xF3 D\u014Du D\xE9 S\u01D0",3,3,373,4098,7,0,[12,17,20,21,22],[[8,"Favorit #7"],[1,""]],"https://www.52shuku.net/gl/08_b/bkb9E.html","r15-28",0,{"alt":["Apa salahnya berdarah dingin di kiamat? Mengacaukan istri saya sudah mati"]}],["Infinite: Aku Punya Sosok Berbaju Merah","\u65E0\u9650\u4E4B\u6211\u6709\u7EA2\u8863gl \xB7 W\xFA Xi\xE0n Zh\u012B W\u01D2 Y\u01D2u H\xF3ng Y\u012B",1,1,277,5048,3,0,[9,17,19,21],[[8,"Favorit #3"],[0,""]],"https://www.52shuku.net/gl/h0Ll.html","r7-10-infinite-i-have-the-woman-in-red",0,{"alt":["Infinite: I Have the Woman in Red","Tanpa batas, saya punya Red Clothes"]}],["Masih Ada Cara Seperti Ini di Dunia Hiburan?","\u5A31\u4E50\u5708\u8FD8\u6709\u8FD9\u79CD\u64CD\u4F5C\uFF1F \xB7 Y\xFA L\xE8 Qu\u0101n H\xE1i Y\u01D2u Zh\xE8 Zh\u01D2ng C\u0101o Zu\xF2\uFF1F",4,2,151,8172,10,0,[0,3,4],[[8,"Favorit #10"],[2,""]],"https://www.52shuku.net/gl/19279.html","r35-085",0,{"alt":["Apakah benar-benar ada hal seperti itu di dunia hiburan?"]}],["Kelanjutan Jiwa yang Kembali","\u5F52\u9B42\u7EED \xB7 Gu\u012B H\xFAn X\xF9",0,0,202,11982,1,0,[0],[[8,"Favorit #1"],[3,""]],"https://www.52shuku.net/gl/6110.html","r47-012",0,{"alt":["Jiwa yang kembali terus berlanjut"]}],["Bermigrasi sebagai A untuk melarikan diri dari plot dan ditipu oleh tokoh utama wanita","\u7A7F\u6210\u6E23A\u9003\u907F\u5267\u60C5\u88AB\u5973\u4E3B\u5957\u8DEF\u4E86GL \xB7 Chu\u0101n Ch\xE9ng Zh\u0101 A T\xE1o B\xEC J\xF9 Q\xEDng B\xE8i N\u01DA Zh\u01D4 T\xE0o L\xF9 Le GL",5,4,140,911,12,0,[0,5,8,11,13,18],[[8,"Favorit #12"],[7,""],[9,""]],"https://www.52shuku.net/gl/19_b/bkg1p.html","n112-002",20261219973,{"alt":["Menjelma Jadi Alpha Brengsek untuk Menghindari Alur, Malah Dijebak Tokoh Utama"]}],["Apa pun yang aku inginkan","\u987A\u6211\u5FC3\u610F \xB7 Sh\xF9n W\u01D2 X\u012Bn Y\xEC",6,0,168,0,0,0,[0,1,2,6],[[4,""]],"https://www.52shuku.net/gl/b/bjKSF.html","n79-027",0,{}],["Pemandangan salju","\u96EA\u666F \xB7 Xu\u011B J\u01D0ng",7,0,20,0,0,0,[0,15],[[5,""]],"https://www.52shuku.net/gl/19928.html","n86-011",0,{}]],"syn":{"n94-038":"Sinopsis satu kalimat: Dunia melihatku tak berharga, tapi aku mekar seperti mawar Pengingat ramah: Novel ini dramatis, tolong jangan terlalu serius. Jika ada kekurangan logis, tolong diskusikan secara rasional. Jauhi troll! Atasan kelas atas yang menakjubkan d","r15-28":"[Seri Alam Ilahi Bagian 4 | Tokoh utama wanita ganda + perspektif bawah utama + kemampuan supranatural + 1V1HE + Karakter Ganda Murni | Dasar lembut yang bisa meniru apa saja dan memiliki energi batin yang kuat X Atasan berdarah dingin yang membunuh secara lia","r7-10-infinite-i-have-the-woman-in-red":"Jiang Xiaoli baru saja terbangun tengah malam dengan menahan urin dan mendorong pintu kamar mandi saat dia pergi ke kamar mandi, lalu dia berakhir di dunia yang menakutkan. Dan fakta membuktikan bahwa ketika seseorang sial, mereka akan tetap sial dalam apa pun","r35-085":"Sebelum Kesusahan Kematian\u2014 Yan Zhen berkata kepada Zhao Baoshang: Putri! Tolong pastikan aku tetap di sisimu. Yan Zhen berkata kepada wartawan dan media: Benar, Zhao Baoshang adalah dewiku. Aku masuk ke industri hiburan hanya karena dia. Yan Zhen berkata kepa","r47-012":"Salinan sementara: Cerita ini tentang apa yang terjadi setelah jiwa kembali, dengan You Qingwei sebagai protagonis, menggambarkan kehidupan mereka setelah kembali ke kota, dengan tema emosional sebagai fokus utama dan drama sebagai pelengkap. Baiklah, meskipun","n112-002":"Setelah delapan tahun berjuang di industri hiburan, Du Bai, sebagai orang yang tidak dikenal, memutuskan untuk meninggalkan industri dan membiarkan dirinya pergi, tidak ingin memanjakan siapa pun. Dalam sebuah acara varietas, rekan-rekannya bertanya apakah dia","n79-027":"Pertama kali Meng Buqing bertemu Ji Wan, Wanita itu, delapan tahun lebih tua darinya, berambut lurus panjang, bibir merah menawan, dan koper yang ia bawa bernilai lima digit. Indah dan penuh kehidupan, seperti ratu jahat dari dongeng. Dia berkata,\\"Kamu bisa me","n86-011":"Pada malam yang sangat bising, saya melarikan diri dari rumah.\\n\\nHari musim dingin. Pada malam yang sangat bising, saya melarikan diri dari rumah. Saya buru-buru mengemas barang bawaan, begitu cemas sampai saya bahkan tidak mengenakan mantel, dan menyeret baran"}}';
 const CSS = `
-.fb-root{--bg:#ffffff;--ink:#1f2933;--card:#ffffff;--hero2:#ffffff;--heroB:#f3d6e2;--title:#5a2340;--sub:#4b5a63;--statB:#f0dde6;--accent:#b0446f;--muted:#5b6b73;--sbB:#f0cddd;--sbBg:#fffafb;--clearBg:#fbeaf1;--toolB:#ecd9e2;--secB:#eee1e7;--chipBg:#ffffff;--chipInk:#5b4a53;--soft:#fdf6f9;--line:#f1e4ea;--foot:#8a979c;--teal:#0f7f78;--tealBg:#e6f6f3;--rose:#b0446f;--roseBg:#fbeaf1;--shadow:rgba(90,35,64,0.06);background:var(--bg);color:var(--ink);min-height:100vh;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans",sans-serif;-webkit-text-size-adjust:100%;overflow-x:hidden}
-.fb-root.fb-dark{--bg:BG;--ink:INK;--card:CARD;--hero2:BG;--heroB:color-mix(in srgb,#c2557f 38%,BG);--title:color-mix(in srgb,#f6c6d8 80%,INK);--sub:SUB;--statB:BORDER;--accent:#f09bbb;--muted:SUB;--sbB:color-mix(in srgb,#c2557f 42%,BG);--sbBg:SUBTLE;--clearBg:color-mix(in srgb,#c2557f 20%,BG);--toolB:BORDER;--secB:BORDER;--chipBg:SUBTLE;--chipInk:SUB;--soft:SUBTLE;--line:BORDER;--foot:SUB;--teal:#4fd1c5;--tealBg:color-mix(in srgb,#0f9d94 20%,BG);--rose:#f09bbb;--roseBg:color-mix(in srgb,#c2557f 20%,BG);--shadow:rgba(0,0,0,0.3)}
+.fb-root{--bg:var(--p-bg);--ink:var(--p-text);--card:var(--p-surface);--hero2:var(--p-surface);--heroB:var(--p-border);--title:var(--p-primary-dark);--sub:var(--p-muted);--statB:var(--p-border);--accent:var(--p-primary);--muted:var(--p-muted);--sbB:var(--p-border);--sbBg:var(--p-surface);--clearBg:var(--p-tint);--toolB:var(--p-border);--secB:var(--p-border);--chipBg:var(--p-tint);--chipInk:var(--p-primary);--soft:var(--p-tint-2);--line:var(--p-border);--foot:var(--p-muted);--teal:var(--p-primary);--tealBg:var(--p-tint);--rose:var(--p-primary);--roseBg:var(--p-tint);--shadow:var(--p-shadow);background:var(--bg);color:var(--ink);min-height:100vh;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans",sans-serif;-webkit-text-size-adjust:100%;overflow-x:hidden}
+.fb-root.fb-dark{--bg:BG;--ink:INK;--card:CARD;--hero2:var(--p-surface);--heroB:var(--p-border);--title:var(--p-primary-dark);--sub:SUB;--statB:BORDER;--accent:var(--p-primary);--muted:SUB;--sbB:var(--p-border);--sbBg:SUBTLE;--clearBg:var(--p-tint);--toolB:BORDER;--secB:BORDER;--chipBg:SUBTLE;--chipInk:SUB;--soft:SUBTLE;--line:BORDER;--foot:SUB;--teal:var(--p-primary);--tealBg:var(--p-tint);--rose:var(--p-primary);--roseBg:var(--p-tint);--shadow:var(--p-shadow)}
 .fb-root *{box-sizing:border-box}
 .fb-wrap{max-width:860px;margin:0 auto;padding:16px 14px 48px}
-.fb-hero{border-radius:20px;padding:22px 20px 20px;background:linear-gradient(135deg,#fdeef4 0%,var(--hero2) 55%,#e6faf7 100%);border:1px solid var(--heroB);box-shadow:0 6px 20px rgba(194,85,127,0.08)}
-.fb-dark .fb-hero{background:linear-gradient(135deg,color-mix(in srgb,#c2557f 20%,BG) 0%,BG 55%,color-mix(in srgb,#0f9d94 14%,BG) 100%)}
-.fb-kicker{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#c2557f}
-.fb-dark .fb-kicker{color:#f09bbb}
+.fb-hero{border-radius:20px;padding:22px 20px 20px;background:var(--p-surface);border:1px solid var(--heroB);box-shadow:0 6px 20px rgba(var(--p-shadow-rgb),0.08)}
+.fb-dark .fb-hero{background:var(--p-surface)}
+.fb-kicker{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--p-primary)}
+.fb-dark .fb-kicker{color:var(--p-primary)}
 .fb-title{margin:4px 0 6px;font-size:27px;line-height:1.18;font-weight:900;color:var(--title)}
 .fb-sub{margin:0;font-size:14.5px;line-height:1.55;color:var(--sub)}
 .fb-stats{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
@@ -33,35 +33,35 @@ const CSS = `
 .fb-group:first-of-type{margin-top:0}
 .fb-chips{display:flex;flex-wrap:wrap;gap:7px}
 .fb-chip{border:1px solid var(--toolB);background:var(--chipBg);color:var(--chipInk);font:inherit;font-size:13px;font-weight:700;border-radius:999px;padding:7px 12px;cursor:pointer;line-height:1.3;min-height:38px;max-width:100%;display:inline-flex;align-items:center;gap:6px}
-.fb-chip.on{background:#b0446f;border-color:#b0446f;color:#ffffff}
-.fb-chip.nofav.on{background:#5b4a8a;border-color:#5b4a8a;color:#ffffff}
-.fb-dark .fb-chip.nofav.on{background:#7b68b8;border-color:#7b68b8;color:#ffffff}
-.fb-dark .fb-chip.on{background:#c2557f;border-color:#c2557f}
+.fb-chip.on{background:var(--p-primary);border-color:var(--p-primary);color:var(--p-on-primary)}
+.fb-chip.nofav.on{background:var(--p-primary);border-color:var(--p-primary);color:var(--p-on-primary)}
+.fb-dark .fb-chip.nofav.on{background:var(--p-primary);border-color:var(--p-primary);color:var(--p-on-primary)}
+.fb-dark .fb-chip.on{background:var(--p-primary);border-color:var(--p-primary)}
 .fb-chip .tick{font-weight:900}
 .fb-chip .cnt{font-size:11.5px;font-weight:800;border-radius:999px;padding:1px 7px;background:var(--roseBg);color:var(--accent)}
-.fb-chip.on .cnt{background:rgba(255,255,255,0.22);color:#ffffff}
+.fb-chip.on .cnt{background:rgba(var(--p-surface-rgb),0.22);color:var(--p-on-primary)}
 .fb-chip .emo{font-size:15px;line-height:1}
 .fb-moodhint{margin:8px 2px 0;font-size:12.5px;color:var(--muted);line-height:1.45}
 .fb-switch{display:flex;align-items:center;gap:12px;width:100%;margin-top:12px;border:1px solid var(--toolB);border-radius:14px;background:var(--soft);padding:10px 12px;cursor:pointer;font:inherit;text-align:left;color:var(--ink)}
-.fb-switch.on{border-color:#c2557f}
+.fb-switch.on{border-color:var(--p-primary)}
 .fb-switch .txt{flex:1;min-width:0}
 .fb-switch .txt b{display:block;font-size:14px;color:var(--title)}
 .fb-switch .txt span{display:block;font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4}
-.fb-track{flex:none;width:46px;height:26px;border-radius:999px;background:#d8c6cf;position:relative;transition:background .2s}
-.fb-dark .fb-track{background:#4a3a42}
-.fb-switch.on .fb-track{background:#b0446f}
-.fb-knob{position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#ffffff;box-shadow:0 1px 3px rgba(0,0,0,0.25);transition:left .2s}
+.fb-track{flex:none;width:46px;height:26px;border-radius:999px;background:var(--p-tint);position:relative;transition:background .2s}
+.fb-dark .fb-track{background:var(--p-primary)}
+.fb-switch.on .fb-track{background:var(--p-primary)}
+.fb-knob{position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:var(--p-surface);box-shadow:0 1px 3px rgba(var(--p-shadow-rgb),0.25);transition:left .2s}
 .fb-switch.on .fb-knob{left:23px}
 .fb-rollwrap{margin-top:14px}
-.fb-roll{width:100%;border:0;border-radius:16px;background:linear-gradient(135deg,#c2557f 0%,#b0446f 55%,#8e3a86 100%);color:#ffffff;font:inherit;font-size:17px;font-weight:900;padding:15px 16px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;box-shadow:0 8px 20px rgba(176,68,111,0.28);min-height:54px}
+.fb-roll{width:100%;border:0;border-radius:16px;background:var(--p-surface);color:var(--p-on-primary);font:inherit;font-size:17px;font-weight:900;padding:15px 16px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;box-shadow:0 8px 20px rgba(var(--p-shadow-rgb),0.28);min-height:54px}
 .fb-roll:disabled{opacity:.55;cursor:default;box-shadow:none}
 .fb-roll .dice{display:inline-block;font-size:22px;line-height:1}
 .fb-roll.spin .dice{animation:fb-dice .55s ease}
 @keyframes fb-dice{0%{transform:rotate(0) scale(1)}40%{transform:rotate(160deg) scale(1.25)}100%{transform:rotate(360deg) scale(1)}}
 .fb-pool{margin:8px 2px 0;text-align:center;font-size:13.5px;color:var(--sub);line-height:1.45}
 .fb-pool b{color:var(--accent);font-weight:900}
-.fb-msg{margin:10px 2px 0;padding:10px 12px;border-radius:12px;background:#fff3dc;color:#7a4a00;font-size:13.5px;line-height:1.5;overflow-wrap:anywhere}
-.fb-dark .fb-msg{background:color-mix(in srgb,#d4762a 25%,BG);color:#ffd28a}
+.fb-msg{margin:10px 2px 0;padding:10px 12px;border-radius:12px;background:var(--p-tint);color:var(--p-text);font-size:13.5px;line-height:1.5;overflow-wrap:anywhere}
+.fb-dark .fb-msg{background:color-mix(in srgb,var(--p-primary) 25%,BG);color:var(--p-primary)}
 .fb-summary{margin:14px 0 10px;padding:10px 12px;border-radius:14px;background:var(--roseBg);border:1px solid var(--statB);color:var(--ink);font-size:14px;line-height:1.5;overflow-wrap:anywhere}
 .fb-summary b{color:var(--accent);font-weight:900}
 .fb-sec{margin:18px 2px 8px;font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
@@ -70,11 +70,11 @@ const CSS = `
 @keyframes fb-pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 .fb-top{display:flex;align-items:flex-start;gap:10px}
 .fb-rank{flex:none;min-width:26px;height:26px;border-radius:8px;background:var(--roseBg);color:var(--accent);font-size:12.5px;font-weight:900;display:flex;align-items:center;justify-content:center;padding:0 5px;margin-top:2px}
-.fb-book{flex:none;width:38px;height:50px;border-radius:5px 9px 9px 5px;display:flex;align-items:center;justify-content:center;color:#ffffff;font-weight:900;font-size:17px;box-shadow:inset 4px 0 0 rgba(0,0,0,0.14)}
+.fb-book{flex:none;width:38px;height:50px;border-radius:5px 9px 9px 5px;display:flex;align-items:center;justify-content:center;color:var(--p-on-primary);font-weight:900;font-size:17px;box-shadow:inset 4px 0 0 rgba(var(--p-shadow-rgb),0.14)}
 .fb-h{flex:1;min-width:0}
 .fb-t{margin:0;font-size:16.5px;font-weight:800;line-height:1.3;color:var(--title);word-break:normal;overflow-wrap:break-word}
 .fb-o{margin-top:2px;font-size:12.5px;color:var(--muted);line-height:1.4;overflow-wrap:anywhere}
-.fb-pages{flex:none;align-self:flex-start;font-size:12.5px;font-weight:900;color:#ffffff;background:#0f7a70;border-radius:999px;padding:5px 10px;white-space:nowrap;line-height:1.3}
+.fb-pages{flex:none;align-self:flex-start;font-size:12.5px;font-weight:900;color:var(--p-on-primary);background:var(--p-primary);border-radius:999px;padding:5px 10px;white-space:nowrap;line-height:1.3}
 .fb-pages.none{color:var(--muted);background:var(--soft);border:1px solid var(--line);font-weight:700}
 .fb-a{font-size:13px;color:var(--sub);overflow-wrap:anywhere}
 .fb-a b{font-weight:700;color:var(--ink)}
@@ -84,11 +84,11 @@ const CSS = `
 .fb-b{font-size:11.5px;font-weight:800;border-radius:999px;padding:3px 9px;line-height:1.4}
 .fb-b-done{color:var(--teal);background:var(--tealBg)}
 .fb-b-genre{color:var(--rose);background:var(--roseBg)}
-.fb-b-fav{color:#ffffff;background:#c2557f}
-.fb-b-like{color:#9a5b00;background:#fff3dc}
-.fb-dark .fb-b-like{color:#ffd28a;background:color-mix(in srgb,#d4762a 25%,BG)}
-.fb-b-new{color:#3b4bb8;background:#e9ecff}
-.fb-dark .fb-b-new{color:#b9c2ff;background:color-mix(in srgb,#4f6fd8 25%,BG)}
+.fb-b-fav{color:var(--p-on-primary);background:var(--p-primary)}
+.fb-b-like{color:var(--p-primary);background:var(--p-tint)}
+.fb-dark .fb-b-like{color:var(--p-primary);background:color-mix(in srgb,var(--p-primary) 25%,BG)}
+.fb-b-new{color:var(--p-primary);background:var(--p-tint)}
+.fb-dark .fb-b-new{color:var(--p-primary);background:color-mix(in srgb,var(--p-primary) 25%,BG)}
 .fb-shelves{display:flex;flex-wrap:wrap;gap:6px;align-items:flex-start}
 .fb-shelf{display:inline-block;font-size:12.5px;font-weight:700;color:var(--accent);text-decoration:none;border:1px solid var(--toolB);border-radius:14px;padding:5px 10px;background:var(--soft);max-width:100%;overflow-wrap:anywhere;line-height:1.35}
 .fb-syn{margin:0;font-size:14px;line-height:1.6;color:var(--ink);white-space:pre-line;overflow-wrap:anywhere}
@@ -96,9 +96,9 @@ const CSS = `
 .fb-more-syn{align-self:flex-start;border:0;background:transparent;color:var(--accent);font:inherit;font-size:13px;font-weight:800;padding:2px 0;cursor:pointer}
 .fb-tags{display:flex;flex-wrap:wrap;gap:5px}
 .fb-tag{font-size:11.5px;color:var(--muted);border:1px dashed var(--toolB);border-radius:8px;padding:2px 7px;background:transparent;font-family:inherit}
-.fb-tag.shared{border-style:solid;border-color:#e2a9c2;color:var(--accent);font-weight:700}
+.fb-tag.shared{border-style:solid;border-color:var(--p-border);color:var(--accent);font-weight:700}
 .fb-cardactions{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
-.fb-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid #0f7a70;background:#0f7a70;color:#ffffff;font:inherit;font-size:13px;font-weight:800;border-radius:12px;padding:9px 12px;text-decoration:none;cursor:pointer;min-height:38px}
+.fb-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid var(--p-primary);background:var(--p-primary);color:var(--p-on-primary);font:inherit;font-size:13px;font-weight:800;border-radius:12px;padding:9px 12px;text-decoration:none;cursor:pointer;min-height:38px}
 .fb-btn.alt{background:transparent;border-color:var(--accent);color:var(--accent)}
 .fb-empty{padding:22px 14px;text-align:center;color:var(--muted);font-size:14.5px;border:1px dashed var(--toolB);border-radius:16px;margin-top:8px;line-height:1.5}
 .fb-hist{margin-top:18px;border:1px solid var(--secB);border-radius:18px;background:var(--card);overflow:hidden}
@@ -111,7 +111,7 @@ const CSS = `
 .fb-rolllbl{font-size:12px;font-weight:800;color:var(--muted);margin:4px 2px 6px}
 .fb-hitem{display:flex;align-items:center;gap:10px;padding:8px 2px;border-bottom:1px solid var(--line);min-width:0}
 .fb-hitem:last-child{border-bottom:0}
-.fb-hbook{flex:none;width:26px;height:34px;border-radius:4px 7px 7px 4px;display:flex;align-items:center;justify-content:center;color:#ffffff;font-weight:900;font-size:13px;box-shadow:inset 3px 0 0 rgba(0,0,0,0.14)}
+.fb-hbook{flex:none;width:26px;height:34px;border-radius:4px 7px 7px 4px;display:flex;align-items:center;justify-content:center;color:var(--p-on-primary);font-weight:900;font-size:13px;box-shadow:inset 3px 0 0 rgba(var(--p-shadow-rgb),0.14)}
 .fb-htext{flex:1;min-width:0}
 .fb-htext b{display:block;font-size:13.5px;color:var(--title);overflow-wrap:anywhere;line-height:1.35}
 .fb-htext span{display:block;font-size:12px;color:var(--muted);margin-top:1px;overflow-wrap:anywhere}

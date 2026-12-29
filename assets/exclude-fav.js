@@ -330,13 +330,13 @@
     st.id = "xf-style";
     st.textContent = [
       ".xf-bar{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 2px;max-width:100%}",
-      ".xf-pill{display:inline-flex;align-items:center;gap:6px;max-width:100%;border:1px solid #d9cbe8;background:#f7f3fb;color:#5b4a8a;font:inherit;font-size:13px;font-weight:800;border-radius:999px;padding:8px 13px;min-height:38px;cursor:pointer;line-height:1.3;text-align:left;white-space:normal}",
-      ".xf-pill.on{background:#5b4a8a;border-color:#5b4a8a;color:#fff}",
+      ".xf-pill{display:inline-flex;align-items:center;gap:6px;max-width:100%;border:1px solid var(--p-border);background:var(--p-tint);color:var(--p-primary);font:inherit;font-size:13px;font-weight:800;border-radius:999px;padding:8px 13px;min-height:38px;cursor:pointer;line-height:1.3;text-align:left;white-space:normal}",
+      ".xf-pill.on{background:var(--p-primary);border-color:var(--p-primary);color:var(--p-on-primary)}",
       ".xf-pill .xf-n{font-weight:800;opacity:.9}",
-      ".xf-pill.xf-sort.on{background:#b0446f;border-color:#b0446f;color:#fff}",
+      ".xf-pill.xf-sort.on{background:var(--p-primary);border-color:var(--p-primary);color:var(--p-on-primary)}",
       "article.xf-fav-hidden{display:none !important}",
-      ".xf-empty{margin:8px 0 0;font-size:13.5px;color:#5b6b73}",
-      "@media (prefers-color-scheme: dark){.xf-pill{background:#241f2e;border-color:#5a4a78;color:#d4c6f0}.xf-pill.on{background:#7b68b8;border-color:#7b68b8;color:#fff}.xf-pill.xf-sort.on{background:#c2557f;border-color:#c2557f;color:#fff}.xf-empty{color:#c5b8be}}"
+      ".xf-empty{margin:8px 0 0;font-size:13.5px;color:var(--p-muted)}",
+      "@media (prefers-color-scheme: dark){.xf-pill{background:var(--p-primary);border-color:var(--p-primary);color:var(--p-primary)}.xf-pill.on{background:var(--p-primary);border-color:var(--p-primary);color:var(--p-on-primary)}.xf-pill.xf-sort.on{background:var(--p-primary);border-color:var(--p-primary);color:var(--p-on-primary)}.xf-empty{color:var(--p-muted)}}"
     ].join("\n");
     document.head.appendChild(st);
   }
