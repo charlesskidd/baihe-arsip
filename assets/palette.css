@@ -1,6 +1,805 @@
-:root{--p-primary:#82304a;--p-primary-dark:#582132;--p-tint:#f4edf0;--p-tint-2:#fbf8f9;--p-bg:#ffffff;--p-surface:#ffffff;--p-border:#e5e7eb;--p-text:#24272b;--p-muted:#5f6368;--p-on-primary:#ffffff;--p-shadow:#333333;--p-shadow-rgb:40,40,40;--p-surface-rgb:255,255,255;--cover-1:#6f3e4b;--cover-1-end:#5b333d;--cover-2:#6f423e;--cover-2-end:#5b3733;--cover-3:#6f533e;--cover-3-end:#5b4433;--cover-4:#6f5f3e;--cover-4-end:#5b4e33;--cover-5:#6f3e53;--cover-5-end:#5b3344;--cover-6:#6f3e63;--cover-6-end:#5b3351;--cover-7:#633e6f;--cover-7-end:#51335b;--cover-8:#3e4f6f;--cover-8-end:#33415b;--cover-9:#3e6f5f;--cover-9-end:#335b4e;--cover-10:#4f6f3e;--cover-10-end:#415b33;background:var(--p-bg);}
-.gy-root.gy-dark,.fb-root.fb-dark{--p-primary:#d59bad;--p-primary-dark:#f0d6df;--p-tint:#382a30;--p-tint-2:#252527;--p-bg:#18181b;--p-surface:#202023;--p-border:#3f3f46;--p-text:#f4f4f5;--p-muted:#b8b8c0;--p-on-primary:#24151b;}
+:root,html[data-arsip-theme]{
+--p-primary:#1877F2;--p-primary-dark:#166FE5;--p-tint:#E7F3FF;--p-tint-2:#F7F8FA;
+--p-bg:#F0F2F5;--p-surface:#FFFFFF;--p-border:#CED0D4;--p-text:#050505;--p-muted:#65676B;
+--p-on-primary:#FFFFFF;--p-shadow:#333333;--p-shadow-rgb:0,0,0;--p-surface-rgb:255,255,255;
+--fb-button:#E4E6EB;--fb-input:#F0F2F5;--fb-blue:#1877F2;--fb-hover:#166FE5;
+--fb-shadow:0 1px 2px rgba(0,0,0,0.1);--fb-header:#FFFFFF;
+color-scheme:light;background:var(--p-bg);accent-color:var(--p-primary);
+--cover-1:#6f3e4b;--cover-1-end:#5b333d;--cover-2:#6f423e;--cover-2-end:#5b3733;--cover-3:#6f533e;--cover-3-end:#5b4433;--cover-4:#6f5f3e;--cover-4-end:#5b4e33;--cover-5:#6f3e53;--cover-5-end:#5b3344;--cover-6:#6f3e63;--cover-6-end:#5b3351;--cover-7:#633e6f;--cover-7-end:#51335b;--cover-8:#3e4f6f;--cover-8-end:#33415b;--cover-9:#3e6f5f;--cover-9-end:#335b4e;--cover-10:#4f6f3e;--cover-10-end:#415b33;}
+html[data-arsip-theme="dark"],html[data-arsip-theme="dark"] .gy-root,html[data-arsip-theme="dark"] .fb-root,html[data-arsip-theme="dark"] .ps-root,html[data-arsip-theme="dark"] .pk-root,html[data-arsip-theme="dark"] .ap-root{
+--p-primary:#2D88FF;--p-primary-dark:#4599FF;--p-tint:#263951;--p-tint-2:#303132;
+--p-bg:#18191A;--p-surface:#242526;--p-border:#3E4042;--p-text:#E4E6EB;--p-muted:#B0B3B8;
+--p-on-primary:#FFFFFF;--p-shadow:#000000;--p-shadow-rgb:0,0,0;--p-surface-rgb:36,37,38;
+--fb-button:#3A3B3C;--fb-input:#3A3B3C;--fb-shadow:0 1px 2px rgba(0,0,0,0.2);
+--fb-header:#242526;color-scheme:dark;
+}
+html[data-arsip-theme],html[data-arsip-theme] body{background:var(--p-bg) !important;color:var(--p-text) !important;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif !important}
+html[data-arsip-theme] body{margin:0 !important;padding:0 0 12px !important;min-height:100vh !important}
+html[data-arsip-theme] #root{min-height:auto !important;width:100% !important;box-sizing:border-box !important}
+html[data-arsip-theme] *,html[data-arsip-theme] *::before,html[data-arsip-theme] *::after{box-sizing:border-box !important}
+html[data-arsip-theme] #root [data-grok-adapt-bg="base"],
+html[data-arsip-theme] #root [data-grok-adapt-bg="subtle"],
+html[data-arsip-theme] .dp-xfoot[data-grok-adapt-bg]{background-color:var(--p-surface) !important}
+html[data-arsip-theme] #root [data-grok-adapt-ink="primary"]{color:var(--p-text) !important}
+html[data-arsip-theme] #root [data-grok-adapt-ink="secondary"],
+html[data-arsip-theme] #root [data-grok-adapt-ink="tertiary"]{color:var(--p-muted) !important}
+html[data-arsip-theme] #root [data-grok-adapt-border]{border-color:var(--p-border) !important}
+html[data-arsip-theme] #root [data-grok-fill],
+html[data-arsip-theme] [data-grok-adapt-fill="paper-base"],
+html[data-arsip-theme] [data-grok-adapt-fill="paper-subtle"]{fill:var(--p-surface) !important}
+html[data-arsip-theme] [data-grok-adapt-fill^="ink"]{fill:var(--p-muted) !important}
+html[data-arsip-theme] [data-grok-adapt-stroke^="ink"]{stroke:var(--p-muted) !important}
+html[data-arsip-theme] #root [data-grok-raw]{color:var(--p-text) !important;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif !important}
+html[data-arsip-theme] #root{--cursor-canvas-focus-ring-color:var(--p-primary) !important}
+html[data-arsip-theme] #root .gy-root,
+html[data-arsip-theme] #root .fb-root,
+html[data-arsip-theme] #root .ps-root,
+html[data-arsip-theme] #root .pk-root,
+html[data-arsip-theme] #root .ap-root{--bg:var(--p-bg) !important;--ink:var(--p-text) !important;--card:var(--p-surface) !important;--hero1:var(--p-surface) !important;--hero2:var(--p-surface) !important;--hero3:var(--p-surface) !important;--heroB:var(--p-border) !important;--kick:var(--p-muted) !important;--title:var(--p-text) !important;--sub:var(--p-text) !important;--statB:var(--p-border) !important;--accent:var(--p-primary) !important;--muted:var(--p-muted) !important;--sbB:var(--p-border) !important;--sbBg:var(--fb-input) !important;--clearBg:var(--fb-button) !important;--toolB:var(--p-border) !important;--secB:var(--p-border) !important;--chipBg:var(--fb-button) !important;--chipInk:var(--p-text) !important;--chipOn:var(--p-tint) !important;--soft:var(--p-tint-2) !important;--line:var(--p-border) !important;--foot:var(--p-muted) !important;--teal:var(--p-primary) !important;--tealBg:var(--p-tint) !important;--amber:var(--p-primary) !important;--amberBg:var(--p-tint) !important;--rose:var(--p-primary) !important;--roseBg:var(--p-tint) !important;--shadow:transparent !important;background:var(--p-bg) !important;color:var(--p-text) !important;min-height:0 !important;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif !important}
+html[data-arsip-theme] #root .gy-wrap,
+html[data-arsip-theme] #root .fb-wrap,
+html[data-arsip-theme] #root .ps-wrap,
+html[data-arsip-theme] #root .pk-wrap,
+html[data-arsip-theme] #root .ap-wrap{max-width:680px !important;margin:0 auto !important;padding:12px 0 12px !important}
 
-.gy-chip:not(.on),.gy-tag:not(.on){background:var(--p-tint);border-color:var(--p-border);color:var(--p-primary)}
-.gy-hero{background:var(--p-tint-2)}
-html,body{background:var(--p-bg)}
+html[data-arsip-theme] .arsip-fb-header{position:sticky;top:0;z-index:1000;width:100%;background:var(--fb-header);color:var(--p-text);box-shadow:0 1px 3px rgba(0,0,0,.12),0 0 0 0 rgba(0,0,0,.05);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;margin:0;padding:0}
+html[data-arsip-theme] .arsip-fb-bar{height:56px;max-width:1100px;margin:0 auto;padding:0 12px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+html[data-arsip-theme] .arsip-fb-brand{display:flex;align-items:center;gap:8px;min-width:0;text-decoration:none!important;color:var(--p-primary)!important}
+html[data-arsip-theme] .arsip-fb-logo{display:block;width:40px;height:40px;flex:none;border-radius:50%}
+html[data-arsip-theme] .arsip-fb-brandname{font-size:23px;line-height:1;font-weight:800;letter-spacing:-.8px;white-space:nowrap}
+html[data-arsip-theme] .arsip-fb-controls{display:flex;align-items:center;gap:8px;flex:none}
+html[data-arsip-theme] .arsip-fb-icon{width:36px;height:36px;padding:0;border:0;border-radius:50%;background:var(--fb-button);color:var(--p-text)!important;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;text-decoration:none!important;font:inherit}
+html[data-arsip-theme] .arsip-fb-icon svg{width:20px;height:20px;display:block}
+html[data-arsip-theme] .arsip-fb-nav{height:44px;max-width:680px;margin:0 auto;padding:0 12px;display:flex;border-top:1px solid var(--p-border)}
+html[data-arsip-theme] .arsip-fb-nav a,html[data-arsip-theme] .arsip-fb-nav button{flex:1;min-width:0;display:flex;align-items:center;justify-content:center;gap:7px;border:0;border-bottom:3px solid transparent;background:transparent;color:var(--p-muted)!important;font:inherit;font-size:14px;font-weight:600;text-decoration:none!important;cursor:pointer;padding:0 6px;white-space:nowrap}
+html[data-arsip-theme] .arsip-fb-nav .active{color:var(--p-primary)!important;border-bottom-color:var(--p-primary)}
+html[data-arsip-theme] .arsip-fb-nav svg{width:21px;height:21px;flex:none}
+@media(hover:hover){html[data-arsip-theme] .arsip-fb-icon:hover{background:var(--p-tint);color:var(--p-primary)!important}html[data-arsip-theme] .arsip-fb-nav a:hover,html[data-arsip-theme] .arsip-fb-nav button:hover{background:var(--p-bg);}}
+html[data-arsip-theme] :focus-visible{outline:2px solid var(--p-primary);outline-offset:2px}
+
+html[data-arsip-theme] #root .gy-hero,
+html[data-arsip-theme] #root .fb-hero,
+html[data-arsip-theme] #root .ps-hero,
+html[data-arsip-theme] #root .pk-hero,
+html[data-arsip-theme] #root .ap-hero,
+html[data-arsip-theme] #root .gy-sec,
+html[data-arsip-theme] #root .fb-sec,
+html[data-arsip-theme] #root .ps-sec,
+html[data-arsip-theme] #root .pk-sec,
+html[data-arsip-theme] #root .ap-sec,
+html[data-arsip-theme] #root .gy-card,
+html[data-arsip-theme] #root .fb-card,
+html[data-arsip-theme] #root .ps-card,
+html[data-arsip-theme] #root .pk-card,
+html[data-arsip-theme] #root .ap-card,
+html[data-arsip-theme] #root .gy-mine,
+html[data-arsip-theme] #root .fb-mine,
+html[data-arsip-theme] #root .ps-mine,
+html[data-arsip-theme] #root .pk-mine,
+html[data-arsip-theme] #root .ap-mine,
+html[data-arsip-theme] #root .gy-panel,
+html[data-arsip-theme] #root .fb-panel,
+html[data-arsip-theme] #root .ps-panel,
+html[data-arsip-theme] #root .pk-panel,
+html[data-arsip-theme] #root .ap-panel,
+html[data-arsip-theme] #root .gy-banner,
+html[data-arsip-theme] #root .fb-banner,
+html[data-arsip-theme] #root .ps-banner,
+html[data-arsip-theme] #root .pk-banner,
+html[data-arsip-theme] #root .ap-banner,
+html[data-arsip-theme] #root .gy-summary,
+html[data-arsip-theme] #root .fb-summary,
+html[data-arsip-theme] #root .ps-summary,
+html[data-arsip-theme] #root .pk-summary,
+html[data-arsip-theme] #root .ap-summary,
+html[data-arsip-theme] #root .gy-shelf,
+html[data-arsip-theme] #root .fb-shelf,
+html[data-arsip-theme] #root .ps-shelf,
+html[data-arsip-theme] #root .pk-shelf,
+html[data-arsip-theme] #root .ap-shelf,
+html[data-arsip-theme] #root .gy-empty,
+html[data-arsip-theme] #root .fb-empty,
+html[data-arsip-theme] #root .ps-empty,
+html[data-arsip-theme] #root .pk-empty,
+html[data-arsip-theme] #root .ap-empty,
+html[data-arsip-theme] #root .gy-suggest,
+html[data-arsip-theme] #root .fb-suggest,
+html[data-arsip-theme] #root .ps-suggest,
+html[data-arsip-theme] #root .pk-suggest,
+html[data-arsip-theme] #root .ap-suggest,
+html[data-arsip-theme] #root .gy-extra-menu,
+html[data-arsip-theme] #root .fb-extra-menu,
+html[data-arsip-theme] #root .ps-extra-menu,
+html[data-arsip-theme] #root .pk-extra-menu,
+html[data-arsip-theme] #root .ap-extra-menu{background:var(--p-surface) !important;color:var(--p-text) !important;border:0 !important;border-radius:8px !important;box-shadow:var(--fb-shadow) !important}
+html[data-arsip-theme] #root .gy-hero,
+html[data-arsip-theme] #root .fb-hero,
+html[data-arsip-theme] #root .ps-hero,
+html[data-arsip-theme] #root .pk-hero,
+html[data-arsip-theme] #root .ap-hero{padding:14px 16px 0 !important;margin:0 !important;overflow:hidden !important}
+html[data-arsip-theme] #root .gy-kicker,
+html[data-arsip-theme] #root .fb-kicker,
+html[data-arsip-theme] #root .ps-kicker,
+html[data-arsip-theme] #root .pk-kicker,
+html[data-arsip-theme] #root .ap-kicker{display:flex !important;align-items:center !important;gap:10px !important;margin:0 0 12px !important;padding:0 !important;color:var(--p-text) !important;font-size:14px !important;line-height:1.3 !important;font-weight:700 !important;letter-spacing:0 !important;text-transform:none !important}
+
+html[data-arsip-theme] #root :is(.gy-kicker,.fb-kicker,.ps-kicker,.pk-kicker,.ap-kicker)::before{
+content:"";width:40px;height:40px;flex:0 0 40px;border-radius:50%;
+background:url("../favicon.svg?v=fb1") center/cover no-repeat;
+}
+html[data-arsip-theme] #root :is(.gy-kicker,.fb-kicker,.ps-kicker,.pk-kicker,.ap-kicker){flex-wrap:wrap}
+
+html[data-arsip-theme] #root .gy-title,
+html[data-arsip-theme] #root .fb-title,
+html[data-arsip-theme] #root .ps-title,
+html[data-arsip-theme] #root .pk-title,
+html[data-arsip-theme] #root .ap-title{margin:0 0 8px !important;padding:0 !important;color:var(--p-text) !important;font-size:23px !important;line-height:1.25 !important;font-weight:750 !important;letter-spacing:-.35px !important}
+html[data-arsip-theme] #root .gy-sub,
+html[data-arsip-theme] #root .fb-sub,
+html[data-arsip-theme] #root .ps-sub,
+html[data-arsip-theme] #root .pk-sub,
+html[data-arsip-theme] #root .ap-sub,
+html[data-arsip-theme] #root .gy-lead,
+html[data-arsip-theme] #root .fb-lead,
+html[data-arsip-theme] #root .ps-lead,
+html[data-arsip-theme] #root .pk-lead,
+html[data-arsip-theme] #root .ap-lead{margin-top:0 !important;margin-bottom:0 !important;color:var(--p-text) !important;font-size:14px !important;line-height:1.5 !important;font-weight:400 !important;letter-spacing:0 !important}
+html[data-arsip-theme] #root .gy-stats,
+html[data-arsip-theme] #root .fb-stats,
+html[data-arsip-theme] #root .ps-stats,
+html[data-arsip-theme] #root .pk-stats,
+html[data-arsip-theme] #root .ap-stats{display:flex !important;flex-wrap:nowrap !important;gap:0 !important;margin:12px 0 0 !important;padding:8px 0 !important;border-top:1px solid var(--p-border) !important}
+html[data-arsip-theme] #root .gy-stat,
+html[data-arsip-theme] #root .fb-stat,
+html[data-arsip-theme] #root .ps-stat,
+html[data-arsip-theme] #root .pk-stat,
+html[data-arsip-theme] #root .ap-stat{flex:1 1 0 !important;min-width:0 !important;background:transparent !important;border:0 !important;border-radius:0 !important;padding:2px 6px !important;text-align:center !important;box-shadow:none !important}
+html[data-arsip-theme] #root .gy-stat,
+html[data-arsip-theme] #root .fb-stat,
+html[data-arsip-theme] #root .ps-stat,
+html[data-arsip-theme] #root .pk-stat,
+html[data-arsip-theme] #root .ap-stat{display:block !important}
+html[data-arsip-theme] #root .gy-stat + .gy-stat,
+html[data-arsip-theme] #root .fb-stat + .fb-stat,
+html[data-arsip-theme] #root .ps-stat + .ps-stat,
+html[data-arsip-theme] #root .pk-stat + .pk-stat,
+html[data-arsip-theme] #root .ap-stat + .ap-stat{border-left:1px solid var(--p-border) !important}
+html[data-arsip-theme] #root .gy-stat b,
+html[data-arsip-theme] #root .fb-stat b,
+html[data-arsip-theme] #root .ps-stat b,
+html[data-arsip-theme] #root .pk-stat b,
+html[data-arsip-theme] #root .ap-stat b{display:block !important;color:var(--p-text) !important;font-size:19px !important;line-height:1.25 !important;font-weight:700 !important}
+html[data-arsip-theme] #root .gy-stat span,
+html[data-arsip-theme] #root .fb-stat span,
+html[data-arsip-theme] #root .ps-stat span,
+html[data-arsip-theme] #root .pk-stat span,
+html[data-arsip-theme] #root .ap-stat span{display:block !important;color:var(--p-muted) !important;font-size:11.5px !important;line-height:1.3 !important;margin-top:2px !important}
+html[data-arsip-theme] #root .gy-back,
+html[data-arsip-theme] #root .fb-back,
+html[data-arsip-theme] #root .ps-back,
+html[data-arsip-theme] #root .pk-back,
+html[data-arsip-theme] #root .ap-back{display:inline-flex !important;align-items:center !important;margin:10px 12px 0 !important;color:var(--p-primary) !important;font-size:13.5px !important;font-weight:600 !important;text-decoration:none !important}
+html[data-arsip-theme] #root .gy-search,
+html[data-arsip-theme] #root .fb-search,
+html[data-arsip-theme] #root .ps-search,
+html[data-arsip-theme] #root .pk-search,
+html[data-arsip-theme] #root .ap-search{position:sticky !important;top:100px !important;z-index:20 !important;background:var(--p-bg) !important;padding:10px 0 8px !important;margin-top:0 !important}
+html[data-arsip-theme] #root .gy-searchbox,
+html[data-arsip-theme] #root .fb-searchbox,
+html[data-arsip-theme] #root .ps-searchbox,
+html[data-arsip-theme] #root .pk-searchbox,
+html[data-arsip-theme] #root .ap-searchbox{background:var(--p-surface) !important;border:1px solid transparent !important;border-radius:999px !important;box-shadow:var(--fb-shadow) !important;padding:0 6px 0 14px !important;margin:0 !important;min-height:44px !important}
+html[data-arsip-theme] #root .gy-searchbox:focus-within,
+html[data-arsip-theme] #root .fb-searchbox:focus-within,
+html[data-arsip-theme] #root .ps-searchbox:focus-within,
+html[data-arsip-theme] #root .pk-searchbox:focus-within,
+html[data-arsip-theme] #root .ap-searchbox:focus-within{border-color:var(--p-primary) !important;box-shadow:0 0 0 1px var(--p-primary) !important}
+html[data-arsip-theme] #root .gy-ico,
+html[data-arsip-theme] #root .fb-ico,
+html[data-arsip-theme] #root .ps-ico,
+html[data-arsip-theme] #root .pk-ico,
+html[data-arsip-theme] #root .ap-ico{color:var(--p-muted) !important}
+html[data-arsip-theme] #root .gy-input,
+html[data-arsip-theme] #root .fb-input,
+html[data-arsip-theme] #root .ps-input,
+html[data-arsip-theme] #root .pk-input,
+html[data-arsip-theme] #root .ap-input{background:transparent !important;color:var(--p-text) !important;padding:11px 0 !important;box-shadow:none !important}
+html[data-arsip-theme] #root input::placeholder,
+html[data-arsip-theme] #root textarea::placeholder{color:var(--p-muted) !important;opacity:1 !important}
+html[data-arsip-theme] #root select,
+html[data-arsip-theme] #root textarea,
+html[data-arsip-theme] #root input[type="number"],
+html[data-arsip-theme] #root .gy-sel,
+html[data-arsip-theme] #root .gy-num,
+html[data-arsip-theme] #root .gy-extra-search,
+html[data-arsip-theme] #root .gy-trope-search,
+html[data-arsip-theme] #root .fb-sel,
+html[data-arsip-theme] #root .fb-num,
+html[data-arsip-theme] #root .fb-extra-search,
+html[data-arsip-theme] #root .fb-trope-search,
+html[data-arsip-theme] #root .ps-sel,
+html[data-arsip-theme] #root .ps-num,
+html[data-arsip-theme] #root .ps-extra-search,
+html[data-arsip-theme] #root .ps-trope-search,
+html[data-arsip-theme] #root .pk-sel,
+html[data-arsip-theme] #root .pk-num,
+html[data-arsip-theme] #root .pk-extra-search,
+html[data-arsip-theme] #root .pk-trope-search,
+html[data-arsip-theme] #root .ap-sel,
+html[data-arsip-theme] #root .ap-num,
+html[data-arsip-theme] #root .ap-extra-search,
+html[data-arsip-theme] #root .ap-trope-search{background-color:var(--fb-button) !important;color:var(--p-text) !important;border-color:var(--p-border) !important;border-radius:8px !important}
+html[data-arsip-theme] #root select option{background:var(--p-surface) !important;color:var(--p-text) !important}
+html[data-arsip-theme] #root input[type="checkbox"],
+html[data-arsip-theme] #root input[type="radio"],
+html[data-arsip-theme] #root input[type="range"]{accent-color:#1877F2 !important}
+html[data-arsip-theme] #root .gy-tools,
+html[data-arsip-theme] #root .fb-tools,
+html[data-arsip-theme] #root .ps-tools,
+html[data-arsip-theme] #root .pk-tools,
+html[data-arsip-theme] #root .ap-tools{margin:2px 0 12px !important;gap:8px !important}
+html[data-arsip-theme] #root .gy-filters,
+html[data-arsip-theme] #root .fb-filters,
+html[data-arsip-theme] #root .ps-filters,
+html[data-arsip-theme] #root .pk-filters,
+html[data-arsip-theme] #root .ap-filters{background:var(--p-surface) !important;border-radius:8px !important;padding:12px !important;margin:4px 0 8px !important;box-shadow:var(--fb-shadow) !important;color:var(--p-text) !important}
+html[data-arsip-theme] #root .gy-flabel,
+html[data-arsip-theme] #root .fb-flabel,
+html[data-arsip-theme] #root .ps-flabel,
+html[data-arsip-theme] #root .pk-flabel,
+html[data-arsip-theme] #root .ap-flabel,
+html[data-arsip-theme] #root .gy-label,
+html[data-arsip-theme] #root .fb-label,
+html[data-arsip-theme] #root .ps-label,
+html[data-arsip-theme] #root .pk-label,
+html[data-arsip-theme] #root .ap-label,
+html[data-arsip-theme] #root .gy-count,
+html[data-arsip-theme] #root .fb-count,
+html[data-arsip-theme] #root .ps-count,
+html[data-arsip-theme] #root .pk-count,
+html[data-arsip-theme] #root .ap-count,
+html[data-arsip-theme] #root .gy-note,
+html[data-arsip-theme] #root .fb-note,
+html[data-arsip-theme] #root .ps-note,
+html[data-arsip-theme] #root .pk-note,
+html[data-arsip-theme] #root .ap-note,
+html[data-arsip-theme] #root .gy-foot,
+html[data-arsip-theme] #root .fb-foot,
+html[data-arsip-theme] #root .ps-foot,
+html[data-arsip-theme] #root .pk-foot,
+html[data-arsip-theme] #root .ap-foot,
+html[data-arsip-theme] #root .gy-hint,
+html[data-arsip-theme] #root .fb-hint,
+html[data-arsip-theme] #root .ps-hint,
+html[data-arsip-theme] #root .pk-hint,
+html[data-arsip-theme] #root .ap-hint,
+html[data-arsip-theme] #root .gy-o,
+html[data-arsip-theme] #root .fb-o,
+html[data-arsip-theme] #root .ps-o,
+html[data-arsip-theme] #root .pk-o,
+html[data-arsip-theme] #root .ap-o,
+html[data-arsip-theme] #root .gy-a,
+html[data-arsip-theme] #root .fb-a,
+html[data-arsip-theme] #root .ps-a,
+html[data-arsip-theme] #root .pk-a,
+html[data-arsip-theme] #root .ap-a{color:var(--p-muted) !important}
+html[data-arsip-theme] #root .gy-count,
+html[data-arsip-theme] #root .fb-count,
+html[data-arsip-theme] #root .ps-count,
+html[data-arsip-theme] #root .pk-count,
+html[data-arsip-theme] #root .ap-count{margin:10px 12px 8px !important;padding:0 !important}
+html[data-arsip-theme] #root .gy-note,
+html[data-arsip-theme] #root .fb-note,
+html[data-arsip-theme] #root .ps-note,
+html[data-arsip-theme] #root .pk-note,
+html[data-arsip-theme] #root .ap-note,
+html[data-arsip-theme] #root .gy-foot,
+html[data-arsip-theme] #root .fb-foot,
+html[data-arsip-theme] #root .ps-foot,
+html[data-arsip-theme] #root .pk-foot,
+html[data-arsip-theme] #root .ap-foot{margin-left:12px !important;margin-right:12px !important}
+html[data-arsip-theme] #root .xf-bar{padding:2px 0 4px !important}
+html[data-arsip-theme] #root .gy-chip,
+html[data-arsip-theme] #root .fb-chip,
+html[data-arsip-theme] #root .ps-chip,
+html[data-arsip-theme] #root .pk-chip,
+html[data-arsip-theme] #root .ap-chip,
+html[data-arsip-theme] #root .gy-tag,
+html[data-arsip-theme] #root .fb-tag,
+html[data-arsip-theme] #root .ps-tag,
+html[data-arsip-theme] #root .pk-tag,
+html[data-arsip-theme] #root .ap-tag,
+html[data-arsip-theme] #root .gy-seg,
+html[data-arsip-theme] #root .fb-seg,
+html[data-arsip-theme] #root .ps-seg,
+html[data-arsip-theme] #root .pk-seg,
+html[data-arsip-theme] #root .ap-seg{background:var(--fb-button) !important;border:1px solid transparent !important;color:var(--p-text) !important;border-radius:999px !important;box-shadow:none !important;font-weight:600 !important}
+html[data-arsip-theme] #root .gy-chip.on,
+html[data-arsip-theme] #root .gy-chip.picked,
+html[data-arsip-theme] #root .gy-chip.shared,
+html[data-arsip-theme] #root .gy-tag.on,
+html[data-arsip-theme] #root .gy-tag.picked,
+html[data-arsip-theme] #root .gy-tag.shared,
+html[data-arsip-theme] #root .fb-chip.on,
+html[data-arsip-theme] #root .fb-chip.picked,
+html[data-arsip-theme] #root .fb-chip.shared,
+html[data-arsip-theme] #root .fb-tag.on,
+html[data-arsip-theme] #root .fb-tag.picked,
+html[data-arsip-theme] #root .fb-tag.shared,
+html[data-arsip-theme] #root .ps-chip.on,
+html[data-arsip-theme] #root .ps-chip.picked,
+html[data-arsip-theme] #root .ps-chip.shared,
+html[data-arsip-theme] #root .ps-tag.on,
+html[data-arsip-theme] #root .ps-tag.picked,
+html[data-arsip-theme] #root .ps-tag.shared,
+html[data-arsip-theme] #root .pk-chip.on,
+html[data-arsip-theme] #root .pk-chip.picked,
+html[data-arsip-theme] #root .pk-chip.shared,
+html[data-arsip-theme] #root .pk-tag.on,
+html[data-arsip-theme] #root .pk-tag.picked,
+html[data-arsip-theme] #root .pk-tag.shared,
+html[data-arsip-theme] #root .ap-chip.on,
+html[data-arsip-theme] #root .ap-chip.picked,
+html[data-arsip-theme] #root .ap-chip.shared,
+html[data-arsip-theme] #root .ap-tag.on,
+html[data-arsip-theme] #root .ap-tag.picked,
+html[data-arsip-theme] #root .ap-tag.shared{background:var(--p-tint) !important;border-color:var(--p-tint) !important;color:var(--p-primary) !important;font-weight:700 !important}
+html[data-arsip-theme] #root .gy-chip .cnt,
+html[data-arsip-theme] #root .fb-chip .cnt,
+html[data-arsip-theme] #root .ps-chip .cnt,
+html[data-arsip-theme] #root .pk-chip .cnt,
+html[data-arsip-theme] #root .ap-chip .cnt{color:inherit !important}
+html[data-arsip-theme] #root .gy-seg button,
+html[data-arsip-theme] #root .fb-seg button,
+html[data-arsip-theme] #root .ps-seg button,
+html[data-arsip-theme] #root .pk-seg button,
+html[data-arsip-theme] #root .ap-seg button{background:transparent !important;border-color:transparent !important;color:var(--p-text) !important;border-radius:999px !important}
+html[data-arsip-theme] #root .gy-seg button.on,
+html[data-arsip-theme] #root .fb-seg button.on,
+html[data-arsip-theme] #root .ps-seg button.on,
+html[data-arsip-theme] #root .pk-seg button.on,
+html[data-arsip-theme] #root .ap-seg button.on{background:var(--p-tint) !important;color:var(--p-primary) !important}
+html[data-arsip-theme] #root .gy-sec,
+html[data-arsip-theme] #root .fb-sec,
+html[data-arsip-theme] #root .ps-sec,
+html[data-arsip-theme] #root .pk-sec,
+html[data-arsip-theme] #root .ap-sec{margin:0 0 10px !important;overflow:hidden !important}
+html[data-arsip-theme] #root .gy-head,
+html[data-arsip-theme] #root .fb-head,
+html[data-arsip-theme] #root .ps-head,
+html[data-arsip-theme] #root .pk-head,
+html[data-arsip-theme] #root .ap-head{background:var(--p-surface) !important;color:var(--p-text) !important;padding:14px !important;gap:10px !important}
+html[data-arsip-theme] #root .gy-hname,
+html[data-arsip-theme] #root .fb-hname,
+html[data-arsip-theme] #root .ps-hname,
+html[data-arsip-theme] #root .pk-hname,
+html[data-arsip-theme] #root .ap-hname{color:var(--p-text) !important;font-size:16px !important;font-weight:700 !important;line-height:1.3 !important}
+html[data-arsip-theme] #root .gy-hdesc,
+html[data-arsip-theme] #root .fb-hdesc,
+html[data-arsip-theme] #root .ps-hdesc,
+html[data-arsip-theme] #root .pk-hdesc,
+html[data-arsip-theme] #root .ap-hdesc{display:block !important;color:var(--p-muted) !important;font-size:13px !important;font-weight:400 !important;line-height:1.4 !important;margin-top:3px !important}
+html[data-arsip-theme] #root .gy-badge,
+html[data-arsip-theme] #root .fb-badge,
+html[data-arsip-theme] #root .ps-badge,
+html[data-arsip-theme] #root .pk-badge,
+html[data-arsip-theme] #root .ap-badge{background:var(--p-tint) !important;color:var(--p-primary) !important;border-radius:999px !important;font-weight:700 !important;padding:4px 10px !important}
+html[data-arsip-theme] #root .gy-chev,
+html[data-arsip-theme] #root .fb-chev,
+html[data-arsip-theme] #root .ps-chev,
+html[data-arsip-theme] #root .pk-chev,
+html[data-arsip-theme] #root .ap-chev{display:inline-flex !important;align-items:center !important;justify-content:center !important;width:28px !important;height:28px !important;border-radius:50% !important;background:var(--fb-button) !important;color:var(--p-muted) !important;font-size:10px !important}
+html[data-arsip-theme] #root .gy-list,
+html[data-arsip-theme] #root .fb-list,
+html[data-arsip-theme] #root .ps-list,
+html[data-arsip-theme] #root .pk-list,
+html[data-arsip-theme] #root .ap-list{padding:0 14px 4px !important;margin:0 !important;border-top:1px solid var(--p-border) !important;display:block !important}
+html[data-arsip-theme] #root .gy-list,
+html[data-arsip-theme] #root .fb-list,
+html[data-arsip-theme] #root .ps-list,
+html[data-arsip-theme] #root .pk-list,
+html[data-arsip-theme] #root .ap-list{list-style:none !important}
+html[data-arsip-theme] #root .gy-list > li,
+html[data-arsip-theme] #root .fb-list > li,
+html[data-arsip-theme] #root .ps-list > li,
+html[data-arsip-theme] #root .pk-list > li,
+html[data-arsip-theme] #root .ap-list > li{padding:0 !important;margin:0 !important;list-style:none !important}
+html[data-arsip-theme] #root .gy-list > li + li,
+html[data-arsip-theme] #root .fb-list > li + li,
+html[data-arsip-theme] #root .ps-list > li + li,
+html[data-arsip-theme] #root .pk-list > li + li,
+html[data-arsip-theme] #root .ap-list > li + li{border-top:1px solid var(--p-border) !important}
+html[data-arsip-theme] #root .gy-link,
+html[data-arsip-theme] #root .fb-link,
+html[data-arsip-theme] #root .ps-link,
+html[data-arsip-theme] #root .pk-link,
+html[data-arsip-theme] #root .ap-link{background:transparent !important;border:0 !important;border-radius:0 !important;margin:0 !important;padding:12px 0 !important;color:var(--p-text) !important;box-shadow:none !important}
+html[data-arsip-theme] #root .gy-lt,
+html[data-arsip-theme] #root .fb-lt,
+html[data-arsip-theme] #root .ps-lt,
+html[data-arsip-theme] #root .pk-lt,
+html[data-arsip-theme] #root .ap-lt{color:var(--p-text) !important;font-size:15px !important;font-weight:600 !important}
+html[data-arsip-theme] #root .gy-ld,
+html[data-arsip-theme] #root .fb-ld,
+html[data-arsip-theme] #root .ps-ld,
+html[data-arsip-theme] #root .pk-ld,
+html[data-arsip-theme] #root .ap-ld{color:var(--p-muted) !important;font-size:13px !important}
+html[data-arsip-theme] #root .gy-go,
+html[data-arsip-theme] #root .fb-go,
+html[data-arsip-theme] #root .ps-go,
+html[data-arsip-theme] #root .pk-go,
+html[data-arsip-theme] #root .ap-go{color:var(--p-primary) !important}
+html[data-arsip-theme] #root .gy-grid,
+html[data-arsip-theme] #root .fb-grid,
+html[data-arsip-theme] #root .ps-grid,
+html[data-arsip-theme] #root .pk-grid,
+html[data-arsip-theme] #root .ap-grid{gap:10px !important}
+html[data-arsip-theme] #root .gy-card,
+html[data-arsip-theme] #root .fb-card,
+html[data-arsip-theme] #root .ps-card,
+html[data-arsip-theme] #root .pk-card,
+html[data-arsip-theme] #root .ap-card,
+html[data-arsip-theme] #root .gy-mine,
+html[data-arsip-theme] #root .fb-mine,
+html[data-arsip-theme] #root .ps-mine,
+html[data-arsip-theme] #root .pk-mine,
+html[data-arsip-theme] #root .ap-mine,
+html[data-arsip-theme] #root .gy-panel,
+html[data-arsip-theme] #root .fb-panel,
+html[data-arsip-theme] #root .ps-panel,
+html[data-arsip-theme] #root .pk-panel,
+html[data-arsip-theme] #root .ap-panel,
+html[data-arsip-theme] #root .gy-banner,
+html[data-arsip-theme] #root .fb-banner,
+html[data-arsip-theme] #root .ps-banner,
+html[data-arsip-theme] #root .pk-banner,
+html[data-arsip-theme] #root .ap-banner{padding:14px 16px !important}
+html[data-arsip-theme] #root .gy-card,
+html[data-arsip-theme] #root .fb-card,
+html[data-arsip-theme] #root .ps-card,
+html[data-arsip-theme] #root .pk-card,
+html[data-arsip-theme] #root .ap-card{gap:10px !important}
+html[data-arsip-theme] #root .gy-t,
+html[data-arsip-theme] #root .fb-t,
+html[data-arsip-theme] #root .ps-t,
+html[data-arsip-theme] #root .pk-t,
+html[data-arsip-theme] #root .ap-t,
+html[data-arsip-theme] #root .gy-h2,
+html[data-arsip-theme] #root .fb-h2,
+html[data-arsip-theme] #root .ps-h2,
+html[data-arsip-theme] #root .pk-h2,
+html[data-arsip-theme] #root .ap-h2,
+html[data-arsip-theme] #root .gy-hbook,
+html[data-arsip-theme] #root .fb-hbook,
+html[data-arsip-theme] #root .ps-hbook,
+html[data-arsip-theme] #root .pk-hbook,
+html[data-arsip-theme] #root .ap-hbook{color:var(--p-text) !important;font-weight:700 !important;margin-top:0 !important;letter-spacing:0 !important}
+html[data-arsip-theme] #root .gy-num,
+html[data-arsip-theme] #root .fb-num,
+html[data-arsip-theme] #root .ps-num,
+html[data-arsip-theme] #root .pk-num,
+html[data-arsip-theme] #root .ap-num{width:36px !important;height:36px !important;border-radius:50% !important;background:var(--p-tint) !important;color:var(--p-primary) !important;font-weight:700 !important;font-size:13px !important}
+html[data-arsip-theme] #root .gy-rank,
+html[data-arsip-theme] #root .fb-rank,
+html[data-arsip-theme] #root .ps-rank,
+html[data-arsip-theme] #root .pk-rank,
+html[data-arsip-theme] #root .ap-rank{border-radius:50% !important;background:var(--p-tint) !important;color:var(--p-primary) !important;border:0 !important}
+html[data-arsip-theme] #root .gy-top,
+html[data-arsip-theme] #root .fb-top,
+html[data-arsip-theme] #root .ps-top,
+html[data-arsip-theme] #root .pk-top,
+html[data-arsip-theme] #root .ap-top{align-items:center !important}
+html[data-arsip-theme] #root .gy-syn,
+html[data-arsip-theme] #root .fb-syn,
+html[data-arsip-theme] #root .ps-syn,
+html[data-arsip-theme] #root .pk-syn,
+html[data-arsip-theme] #root .ap-syn{color:var(--p-text) !important;font-size:14.5px !important;line-height:1.55 !important;margin-top:0 !important}
+html[data-arsip-theme] #root [class*="gy-b-"],
+html[data-arsip-theme] #root [class*="fb-b-"],
+html[data-arsip-theme] #root [class*="ps-b-"],
+html[data-arsip-theme] #root [class*="pk-b-"],
+html[data-arsip-theme] #root [class*="ap-b-"]{border-radius:999px !important;background:var(--p-tint) !important;color:var(--p-primary) !important;border-color:transparent !important;font-weight:600 !important}
+html[data-arsip-theme] #root .gy-pages,
+html[data-arsip-theme] #root .fb-pages,
+html[data-arsip-theme] #root .ps-pages,
+html[data-arsip-theme] #root .pk-pages,
+html[data-arsip-theme] #root .ap-pages{background:var(--fb-button) !important;color:var(--p-text) !important;border:0 !important;border-radius:999px !important;font-weight:600 !important}
+html[data-arsip-theme] #root .gy-a b,
+html[data-arsip-theme] #root .fb-a b,
+html[data-arsip-theme] #root .ps-a b,
+html[data-arsip-theme] #root .pk-a b,
+html[data-arsip-theme] #root .ap-a b{color:var(--p-text) !important}
+html[data-arsip-theme] #root .gy-id,
+html[data-arsip-theme] #root .fb-id,
+html[data-arsip-theme] #root .ps-id,
+html[data-arsip-theme] #root .pk-id,
+html[data-arsip-theme] #root .ap-id{color:var(--p-primary) !important;font-weight:600 !important}
+html[data-arsip-theme] #root .gy-day,
+html[data-arsip-theme] #root .fb-day,
+html[data-arsip-theme] #root .ps-day,
+html[data-arsip-theme] #root .pk-day,
+html[data-arsip-theme] #root .ap-day{background:var(--p-tint) !important;color:var(--p-primary) !important;border-color:transparent !important}
+html[data-arsip-theme] #root .gy-actions,
+html[data-arsip-theme] #root .fb-actions,
+html[data-arsip-theme] #root .ps-actions,
+html[data-arsip-theme] #root .pk-actions,
+html[data-arsip-theme] #root .ap-actions{border-top:1px solid var(--p-border) !important;padding-top:10px !important;margin-top:3px !important;gap:6px !important}
+html[data-arsip-theme] #root .gy-btn,
+html[data-arsip-theme] #root .fb-btn,
+html[data-arsip-theme] #root .ps-btn,
+html[data-arsip-theme] #root .pk-btn,
+html[data-arsip-theme] #root .ap-btn,
+html[data-arsip-theme] #root .gy-pickbtn,
+html[data-arsip-theme] #root .fb-pickbtn,
+html[data-arsip-theme] #root .ps-pickbtn,
+html[data-arsip-theme] #root .pk-pickbtn,
+html[data-arsip-theme] #root .ap-pickbtn,
+html[data-arsip-theme] #root .gy-pagebtn,
+html[data-arsip-theme] #root .fb-pagebtn,
+html[data-arsip-theme] #root .ps-pagebtn,
+html[data-arsip-theme] #root .pk-pagebtn,
+html[data-arsip-theme] #root .ap-pagebtn,
+html[data-arsip-theme] #root .gy-refresh,
+html[data-arsip-theme] #root .fb-refresh,
+html[data-arsip-theme] #root .ps-refresh,
+html[data-arsip-theme] #root .pk-refresh,
+html[data-arsip-theme] #root .ap-refresh,
+html[data-arsip-theme] #root .gy-morebtn,
+html[data-arsip-theme] #root .fb-morebtn,
+html[data-arsip-theme] #root .ps-morebtn,
+html[data-arsip-theme] #root .pk-morebtn,
+html[data-arsip-theme] #root .ap-morebtn,
+html[data-arsip-theme] #root .gy-roll,
+html[data-arsip-theme] #root .fb-roll,
+html[data-arsip-theme] #root .ps-roll,
+html[data-arsip-theme] #root .pk-roll,
+html[data-arsip-theme] #root .ap-roll,
+html[data-arsip-theme] #root .gy-reset,
+html[data-arsip-theme] #root .fb-reset,
+html[data-arsip-theme] #root .ps-reset,
+html[data-arsip-theme] #root .pk-reset,
+html[data-arsip-theme] #root .ap-reset{background:var(--fb-blue) !important;border:1px solid var(--fb-blue) !important;color:#fff !important;border-radius:6px !important;font-weight:600 !important;box-shadow:none !important;text-decoration:none !important}
+html[data-arsip-theme] #root .gy-btn.alt,
+html[data-arsip-theme] #root .gy-btn.gy-altread,
+html[data-arsip-theme] #root .gy-btn.gy-copy,
+html[data-arsip-theme] #root .gy-pickbtn.sec,
+html[data-arsip-theme] #root .gy-refresh.alt,
+html[data-arsip-theme] #root .gy-tool,
+html[data-arsip-theme] #root .gy-clear,
+html[data-arsip-theme] #root .gy-more-syn,
+html[data-arsip-theme] #root .gy-linkbtn,
+html[data-arsip-theme] #root .gy-toggle,
+html[data-arsip-theme] #root .gy-extra-trigger,
+html[data-arsip-theme] #root .fb-btn.alt,
+html[data-arsip-theme] #root .fb-btn.gy-altread,
+html[data-arsip-theme] #root .fb-btn.gy-copy,
+html[data-arsip-theme] #root .fb-pickbtn.sec,
+html[data-arsip-theme] #root .fb-refresh.alt,
+html[data-arsip-theme] #root .fb-tool,
+html[data-arsip-theme] #root .fb-clear,
+html[data-arsip-theme] #root .fb-more-syn,
+html[data-arsip-theme] #root .fb-linkbtn,
+html[data-arsip-theme] #root .fb-toggle,
+html[data-arsip-theme] #root .fb-extra-trigger,
+html[data-arsip-theme] #root .ps-btn.alt,
+html[data-arsip-theme] #root .ps-btn.gy-altread,
+html[data-arsip-theme] #root .ps-btn.gy-copy,
+html[data-arsip-theme] #root .ps-pickbtn.sec,
+html[data-arsip-theme] #root .ps-refresh.alt,
+html[data-arsip-theme] #root .ps-tool,
+html[data-arsip-theme] #root .ps-clear,
+html[data-arsip-theme] #root .ps-more-syn,
+html[data-arsip-theme] #root .ps-linkbtn,
+html[data-arsip-theme] #root .ps-toggle,
+html[data-arsip-theme] #root .ps-extra-trigger,
+html[data-arsip-theme] #root .pk-btn.alt,
+html[data-arsip-theme] #root .pk-btn.gy-altread,
+html[data-arsip-theme] #root .pk-btn.gy-copy,
+html[data-arsip-theme] #root .pk-pickbtn.sec,
+html[data-arsip-theme] #root .pk-refresh.alt,
+html[data-arsip-theme] #root .pk-tool,
+html[data-arsip-theme] #root .pk-clear,
+html[data-arsip-theme] #root .pk-more-syn,
+html[data-arsip-theme] #root .pk-linkbtn,
+html[data-arsip-theme] #root .pk-toggle,
+html[data-arsip-theme] #root .pk-extra-trigger,
+html[data-arsip-theme] #root .ap-btn.alt,
+html[data-arsip-theme] #root .ap-btn.gy-altread,
+html[data-arsip-theme] #root .ap-btn.gy-copy,
+html[data-arsip-theme] #root .ap-pickbtn.sec,
+html[data-arsip-theme] #root .ap-refresh.alt,
+html[data-arsip-theme] #root .ap-tool,
+html[data-arsip-theme] #root .ap-clear,
+html[data-arsip-theme] #root .ap-more-syn,
+html[data-arsip-theme] #root .ap-linkbtn,
+html[data-arsip-theme] #root .ap-toggle,
+html[data-arsip-theme] #root .ap-extra-trigger,
+html[data-arsip-theme] #root .cl-copy,
+html[data-arsip-theme] .cl-copy,
+html[data-arsip-theme] #root .xs-synbtn,
+html[data-arsip-theme] #root .xs-more,
+html[data-arsip-theme] #root .xs-toggle,
+html[data-arsip-theme] #root .xs-pill{background:var(--fb-button) !important;border:1px solid transparent !important;color:var(--p-text) !important;border-radius:6px !important;font-weight:600 !important;box-shadow:none !important;filter:none !important;text-decoration:none !important}
+html[data-arsip-theme] #root .gy-btn.alt.on,
+html[data-arsip-theme] #root .gy-btn.read.on,
+html[data-arsip-theme] #root .gy-btn.done-btn.on,
+html[data-arsip-theme] #root .gy-btn.gy-copy.done,
+html[data-arsip-theme] #root .gy-pickbtn.sec.on,
+html[data-arsip-theme] #root .gy-toggle.on,
+html[data-arsip-theme] #root .gy-extra-trigger.on,
+html[data-arsip-theme] #root .fb-btn.alt.on,
+html[data-arsip-theme] #root .fb-btn.read.on,
+html[data-arsip-theme] #root .fb-btn.done-btn.on,
+html[data-arsip-theme] #root .fb-btn.gy-copy.done,
+html[data-arsip-theme] #root .fb-pickbtn.sec.on,
+html[data-arsip-theme] #root .fb-toggle.on,
+html[data-arsip-theme] #root .fb-extra-trigger.on,
+html[data-arsip-theme] #root .ps-btn.alt.on,
+html[data-arsip-theme] #root .ps-btn.read.on,
+html[data-arsip-theme] #root .ps-btn.done-btn.on,
+html[data-arsip-theme] #root .ps-btn.gy-copy.done,
+html[data-arsip-theme] #root .ps-pickbtn.sec.on,
+html[data-arsip-theme] #root .ps-toggle.on,
+html[data-arsip-theme] #root .ps-extra-trigger.on,
+html[data-arsip-theme] #root .pk-btn.alt.on,
+html[data-arsip-theme] #root .pk-btn.read.on,
+html[data-arsip-theme] #root .pk-btn.done-btn.on,
+html[data-arsip-theme] #root .pk-btn.gy-copy.done,
+html[data-arsip-theme] #root .pk-pickbtn.sec.on,
+html[data-arsip-theme] #root .pk-toggle.on,
+html[data-arsip-theme] #root .pk-extra-trigger.on,
+html[data-arsip-theme] #root .ap-btn.alt.on,
+html[data-arsip-theme] #root .ap-btn.read.on,
+html[data-arsip-theme] #root .ap-btn.done-btn.on,
+html[data-arsip-theme] #root .ap-btn.gy-copy.done,
+html[data-arsip-theme] #root .ap-pickbtn.sec.on,
+html[data-arsip-theme] #root .ap-toggle.on,
+html[data-arsip-theme] #root .ap-extra-trigger.on{background:var(--p-tint) !important;border-color:transparent !important;color:var(--p-primary) !important}
+html[data-arsip-theme] #root .gy-pagebtn:not(.on),
+html[data-arsip-theme] #root .fb-pagebtn:not(.on),
+html[data-arsip-theme] #root .ps-pagebtn:not(.on),
+html[data-arsip-theme] #root .pk-pagebtn:not(.on),
+html[data-arsip-theme] #root .ap-pagebtn:not(.on){background:var(--fb-button) !important;border-color:transparent !important;color:var(--p-text) !important}
+html[data-arsip-theme] .xf-pill{background:var(--fb-button) !important;border-color:transparent !important;color:var(--p-text) !important;font-weight:600 !important;border-radius:999px !important}
+html[data-arsip-theme] .xf-pill.on,
+html[data-arsip-theme] .xf-pill.xf-sort.on{background:var(--p-tint) !important;border-color:transparent !important;color:var(--p-primary) !important}
+@media(hover:hover){html[data-arsip-theme] #root .gy-btn:not(.alt):not(.gy-altread):not(.gy-copy):not(.read.on):not(.done-btn.on):hover,html[data-arsip-theme] #root .gy-pickbtn:not(.sec):hover,html[data-arsip-theme] #root .gy-pagebtn.on:hover,html[data-arsip-theme] #root .gy-refresh:not(.alt):hover,html[data-arsip-theme] #root .gy-morebtn:hover,html[data-arsip-theme] #root .fb-btn:not(.alt):not(.gy-altread):not(.gy-copy):not(.read.on):not(.done-btn.on):hover,html[data-arsip-theme] #root .fb-pickbtn:not(.sec):hover,html[data-arsip-theme] #root .fb-pagebtn.on:hover,html[data-arsip-theme] #root .fb-refresh:not(.alt):hover,html[data-arsip-theme] #root .fb-morebtn:hover,html[data-arsip-theme] #root .ps-btn:not(.alt):not(.gy-altread):not(.gy-copy):not(.read.on):not(.done-btn.on):hover,html[data-arsip-theme] #root .ps-pickbtn:not(.sec):hover,html[data-arsip-theme] #root .ps-pagebtn.on:hover,html[data-arsip-theme] #root .ps-refresh:not(.alt):hover,html[data-arsip-theme] #root .ps-morebtn:hover,html[data-arsip-theme] #root .pk-btn:not(.alt):not(.gy-altread):not(.gy-copy):not(.read.on):not(.done-btn.on):hover,html[data-arsip-theme] #root .pk-pickbtn:not(.sec):hover,html[data-arsip-theme] #root .pk-pagebtn.on:hover,html[data-arsip-theme] #root .pk-refresh:not(.alt):hover,html[data-arsip-theme] #root .pk-morebtn:hover,html[data-arsip-theme] #root .ap-btn:not(.alt):not(.gy-altread):not(.gy-copy):not(.read.on):not(.done-btn.on):hover,html[data-arsip-theme] #root .ap-pickbtn:not(.sec):hover,html[data-arsip-theme] #root .ap-pagebtn.on:hover,html[data-arsip-theme] #root .ap-refresh:not(.alt):hover,html[data-arsip-theme] #root .ap-morebtn:hover,html[data-arsip-theme] #root .xs-read:hover{background:#166FE5 !important;border-color:#166FE5 !important;color:#fff !important}
+html[data-arsip-theme] #root a:not([class]):hover,html[data-arsip-theme] .dp-xfoot a:hover{color:var(--p-primary-dark)!important}}
+html[data-arsip-theme] #root a:not([class]){color:var(--p-primary) !important}
+html[data-arsip-theme] .xs-panel{color:var(--p-text) !important}
+html[data-arsip-theme] .xs-card{background:var(--p-surface) !important;color:var(--p-text) !important;border:0 !important;border-radius:8px !important;box-shadow:var(--fb-shadow) !important;padding:14px 16px !important;margin-bottom:10px !important}
+html[data-arsip-theme] .xs-title,
+html[data-arsip-theme] .xs-head h2,
+html[data-arsip-theme] .xs-syn,
+html[data-arsip-theme] .xs-author b{color:var(--p-text) !important;margin-top:0 !important}
+html[data-arsip-theme] .xs-orig,
+html[data-arsip-theme] .xs-meta,
+html[data-arsip-theme] .xs-note,
+html[data-arsip-theme] .xs-empty,
+html[data-arsip-theme] .xs-head span,
+html[data-arsip-theme] .xs-author,
+html[data-arsip-theme] .xs-where-label,
+html[data-arsip-theme] .xf-empty{color:var(--p-muted) !important}
+html[data-arsip-theme] .xs-badge,
+html[data-arsip-theme] .xs-badge.here{background:var(--p-tint) !important;color:var(--p-primary) !important}
+html[data-arsip-theme] .xs-read,
+html[data-arsip-theme] .xs-pages{background:var(--fb-blue) !important;border-color:var(--fb-blue) !important;color:#fff !important;border-radius:6px !important;font-weight:600 !important}
+html[data-arsip-theme] .xs-pill{border-radius:999px !important}
+html[data-arsip-theme] .cl-copy.done{background:var(--p-tint) !important;color:var(--p-primary) !important}
+html[data-arsip-theme] #root .gy-summary,
+html[data-arsip-theme] #root .fb-summary,
+html[data-arsip-theme] #root .ps-summary,
+html[data-arsip-theme] #root .pk-summary,
+html[data-arsip-theme] #root .ap-summary{position:sticky !important;top:100px !important;padding:10px 12px !important;background:var(--p-tint) !important;color:var(--p-text) !important}
+html[data-arsip-theme] #root .gy-suggest,
+html[data-arsip-theme] #root .fb-suggest,
+html[data-arsip-theme] #root .ps-suggest,
+html[data-arsip-theme] #root .pk-suggest,
+html[data-arsip-theme] #root .ap-suggest,
+html[data-arsip-theme] #root .gy-extra-menu,
+html[data-arsip-theme] #root .fb-extra-menu,
+html[data-arsip-theme] #root .ps-extra-menu,
+html[data-arsip-theme] #root .pk-extra-menu,
+html[data-arsip-theme] #root .ap-extra-menu{border:1px solid var(--p-border) !important;box-shadow:0 4px 16px rgba(0,0,0,.2) !important}
+html[data-arsip-theme] #root .gy-empty,
+html[data-arsip-theme] #root .fb-empty,
+html[data-arsip-theme] #root .ps-empty,
+html[data-arsip-theme] #root .pk-empty,
+html[data-arsip-theme] #root .ap-empty{color:var(--p-muted) !important;padding:22px 14px !important}
+html[data-arsip-theme] #root .gy-msg,
+html[data-arsip-theme] #root .gy-why,
+html[data-arsip-theme] #root .gy-snip,
+html[data-arsip-theme] #root .gy-hist,
+html[data-arsip-theme] #root .gy-sumitem,
+html[data-arsip-theme] #root .gy-extra-item,
+html[data-arsip-theme] #root .fb-msg,
+html[data-arsip-theme] #root .fb-why,
+html[data-arsip-theme] #root .fb-snip,
+html[data-arsip-theme] #root .fb-hist,
+html[data-arsip-theme] #root .fb-sumitem,
+html[data-arsip-theme] #root .fb-extra-item,
+html[data-arsip-theme] #root .ps-msg,
+html[data-arsip-theme] #root .ps-why,
+html[data-arsip-theme] #root .ps-snip,
+html[data-arsip-theme] #root .ps-hist,
+html[data-arsip-theme] #root .ps-sumitem,
+html[data-arsip-theme] #root .ps-extra-item,
+html[data-arsip-theme] #root .pk-msg,
+html[data-arsip-theme] #root .pk-why,
+html[data-arsip-theme] #root .pk-snip,
+html[data-arsip-theme] #root .pk-hist,
+html[data-arsip-theme] #root .pk-sumitem,
+html[data-arsip-theme] #root .pk-extra-item,
+html[data-arsip-theme] #root .ap-msg,
+html[data-arsip-theme] #root .ap-why,
+html[data-arsip-theme] #root .ap-snip,
+html[data-arsip-theme] #root .ap-hist,
+html[data-arsip-theme] #root .ap-sumitem,
+html[data-arsip-theme] #root .ap-extra-item{background-color:var(--p-tint-2) !important;color:var(--p-text) !important;border-color:var(--p-border) !important}
+html[data-arsip-theme] #root dialog,
+html[data-arsip-theme] #root [role="dialog"]{background:var(--p-surface) !important;color:var(--p-text) !important;border-color:var(--p-border) !important}
+html[data-arsip-theme] #root table,
+html[data-arsip-theme] #root td,
+html[data-arsip-theme] #root th{color:var(--p-text) !important;border-color:var(--p-border) !important}
+html[data-arsip-theme] #root .gy-book,
+html[data-arsip-theme] #root .fb-book,
+html[data-arsip-theme] #root .ps-book,
+html[data-arsip-theme] #root .pk-book,
+html[data-arsip-theme] #root .ap-book{border-radius:6px !important}
+html[data-arsip-theme] .dp-xfoot{width:min(680px,100%) !important;max-width:680px !important;margin:0 auto !important;padding:12px 16px !important;background:var(--p-surface) !important;border:0 !important;border-radius:8px !important;box-shadow:var(--fb-shadow) !important;color:var(--p-muted) !important}
+html[data-arsip-theme] .dp-xfoot-links a{color:var(--p-primary) !important}
+html[data-arsip-theme] .dp-xfoot-links span[aria-current="page"]{color:var(--p-text) !important}
+html[data-arsip-theme] .dp-xfoot-rule{background:var(--p-border) !important;width:100% !important}
+html[data-arsip-theme] .dp-xfoot-note{color:var(--p-muted) !important}
+
+@media(max-width:680px){
+ html[data-arsip-theme] #root :is(.gy-wrap,.fb-wrap,.ps-wrap,.pk-wrap,.ap-wrap){padding-top:8px}
+ html[data-arsip-theme] #root :is(.gy-hero,.gy-sec,.gy-card,.gy-mine,.gy-filters,.fb-hero,.fb-card,.fb-panel,.ps-hero,.ps-card,.ps-panel,.pk-hero,.pk-card,.pk-panel,.pk-banner,.ap-hero,.ap-card,.ap-panel,.xs-card){border-radius:0}
+ html[data-arsip-theme] #root :is(.gy-search,.fb-search,.ps-search,.pk-search,.ap-search,.gy-tools,.xf-bar){padding-left:12px;padding-right:12px}
+ html[data-arsip-theme] .dp-xfoot{border-radius:0}
+}
+@media(min-width:681px){
+ html[data-arsip-theme] #root :is(.gy-wrap,.fb-wrap,.ps-wrap,.pk-wrap,.ap-wrap){max-width:704px;padding-left:12px;padding-right:12px}
+ html[data-arsip-theme] #root .gy-grid{grid-template-columns:1fr}
+}
+
+
+/* Layout and contrast corrections */
+html[data-arsip-theme] #root .gy-list > li::before,
+html[data-arsip-theme] #root .gy-list > li::after {content:none !important;display:none !important;}
+html[data-arsip-theme] #root .gy-list,
+html[data-arsip-theme] #root .gy-list > li {list-style:none !important;}
+html[data-arsip-theme] #root .gy-badge {text-decoration:none !important;}
+
+html[data-arsip-theme] #root span:is(.gy-ico,.fb-ico,.ps-ico,.pk-ico,.ap-ico) {
+ width:18px !important;height:18px !important;flex:0 0 18px !important;
+ display:inline-block !important;font-size:0 !important;color:transparent !important;
+ background:var(--p-muted) !important;
+ -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='10.8' cy='10.8' r='6.8'/%3E%3Cpath d='m16 16 5 5'/%3E%3C/svg%3E") center/contain no-repeat !important;
+ mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='10.8' cy='10.8' r='6.8'/%3E%3Cpath d='m16 16 5 5'/%3E%3C/svg%3E") center/contain no-repeat !important;
+}
+html[data-arsip-theme] #root :is(.fb-panel,.ps-panel,.ap-panel,.pk-panel) :is(.fb-searchbox,.ps-searchbox,.ap-searchbox,.pk-searchbox) {
+ background:var(--fb-input) !important;box-shadow:none !important;
+}
+html[data-arsip-theme] #root input:is(.fb-num,.ps-num,.pk-num,.ap-num,.gy-num),
+html[data-arsip-theme] #root input[type="number"] {
+ width:100% !important;min-width:0 !important;height:auto !important;flex:1 1 0 !important;
+ display:block !important;padding:8px 10px !important;border-radius:8px !important;
+ background:var(--fb-button) !important;color:var(--p-text) !important;
+ border:1px solid var(--p-border) !important;font-size:14px !important;font-weight:400 !important;
+}
+html[data-arsip-theme] #root .pk-author {
+ background:var(--p-surface) !important;color:var(--p-text) !important;
+ border:0 !important;border-radius:8px !important;box-shadow:var(--fb-shadow) !important;
+}
+html[data-arsip-theme] #root .gy-champ {padding-bottom:12px !important;color:var(--p-text) !important;}
+html[data-arsip-theme] #root [class*="-kicker"] {text-decoration:none !important;}
+
+@media(max-width:680px){
+ html[data-arsip-theme] #root :is(.fb-wrap,.ps-wrap,.pk-wrap,.ap-wrap) > :not(.fb-hero,.ps-hero,.pk-hero,.ap-hero,.fb-card,.ps-card,.pk-card,.ap-card,.fb-panel,.ps-panel,.pk-panel,.ap-panel,.pk-banner,.fb-search,.ps-search,.pk-search,.ap-search,.gy-search) {
+   margin-left:12px !important;margin-right:12px !important;
+ }
+ html[data-arsip-theme] #root :is(.fb-wrap,.ps-wrap,.pk-wrap,.ap-wrap) > :is(.fb-back,.ps-back,.pk-back,.ap-back,a) {
+   margin-left:12px !important;
+ }
+}

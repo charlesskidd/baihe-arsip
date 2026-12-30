@@ -339,7 +339,7 @@
       "article.xf-sort-hidden{display:none !important}",
       ".xf-native-more-hidden{display:none !important}",
       ".xf-empty{margin:8px 0 0;font-size:13.5px;color:var(--p-muted)}",
-      "@media (prefers-color-scheme: dark){.xf-pill{background:var(--p-primary);border-color:var(--p-primary);color:var(--p-primary)}.xf-pill.on{background:var(--p-primary);border-color:var(--p-primary);color:var(--p-on-primary)}.xf-pill.xf-sort.on{background:var(--p-primary);border-color:var(--p-primary);color:var(--p-on-primary)}.xf-empty{color:var(--p-muted)}}"
+      "@media not all{.xf-pill{background:var(--p-primary);border-color:var(--p-primary);color:var(--p-primary)}.xf-pill.on{background:var(--p-primary);border-color:var(--p-primary);color:var(--p-on-primary)}.xf-pill.xf-sort.on{background:var(--p-primary);border-color:var(--p-primary);color:var(--p-on-primary)}.xf-empty{color:var(--p-muted)}}"
     ].join("\n");
     document.head.appendChild(st);
   }

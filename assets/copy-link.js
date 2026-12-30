@@ -269,7 +269,7 @@
       ".cl-wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px}",
       ".cl-wrap>a{flex:1 1 240px;min-width:0}",
       ".cl-copy.cl-inwrap{align-self:center;margin:0 4px 6px 0}",
-      "@media (prefers-color-scheme: dark){.cl-copy{filter:brightness(1.25)}}"
+      "@media not all{.cl-copy{filter:brightness(1.25)}}"
     ].join("\n");
     (document.head || document.documentElement).appendChild(st);
   }
