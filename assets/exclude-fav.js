@@ -319,6 +319,7 @@
   function countInfo() {
     var el = document.querySelector("#root .gy-count");
     var t = el ? el.textContent || "" : "";
+    if (el && el.__xfOriginal !== undefined) t = t.replace(/Menampilkan\s+[\d.]+/, "Menampilkan " + el.__xfOriginal);
     var m = t.match(/Menampilkan\s+([\d.]+)\s+dari\s+([\d.]+)/i);
     if (!m) return null;
     return { shown: parseInt(m[1].replace(/\./g, ""), 10), total: parseInt(m[2].replace(/\./g, ""), 10) };
@@ -335,6 +336,8 @@
       ".xf-pill .xf-n{font-weight:800;opacity:.9}",
       ".xf-pill.xf-sort.on{background:var(--p-primary);border-color:var(--p-primary);color:var(--p-on-primary)}",
       "article.xf-fav-hidden{display:none !important}",
+      "article.xf-sort-hidden{display:none !important}",
+      ".xf-native-more-hidden{display:none !important}",
       ".xf-empty{margin:8px 0 0;font-size:13.5px;color:var(--p-muted)}",
       "@media (prefers-color-scheme: dark){.xf-pill{background:var(--p-primary);border-color:var(--p-primary);color:var(--p-primary)}.xf-pill.on{background:var(--p-primary);border-color:var(--p-primary);color:var(--p-on-primary)}.xf-pill.xf-sort.on{background:var(--p-primary);border-color:var(--p-primary);color:var(--p-on-primary)}.xf-empty{color:var(--p-muted)}}"
     ].join("\n");
@@ -389,6 +392,10 @@
         sortBtn.id = "xf-sort-btn";
         sortBtn.setAttribute("aria-pressed", "false");
         sortBtn.addEventListener("click", function () {
+          if (sortLimit === null) {
+            var available = cards().filter(function (c) { return !hiddenByFilter(c); });
+            sortLimit = available.length || 50;
+          }
           sortLikes = !sortLikes;
           apply();
         });
@@ -487,6 +494,100 @@
     });
   }
 
+  var sortLimit = null;
+  function updateSortPaging(list) {
+    var grid = document.querySelector("#root .gy-grid");
+    var wrap = document.getElementById("xf-sort-more");
+    var count = document.querySelector("#root .gy-count");
+    var native = nextButton();
+
+    if (sortLimit === null) return;
+
+    var ordered = list.slice();
+    if (sortLikes) {
+      ordered = [];
+      var grids = [];
+      list.forEach(function (c) { if (grids.indexOf(c.parentNode) < 0) grids.push(c.parentNode); });
+      grids.forEach(function (g) {
+        var group = list.filter(function (c) { return c.parentNode === g; });
+        group.sort(function (x, y) { return (parseInt(x.style.order, 10) || 0) - (parseInt(y.style.order, 10) || 0); });
+        ordered = ordered.concat(group);
+      });
+    }
+    var eligible = ordered.filter(function (c) { return !hiddenByFilter(c); });
+    var shown = 0;
+    ordered.forEach(function (c) {
+      var hide = false;
+      if (!hiddenByFilter(c)) {
+        hide = shown >= sortLimit;
+        if (!hide) shown++;
+      }
+      if (c.classList.contains("xf-sort-hidden") !== hide) c.classList.toggle("xf-sort-hidden", hide);
+    });
+
+    if (count) {
+      var nodes = Array.prototype.slice.call(count.childNodes);
+      for (var i = 0; i < nodes.length; i++) {
+        var node = nodes[i];
+        if (node.nodeType !== 3) continue;
+        var value = node.nodeValue || "";
+        var previous = i > 0 ? nodes[i - 1].nodeValue || "" : "";
+        if (/^Menampilkan\s*$/.test(previous) && /^[\d.]+$/.test(value.trim())) {
+          if (node.__xfSet !== value) node.__xfOriginal = value;
+          var nextValue = String(shown);
+          node.__xfSet = nextValue;
+          if (value !== nextValue) node.nodeValue = nextValue;
+          count.__xfOriginal = node.__xfOriginal;
+          break;
+        }
+        if (/Menampilkan\s+[\d.]+/.test(value)) {
+          var originalMatch = value.match(/Menampilkan\s+([\d.]+)/);
+          if (node.__xfSet !== value) node.__xfOriginal = originalMatch[1];
+          var updated = value.replace(/Menampilkan\s+[\d.]+/, "Menampilkan " + shown);
+          node.__xfSet = updated;
+          if (value !== updated) node.nodeValue = updated;
+          count.__xfOriginal = node.__xfOriginal;
+          break;
+        }
+      }
+    }
+
+    var remaining = eligible.length - shown;
+    var hasMore = remaining > 0 || !!native;
+    Array.prototype.forEach.call(document.querySelectorAll("#root .xf-native-more-hidden"), function (b) {
+      if (b !== native) b.classList.remove("xf-native-more-hidden");
+    });
+    if (native) native.classList.add("xf-native-more-hidden");
+
+    if (!wrap) {
+      wrap = document.createElement("div");
+      wrap.id = "xf-sort-more";
+      wrap.style.cssText = "text-align:center;margin:16px 0 0";
+      var more = document.createElement("button");
+      more.type = "button";
+      more.className = "gy-btn gy-read";
+      more.addEventListener("click", function () {
+        sortLimit += 50;
+        desired = Math.max(desired, sortLimit);
+        var currentList = cards();
+        var hiddenCount = currentList.filter(function (c) { return c.classList.contains("xf-sort-hidden"); }).length;
+        var nb = nextButton();
+        if (nb && hiddenCount === 0) {
+          programmatic = true;
+          nb.click();
+          setTimeout(function () { programmatic = false; schedule(); }, 30);
+        }
+        apply();
+      });
+      wrap.appendChild(more);
+    }
+    if (grid && wrap.previousElementSibling !== grid) grid.parentNode.insertBefore(wrap, grid.nextSibling);
+    var display = hasMore ? "" : "none";
+    if (wrap.style.display !== display) wrap.style.display = display;
+    var text = "Tampilkan " + (remaining > 0 ? Math.min(50, remaining) : 50) + " lagi";
+    if (wrap.firstChild.textContent !== text) wrap.firstChild.textContent = text;
+  }
+
   function updateLabel(list) {
     if (!btn) return;
     var fav = 0;
@@ -545,6 +646,7 @@
         c.classList.toggle("xf-fav-hidden", (active && showFavPill && fav) || (qwActive && qw));
       });
       applySort(list);
+      updateSortPaging(list);
       updateLabel(list);
       updateQwLabel(list);
       updateSortLabel();
@@ -580,6 +682,16 @@
       desired += 50;
     }
   }, true);
+
+  document.addEventListener("click", function (ev) {
+    if (sortLimit === null || programmatic) return;
+    var t = ev.target && ev.target.closest ? ev.target.closest("#root button") : null;
+    if (!t || t.closest(".xf-bar") || t.closest("#xf-sort-more")) return;
+    if (t.classList.contains("gy-chip") || t.hasAttribute("aria-pressed")) {
+      sortLimit = 50;
+      schedule();
+    }
+  });
 
   function publishFilterState() {
     // Beri tahu halaman peringkat (React) agar jumlah novel per genre ikut dihitung ulang.
