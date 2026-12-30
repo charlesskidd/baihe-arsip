@@ -141,7 +141,7 @@ function App() {
         lineNumber: 54,
         columnNumber: 110
       }, this),
-      jsxDEV("a", { className: "gy-back", href: "https://charlesskidd.github.io/grokbotarsip/", target: "_top", children: "\u2039 Kembali ke Daftar Pustaka Utama" }, void 0, false, {
+      jsxDEV("a", { className: "gy-back", href: "https://charlesskidd.github.io/baihe-scroll/", target: "_top", children: "\u2039 Kembali ke Baihe Scroll" }, void 0, false, {
         fileName: "source.canvas.tsx",
         lineNumber: 52,
         columnNumber: 858
