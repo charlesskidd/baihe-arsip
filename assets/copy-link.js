@@ -231,6 +231,12 @@
   }
 
   function attach(card) {
+    if (card.querySelector && card.querySelector(".ra-actions")) {
+      var old = card.__clBtn;
+      if (old && old.isConnected) old.remove();
+      card.__clBtn = null;
+      return;
+    }
     var info = pick(card);
     var btn = existingBtn(card);
     if (!info) { if (btn) btn.remove(); return; }

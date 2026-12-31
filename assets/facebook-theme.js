@@ -45,6 +45,13 @@
   });
   window.addEventListener("pageshow", function () { apply(read()); });
 
+  if (!document.querySelector('meta[http-equiv="refresh"]')) {
+    var readable = document.createElement("script");
+    readable.src = new URL("assets/readable.js?v=rapi1", base).href;
+    readable.defer = true;
+    document.head.appendChild(readable);
+  }
+
   function focusSearch() {
     var input = document.querySelector('#root [class$="-searchbox"] input, #root input[type="search"], #root input[type="text"], #root input:not([type])');
     if (!input) {

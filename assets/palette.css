@@ -803,3 +803,83 @@ html[data-arsip-theme] #root [class*="-kicker"] {text-decoration:none !important
    margin-left:12px !important;
  }
 }
+
+/* Bacaan yang lebih nyaman dan tombol novel */
+html[data-arsip-theme] .ra-source,
+html[data-arsip-theme] .ra-old {display:none !important;}
+html[data-arsip-theme] .ra-prose {
+ display:block;box-sizing:border-box;width:100%;min-width:0;
+ margin:10px 0 12px !important;padding:0;
+ color:var(--p-text) !important;font-size:15px !important;line-height:1.75 !important;
+ text-align:left;white-space:normal !important;overflow-wrap:anywhere;
+}
+html[data-arsip-theme] .ra-prose[hidden] {display:none !important;}
+html[data-arsip-theme] .ra-prose > p {
+ display:block;margin:0 0 12px !important;padding:0 !important;
+ font-size:15px !important;line-height:1.75 !important;font-weight:inherit;
+ color:inherit !important;text-indent:0;overflow-wrap:anywhere;
+}
+html[data-arsip-theme] .ra-prose > p:last-child {margin-bottom:0 !important;}
+html[data-arsip-theme] .ra-description {
+ display:block;font-size:15px !important;line-height:1.75 !important;
+ margin-top:6px !important;overflow-wrap:anywhere;
+}
+html[data-arsip-theme] #root :is(.gy-hero,.fb-hero,.ps-hero,.pk-hero,.ap-hero,.gy-sec,.gy-mine,.fb-mine,.ps-mine,.pk-mine,.ap-mine,.fb-panel,.ps-panel,.pk-panel,.ap-panel,.gy-card,.fb-card,.ps-card,.pk-card,.ap-card),
+html[data-arsip-theme] .xs-card {padding:18px 16px !important;box-sizing:border-box;}
+html[data-arsip-theme] #root :is(.gy-grid,.fb-grid,.ps-grid,.pk-grid,.ap-grid) {gap:14px !important;}
+html[data-arsip-theme] #root .ra-card {min-width:0;gap:12px !important;margin-bottom:12px;}
+html[data-arsip-theme] #root :is(.gy-card,.fb-card,.ps-card,.pk-card) :is(.gy-t,.fb-t,.ps-t,.pk-t) {
+ line-height:1.4 !important;overflow-wrap:anywhere;
+}
+html[data-arsip-theme] :is(.ra-card) :is(.gy-a,.fb-a,.ps-a,.pk-a,.xs-author) {
+ font-size:14px !important;line-height:1.5 !important;
+}
+html[data-arsip-theme] #root .ap-work {padding:14px 12px !important;margin-bottom:12px;flex-wrap:wrap;}
+html[data-arsip-theme] #root .ap-wb {flex:1 1 0;min-width:0;}
+html[data-arsip-theme] #root .ap-hitem {flex-wrap:wrap;}
+html[data-arsip-theme] #root .fb-hitem {flex-wrap:wrap;padding:14px 4px;}
+html[data-arsip-theme] #root .fb-htext {flex:1 1 200px;min-width:0;}
+html[data-arsip-theme] #root .gy-list > li {padding-top:4px;padding-bottom:4px;}
+html[data-arsip-theme] .ra-actionbox {
+ display:flex !important;flex-wrap:wrap !important;gap:8px !important;
+ margin-top:14px !important;padding-top:12px !important;
+ border-top:1px solid var(--p-border) !important;min-width:0;
+}
+html[data-arsip-theme] .ra-actions {
+ display:flex;flex-wrap:wrap;gap:8px;width:100%;min-width:0;
+ margin:14px 0 0;padding:12px 0 0;border-top:1px solid var(--p-border);
+ box-sizing:border-box;grid-column:1 / -1;flex:1 0 100%;
+}
+html[data-arsip-theme] .ra-actionbox > .ra-actions {
+ display:contents;
+}
+html[data-arsip-theme] .ra-actions .ra-btn,
+html[data-arsip-theme] .ra-actionbox .ra-btn {
+ box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;
+ min-height:40px;max-width:100%;padding:9px 12px;margin:0;
+ border:1px solid var(--p-border) !important;border-radius:8px !important;
+ background:var(--fb-button,var(--p-tint-2)) !important;
+ color:var(--p-text) !important;font-family:inherit;font-size:13.5px !important;
+ font-weight:600;line-height:1.3 !important;text-align:center;text-decoration:none !important;
+ cursor:pointer;white-space:normal;overflow-wrap:anywhere;
+}
+html[data-arsip-theme] .ra-actions .ra-primary,
+html[data-arsip-theme] .ra-actionbox .ra-primary {
+ background:#1877F2 !important;border-color:#1877F2 !important;color:#fff !important;
+}
+html[data-arsip-theme] .ra-btn:focus-visible {outline:2px solid var(--p-primary);outline-offset:2px;}
+html[data-arsip-theme] #ra-toast {
+ position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:2147483000;
+ padding:10px 16px;border-radius:8px;background:var(--p-text);color:var(--p-surface);
+ box-shadow:0 4px 16px rgba(0,0,0,.22);font:600 14px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+ pointer-events:none;
+}
+html[data-arsip-theme] #ra-toast[hidden]{display:none !important;}
+@media(max-width:480px){
+ html[data-arsip-theme] .ra-actions .ra-btn,
+ html[data-arsip-theme] .ra-actionbox .ra-btn {flex:1 1 42%;}
+}
+@media(min-width:681px){
+ html[data-arsip-theme] #root :is(.gy-hero,.fb-hero,.ps-hero,.pk-hero,.ap-hero,.gy-card,.fb-card,.ps-card,.pk-card,.ap-card),
+ html[data-arsip-theme] .xs-card {padding:22px 24px !important;}
+}
