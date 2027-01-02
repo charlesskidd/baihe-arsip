@@ -883,3 +883,8 @@ html[data-arsip-theme] #ra-toast[hidden]{display:none !important;}
  html[data-arsip-theme] #root :is(.gy-hero,.fb-hero,.ps-hero,.pk-hero,.ap-hero,.gy-card,.fb-card,.ps-card,.pk-card,.ap-card),
  html[data-arsip-theme] .xs-card {padding:22px 24px !important;}
 }
+
+html .ra-old,html[data-arsip-theme] .ra-old{display:none!important}
+html .ra-actions,html[data-arsip-theme] .ra-actions,html[data-arsip-theme] .ra-actionbox>.ra-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;width:100%;box-sizing:border-box;grid-column:1/-1;flex:1 0 100%}
+html .ra-actions .ra-btn,html[data-arsip-theme] .ra-actions .ra-btn{min-width:0;padding:7px 4px;width:100%}
+[data-two-hint]:not([data-two-hint=""]):after{content:attr(data-two-hint);display:block;margin-top:6px;font-size:13px;opacity:.7;font-weight:400}

@@ -47,7 +47,7 @@
 
   if (!document.querySelector('meta[http-equiv="refresh"]')) {
     var readable = document.createElement("script");
-    readable.src = new URL("assets/readable.js?v=rapi1", base).href;
+    readable.src = new URL("assets/readable.js?v=dua20270102", base).href;
     readable.defer = true;
     document.head.appendChild(readable);
   }

@@ -359,7 +359,7 @@
     if(st.sig!==sig){
       st.out.textContent="";
       if(d.url){
-        st.out.appendChild(link("Buka Tautan ↗",d.url,true));
+        st.out.appendChild(link("Baca",d.url,true));
         var cp=document.createElement("button");
         cp.type="button";cp.className="ra-btn ra-copy";cp.textContent="Salin Tautan";
         cp.addEventListener("click",function(e){
@@ -369,23 +369,51 @@
         });
         st.out.appendChild(cp);
       }
-      if(d.twin)st.out.appendChild(link("Cari Kembaran ↗",d.twin,false));
-      if(d.author)st.out.appendChild(link("Atlas Penulis ↗",GACHA+"penulis.html?q="+encodeURIComponent(d.author)+"&exact=1",false));
       st.sig=sig;
     }
     card.classList.add("ra-card");
-    // Sembunyikan hanya tombol baca/salin yang berulang; pertahankan tautan edisi lain.
-    card.querySelectorAll("a[href],button").forEach(function(el){
+    card.querySelectorAll("a[href],button,summary").forEach(function(el){
       if(el.closest(".ra-actions,.ra-prose")||el.closest(CARDS)!==card)return;
+      var label=clean(el.textContent), aria=clean(el.getAttribute("aria-label"));
+      if(/tutup|^×$|^✕$/i.test(label+" "+aria))return;
       var hide=false;
-      if(d.url && el.tagName==="A" && d.anchors.indexOf(el)>=0 && normalize(el.getAttribute("href"))===d.url){
-        hide=!!(d.box&&d.box.contains(el));
+      if(d.url&&el.tagName==="A"){
+        hide=d.anchors.indexOf(el)>=0 ||
+          /^(Baca|Buka|Tonton|Nonton|Cari Kembaran|Atlas Penulis|Cek di 52shuku)/i.test(label);
+        // Judul yang membuka detail tetap dapat diketuk.
+        if(!hide && d.box && d.box.contains(el) && !el.closest(".xs-where"))hide=true;
       }
-      if(d.url && el.tagName==="BUTTON"){
-        var label=clean(el.textContent)+" "+(el.getAttribute("aria-label")||"");
-        hide=el.matches(".gy-copy,.cl-copy")||/salin\s+tautan|tautan\s+tersalin/i.test(label);
+      if(d.url&&el.tagName!=="A"){
+        hide=el.matches(".gy-copy,.cl-copy,.xs-synbtn,[class*=-more-syn]")||
+          /salin|simpan|tersimpan|mau dibaca|banding|kembaran|atlas penulis|kocok lagi|cek di 52|sinopsis lengkap|ringkas sinopsis|lihat sinopsis|tampilkan selengkapnya|baca selengkapnya/i.test(label+" "+aria);
       }
       if(hide!==el.classList.contains("ra-old"))el.classList.toggle("ra-old",hide);
+      if(hide&&el.tagName!=="A"&&(el.matches(".xs-synbtn,[class*=-more-syn]")||/sinopsis lengkap|ringkas sinopsis|lihat sinopsis|tampilkan selengkapnya/i.test(label))){
+        var syn=Array.prototype.find.call(card.querySelectorAll(SYN),function(x){return x.closest(CARDS)===card;});
+        var original=syn;
+        if(syn&&syn.nextElementSibling&&syn.nextElementSibling.classList.contains("ra-prose"))syn=syn.nextElementSibling;
+        [card.querySelector(".gy-t,.fb-t,.pk-t,.ps-t,.xs-title,.ap-wt,.fb-htext > b,h3,h4"),syn].forEach(function(target){
+          if(!target)return;
+          target._twoExpand=el;
+          if(target.dataset.twoExpand)return;
+          target.dataset.twoExpand="1";
+          target.tabIndex=0;
+          target.style.cursor="pointer";
+          target.addEventListener("click",function(e){
+            if(e.target.closest("a,button"))return;
+            e.stopPropagation();
+            if(target._twoExpand&&target._twoExpand.isConnected)target._twoExpand.click();
+          });
+          target.addEventListener("keydown",function(e){
+            if(e.key==="Enter"||e.key===" "){e.preventDefault();if(target._twoExpand)target._twoExpand.click();}
+          });
+        });
+        if(syn){
+          var expanded=/ringkas|sembunyikan/i.test(label)||el.getAttribute("aria-expanded")==="true"||(original&&!original.hidden&&el.matches(".xs-synbtn"));
+          var text=expanded?"":"Ketuk untuk baca lengkap";
+          if(syn.getAttribute("data-two-hint")!==text)syn.setAttribute("data-two-hint",text);
+        }
+      }
     });
     if(d.box)d.box.classList.add("ra-actionbox");
   }

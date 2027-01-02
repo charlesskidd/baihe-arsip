@@ -237,7 +237,7 @@
     }).join("");
     var favBadge = b.fav ? '<span class="xs-badge">Favorit #' + esc(b.fav) + "</span>" : "";
     var hereBadge = here ? '<span class="xs-badge here">Ditemukan di rak ini</span>' : "";
-    var read = b.u ? '<a class="xs-read" href="' + esc(b.u) + '" target="_blank" rel="noopener">Baca di 52shuku ↗</a>' : ((b.x && b.x[0]) ? '<a class="xs-read" href="' + esc(b.x[0]) + '" target="_blank" rel="noopener">Buka sumber ↗</a>' : "");
+    var read = b.u ? '<a class="xs-read" href="' + esc(b.u) + '" target="_blank" rel="noopener">Baca</a>' : ((b.x && b.x[0]) ? '<a class="xs-read" href="' + esc(b.x[0]) + '" target="_blank" rel="noopener">Baca</a>' : "");
     var pageLabel = pagePillLabel(b.info);
     var meta = [b.g, infoWithoutLength(b.info)].filter(Boolean).join(" · ");
     return '<article class="xs-card" data-id="' + esc(b.id) + '">' +
