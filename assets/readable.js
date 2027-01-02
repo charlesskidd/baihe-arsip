@@ -151,7 +151,7 @@
       if (/(^|\.)jjwxc\.net$/i.test(u.hostname)) {
         var m = u.pathname.match(/\/book2\/(\d+)/i);
         var id = m ? m[1] : u.searchParams.get("novelid");
-        if (id && /^\d+$/.test(id)) return "https://m.jjwxc.net/book2/" + id + "/1";
+        if (id && /^\d+$/.test(id)) return "https://m.jjwxc.net/book2/" + id;
       }
       return u.href;
     } catch (e) { return ""; }
@@ -186,7 +186,7 @@
   function loadLookup() {
     if (loading || lookup) return;
     loading = true;
-    fetch(new URL("data/reader-actions.json.gz?v=rapi1",base).href)
+    fetch(new URL("data/reader-actions.json.gz?v=link20270102",base).href)
       .then(function (r) { if (!r.ok) throw new Error("Indeks tidak tersedia"); return r.arrayBuffer(); })
       .then(function (buf) {
         var bytes = new Uint8Array(buf);
@@ -205,7 +205,7 @@
       var u=urls[i];
       var m=u.match(/^https?:\/\/(?:www\.)?52shuku\.net\/(.+)$/i);
       if (m) {
-        var key=m[1].replace(/[?#].*$/, "").replace(/\.html$/, "");
+        var key=m[1].replace(/[?#].*$/, "").replace(/\.html$/, "").replace(/_\d+$/, "");
         if (lookup.urls[key]) return lookup.urls[key];
       }
       if (lookup.extra[u]) return lookup.extra[u];
@@ -263,7 +263,7 @@
     var id=str(b.sid)||str(b.id);
     if(!id && card.matches(".xs-card"))id=str(card.getAttribute("data-id"));
 
-    var jjUrl=all.map(function(u){return u.match(/^https?:\/\/m\.jjwxc\.net\/book2\/(\d+)\/1$/i);}).find(Boolean);
+    var jjUrl=all.map(function(u){return u.match(/^https?:\/\/m\.jjwxc\.net\/book2\/(\d+)(?:\/\d+)?$/i);}).find(Boolean);
     var jjId=id.match(/^jj[-:](\d+)$/);
     var target="", custom=false;
     if(jjUrl || jjId)target="jj:"+(jjUrl?jjUrl[1]:jjId[1]);
@@ -359,7 +359,7 @@
     if(st.sig!==sig){
       st.out.textContent="";
       if(d.url){
-        st.out.appendChild(link("Baca",d.url,true));
+        st.out.appendChild(link(/jjwxc\.net/i.test(d.url)?"Baca di JJWXC":(/52shuku\.net/i.test(d.url)?"Baca di 52shuku":"Baca"),d.url,true));
         var cp=document.createElement("button");
         cp.type="button";cp.className="ra-btn ra-copy";cp.textContent="Salin Tautan";
         cp.addEventListener("click",function(e){

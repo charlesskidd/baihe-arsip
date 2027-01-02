@@ -77,7 +77,7 @@ function statusClass(s) {
   return "gy-b gy-b-stop";
 }
 function fullUrl(u) {
-  return /^https?:/.test(u) ? u : "https://www.52shuku.net/gl/" + u + ".html";
+  return /^https?:/.test(u) ? u : "https://www.52shuku.net/gl/" + u + "_2.html";
 }
 function linkPair(lk) {
   return typeof lk === "string" ? ["Baca di 52shuku \u2197", fullUrl(lk)] : [lk[0], fullUrl(lk[1])];

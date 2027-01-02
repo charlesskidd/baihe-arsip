@@ -241,7 +241,7 @@
             var b = {};
             keys.forEach(function (k, i) { b[k] = (k === "y" || k === "o" || k === "a" || k === "t") ? unsyn(row[i]) : row[i]; });
             var u = b.u || "";
-            b._url = /^https?:/.test(u) ? u : (u ? "https://www.52shuku.net/gl/" + u + ".html" : "");
+            b._url = /^https?:/.test(u) ? u : (u ? "https://www.52shuku.net/gl/" + u + "_2.html" : "");
             b._shelf = shelves[b.s];
             b._tr = (b.tr || []).map(function (i) { return tropes[i]; });
             var k = slugOf(b._url);
