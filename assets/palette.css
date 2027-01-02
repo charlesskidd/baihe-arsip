@@ -888,3 +888,87 @@ html .ra-old,html[data-arsip-theme] .ra-old{display:none!important}
 html .ra-actions,html[data-arsip-theme] .ra-actions,html[data-arsip-theme] .ra-actionbox>.ra-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;width:100%;box-sizing:border-box;grid-column:1/-1;flex:1 0 100%}
 html .ra-actions .ra-btn,html[data-arsip-theme] .ra-actions .ra-btn{min-width:0;padding:7px 4px;width:100%}
 [data-two-hint]:not([data-two-hint=""]):after{content:attr(data-two-hint);display:block;margin-top:6px;font-size:13px;opacity:.7;font-weight:400}
+
+/* ===== Gaya Twitter + sentuhan Baihe JJWXC · Facebook (tw1) ===== */
+:root,html[data-arsip-theme]{--tw-brand:#1877F2;--tw-brand-dark:#166FE5;--tw-bg:#F0F2F5;--tw-card:#FFFFFF;--tw-line:#E4E6EB;--tw-ink:#050505;--tw-muted:#65676B;--tw-tint:#E7F3FF;--tw-shadow:0 1px 2px rgba(0,0,0,.08),0 6px 18px rgba(24,119,242,.06)}
+html[data-arsip-theme="dark"]{--tw-brand:#2D88FF;--tw-brand-dark:#4599FF;--tw-bg:#18191A;--tw-card:#242526;--tw-line:#3A3B3C;--tw-ink:#E4E6EB;--tw-muted:#B0B3B8;--tw-tint:#263951;--tw-shadow:0 1px 2px rgba(0,0,0,.35)}
+html[data-arsip-theme],html[data-arsip-theme] body{background:var(--tw-bg)!important}
+
+/* Header ala Baihe JJWXC */
+html[data-arsip-theme] .arsip-fb-header{background:rgba(255,255,255,.97)!important;border-bottom:1px solid var(--tw-line)!important;box-shadow:none!important;backdrop-filter:blur(10px)}
+html[data-arsip-theme="dark"] .arsip-fb-header{background:rgba(36,37,38,.97)!important}
+html[data-arsip-theme] .arsip-fb-header::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#1877F2,#4aa3ff)}
+html[data-arsip-theme] .arsip-fb-bar{height:auto!important;max-width:820px!important;padding:10px 14px 8px!important;gap:10px!important;justify-content:flex-start!important}
+html[data-arsip-theme] .arsip-fb-brand{gap:8px!important;color:var(--tw-ink)!important}
+html[data-arsip-theme] .arsip-fb-logo{width:33px!important;height:33px!important;border-radius:9px 9px 9px 3px!important;box-shadow:0 4px 12px rgba(24,119,242,.25)}
+html[data-arsip-theme] .arsip-fb-brandname{font-size:19px!important;font-weight:800!important;letter-spacing:-.03em!important;color:var(--tw-ink)!important}
+html[data-arsip-theme] .arsip-fb-brandname em{font-style:normal;color:var(--tw-brand)}
+html[data-arsip-theme] .arsip-fb-search{display:flex;flex:1;min-width:0;align-items:center;border:1px solid var(--tw-line);background:var(--tw-card);border-radius:10px;padding:2px;transition:border-color .15s,box-shadow .15s}
+html[data-arsip-theme] .arsip-fb-search:focus-within{border-color:var(--tw-brand);box-shadow:0 0 0 3px rgba(24,119,242,.16)}
+html[data-arsip-theme] .arsip-fb-search input{border:0!important;outline:0;background:transparent!important;min-width:0;width:100%;padding:7px 8px 7px 10px!important;font:inherit;font-size:13px!important;color:var(--tw-ink)!important;border-radius:8px;height:auto!important}
+html[data-arsip-theme] .arsip-fb-search input::-webkit-search-cancel-button{-webkit-appearance:none}
+html[data-arsip-theme] .arsip-fb-search>button{border:0;background:var(--tw-brand);color:#fff;border-radius:7px;padding:0 11px;height:30px;font:inherit;font-size:12px;font-weight:700;cursor:pointer}
+html[data-arsip-theme] .arsip-fb-search>button:hover{background:var(--tw-brand-dark)}
+html[data-arsip-theme] .arsip-fb-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+html[data-arsip-theme] .arsip-fb-icon{border-radius:999px!important;background:var(--tw-card)!important;border:1px solid var(--tw-line)!important}
+html[data-arsip-theme] .arsip-fb-nav{height:auto!important;max-width:820px!important;border-top:0!important;display:grid!important;grid-template-columns:repeat(3,1fr);gap:4px;padding:0 12px 8px!important}
+html[data-arsip-theme] .arsip-fb-nav a,html[data-arsip-theme] .arsip-fb-nav button{border-bottom:0!important;border-radius:999px!important;padding:7px 8px!important;font-size:12.5px!important;font-weight:700!important;color:var(--tw-ink)!important;gap:6px!important;transition:background .15s,color .15s}
+html[data-arsip-theme] .arsip-fb-nav svg{width:16px!important;height:16px!important}
+html[data-arsip-theme] .arsip-fb-nav a:hover,html[data-arsip-theme] .arsip-fb-nav button:hover{background:var(--tw-tint)!important;color:var(--tw-brand)!important}
+html[data-arsip-theme] .arsip-fb-nav .active{background:var(--tw-brand)!important;color:#fff!important;box-shadow:0 4px 12px rgba(24,119,242,.25)}
+@media (max-width:370px){html[data-arsip-theme] .arsip-fb-bar{flex-wrap:wrap}html[data-arsip-theme] .arsip-fb-search{order:3;flex-basis:100%}html[data-arsip-theme] .arsip-fb-controls{margin-left:auto}}
+@media (min-width:650px){html[data-arsip-theme] .arsip-fb-nav{display:flex!important;gap:8px}html[data-arsip-theme] .arsip-fb-nav a{flex:none!important;padding:7px 16px!important;font-size:13px!important}html[data-arsip-theme] .arsip-fb-search{max-width:420px;margin-left:auto}}
+
+/* Kartu & panel: putih bersih, sudut membulat, garis lembut */
+html[data-arsip-theme] #root :is([class$="-hero"],[class$="-banner"]){background:var(--tw-card)!important;border:1px solid var(--tw-line)!important;border-radius:20px!important;box-shadow:var(--tw-shadow)!important;position:relative;overflow:hidden}
+html[data-arsip-theme] #root :is([class$="-hero"],[class$="-banner"])::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,#1877F2,#4aa3ff);pointer-events:none}
+html[data-arsip-theme] #root [class$="-kicker"]{color:var(--tw-brand)!important;letter-spacing:.12em!important;font-weight:800!important;text-transform:uppercase}
+html[data-arsip-theme] #root :is([class$="-sub"],[class$="-desc"],[class$="-lead"]){font-size:15px!important;line-height:1.75!important}
+html[data-arsip-theme] #root :is([class$="-stat"],[class$="-kpi"]){background:var(--tw-tint)!important;border-color:transparent!important;border-radius:14px!important}
+html[data-arsip-theme] #root :is(details,[class$="-card"],[class$="-sec"]){border-radius:16px}
+html[data-arsip-theme] #root details{background:var(--tw-card);border-color:var(--tw-line)!important;box-shadow:var(--tw-shadow)}
+html[data-arsip-theme] #root :is([class$="-chip"],[class$="-tag"],[class*="-chip "],[class*="-tag "]){border-radius:999px!important}
+
+/* Sinopsis */
+html[data-arsip-theme] :is(.ra-prose,.ra-syn,[class$="-syn"],[class$="-synopsis"]){font-size:15px!important;line-height:1.8!important}
+html[data-arsip-theme] :is(.ra-prose,.ra-syn,[class$="-syn"],[class$="-synopsis"]) p+p{margin-top:12px!important}
+
+
+/* ===== Gaya keseluruhan Baihe JJWXC · warna Facebook (jj1) ===== */
+html[data-arsip-theme],html[data-arsip-theme] body{background:#FFFFFF!important}
+html[data-arsip-theme="dark"],html[data-arsip-theme="dark"] body{background:#18191A!important}
+html[data-arsip-theme] .arsip-fb-header::before{display:none!important}
+html[data-arsip-theme] #root :is(.gy-hero,.gy-banner,[class$="-hero"]){background:linear-gradient(135deg,#E7F3FF,#F5FAFF 55%,#FFFFFF)!important;border:1px solid #D3E6FB!important;border-radius:22px!important;box-shadow:0 8px 22px rgba(22,48,51,.06)!important;padding:24px 20px 18px!important}
+html[data-arsip-theme] #root :is(.gy-hero,.gy-banner,[class$="-hero"])::before{display:none!important}
+html[data-arsip-theme="dark"] #root :is(.gy-hero,.gy-banner,[class$="-hero"]){background:linear-gradient(135deg,#1E2A3A,#242526)!important;border-color:#2F4663!important}
+html[data-arsip-theme] #root [class$="-kicker"]{font-size:10px!important;letter-spacing:.14em!important;color:#1877F2!important}
+html[data-arsip-theme] #root .gy-hero .gy-title{font-size:clamp(30px,8.5vw,40px)!important;line-height:1.12!important;letter-spacing:-.04em!important;font-weight:700!important}
+html[data-arsip-theme] #root :is(.gy-sub,.ra-prose,.ra-prose p){font-size:15px!important;line-height:1.75!important}
+html[data-arsip-theme] #root .gy-stats{display:grid!important;grid-template-columns:repeat(3,1fr)!important;gap:0!important;margin-top:22px!important;padding-top:16px!important;border-top:1px solid #E4E6EB!important;background:transparent!important;border-left:0!important;border-right:0!important;border-bottom:0!important}
+html[data-arsip-theme] #root .gy-stat{background:transparent!important;border:0!important;border-radius:0!important;padding:0 6px 0 12px!important;text-align:left!important;box-shadow:none!important}
+html[data-arsip-theme] #root .gy-stat+.gy-stat{border-left:1px solid #E4E6EB!important}
+html[data-arsip-theme] #root .gy-stat b{display:block;font-size:26px!important;line-height:1.15!important;font-weight:700!important}
+html[data-arsip-theme] #root .gy-stat span{font-size:11px!important}
+html[data-arsip-theme="dark"] #root .gy-stats,html[data-arsip-theme="dark"] #root .gy-stat+.gy-stat{border-color:#3E4042!important}
+
+/* Bagian & kartu novel: garis aksen kiri ala Rak Genre */
+html[data-arsip-theme] #root :is(.gy-sec,details){background:#FFFFFF!important;border:1px solid #E4E6EB!important;border-left:4px solid #1877F2!important;border-radius:14px!important;box-shadow:none!important;transition:transform .15s,box-shadow .15s}
+html[data-arsip-theme] #root :is(.gy-sec,details):hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(0,0,0,.07)!important}
+html[data-arsip-theme] #root :is(.gy-card,.ra-card){background:#FFFFFF!important;border:1px solid #E4E6EB!important;border-radius:15px!important;box-shadow:0 8px 22px rgba(22,48,51,.06)!important}
+html[data-arsip-theme="dark"] #root :is(.gy-sec,details,.gy-card,.ra-card){background:#242526!important;border-color:#3E4042!important}
+html[data-arsip-theme="dark"] #root :is(.gy-sec,details){border-left-color:#2D88FF!important}
+html[data-arsip-theme] #root .gy-hdesc{font-size:14px!important;line-height:1.7!important}
+html[data-arsip-theme] #root .gy-badge{background:#E7F3FF!important;color:#1877F2!important;border:1px solid #D3E6FB!important;border-radius:999px!important}
+
+/* Pencarian, chip, tombol */
+html[data-arsip-theme] #root .gy-searchbox{border-radius:10px!important;background:#FFFFFF!important;border:1px solid #E4E6EB!important}
+html[data-arsip-theme] #root .gy-flabel{font-size:10px!important;font-weight:800!important;letter-spacing:.05em!important;text-transform:uppercase}
+html[data-arsip-theme] #root :is(.gy-chip,.gy-tag){background:#FFFFFF!important;border:1px solid #E4E6EB!important;border-radius:100px!important;font-weight:700!important;color:#050505!important}
+html[data-arsip-theme] #root :is(.gy-chip,.gy-tag):hover:not(.on){background:#E7F3FF!important;color:#166FE5!important}
+html[data-arsip-theme] #root :is(.gy-chip,.gy-tag).on{background:#1877F2!important;border-color:#1877F2!important;color:#FFFFFF!important}
+html[data-arsip-theme="dark"] #root :is(.gy-chip,.gy-tag){background:#242526!important;border-color:#3E4042!important;color:#E4E6EB!important}
+html[data-arsip-theme="dark"] #root :is(.gy-chip,.gy-tag).on{background:#2D88FF!important;color:#FFFFFF!important}
+html[data-arsip-theme] #root :is(.gy-tool,.gy-btn,.xf-pill){border-radius:10px!important}
+html[data-arsip-theme] #root :is(.ra-btn,.ra-actions .ra-btn){border-radius:12px!important;min-height:44px}
+html[data-arsip-theme] #root .ra-actions .ra-primary,html[data-arsip-theme] #root .ra-primary{background:#1877F2!important;border-color:#1877F2!important;color:#FFFFFF!important}
+html[data-arsip-theme] #root .ra-syn,html[data-arsip-theme] #root .gy-syn{font-size:15px!important;line-height:1.8!important}

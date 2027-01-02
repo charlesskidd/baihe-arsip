@@ -76,10 +76,14 @@
       '<div class="arsip-fb-bar">' +
         '<a class="arsip-fb-brand" href="' + new URL("index.html", base).href + '">' +
           '<img class="arsip-fb-logo" src="' + new URL("favicon.svg?v=fb1", base).href + '" alt="" width="40" height="40">' +
-          '<span class="arsip-fb-brandname">Baihe Arsip</span>' +
+          '<span class="arsip-fb-brandname">Baihe <em>Arsip</em></span>' +
         '</a>' +
+        '<form class="arsip-fb-search" id="arsip-fb-form" role="search">' +
+          '<label class="arsip-fb-sr" for="arsip-fb-query">Cari novel</label>' +
+          '<input id="arsip-fb-query" type="search" placeholder="Cari judul, penulis, rak…" autocomplete="off">' +
+          '<button type="submit" aria-label="Cari">Cari</button>' +
+        '</form>' +
         '<div class="arsip-fb-controls">' +
-          '<button type="button" class="arsip-fb-icon" id="arsip-fb-search" aria-label="Cari novel" title="Cari novel">' + search + '</button>' +
           '<button type="button" class="arsip-fb-icon" id="arsip-fb-toggle" aria-label="Aktifkan mode gelap"></button>' +
         '</div>' +
       '</div>' +
@@ -106,7 +110,45 @@
       try { localStorage.setItem(KEY, next); } catch (e) {}
       apply(next);
     });
-    document.getElementById("arsip-fb-search").addEventListener("click", focusSearch);
+    var hq = document.getElementById("arsip-fb-query");
+    function pageInput() {
+      var list = document.querySelectorAll('#root [class$="-searchbox"] input, #root input[type="search"], #root input[type="text"], #root input:not([type])');
+      for (var i = 0; i < list.length; i++) { if (!list[i].disabled) return list[i]; }
+      return null;
+    }
+    function setValue(input, value) {
+      Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, "value").set.call(input, value);
+      input.dispatchEvent(new Event("input", { bubbles: true }));
+      input.dispatchEvent(new Event("change", { bubbles: true }));
+    }
+    var PENDING = "baihe-arsip-cari";
+    function runSearch(value, focus) {
+      var input = pageInput();
+      if (!input) return false;
+      setValue(input, value);
+      if (focus) focusSearch();
+      return true;
+    }
+    hq.addEventListener("input", function () { runSearch(hq.value, false); });
+    document.getElementById("arsip-fb-form").addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (runSearch(hq.value, true)) { hq.blur(); return; }
+      try { sessionStorage.setItem(PENDING, hq.value); } catch (err) {}
+      location.href = new URL("index.html", base).href;
+    });
+    document.addEventListener("input", function (e) {
+      if (e.target !== hq && e.target === pageInput()) hq.value = e.target.value;
+    });
+    var pendingQ = null;
+    try { pendingQ = sessionStorage.getItem(PENDING); if (pendingQ !== null) sessionStorage.removeItem(PENDING); } catch (e) {}
+    if (pendingQ !== null) {
+      var pq = 0;
+      var pt = setInterval(function () {
+        pq++;
+        if (pageInput()) { clearInterval(pt); hq.value = pendingQ; runSearch(pendingQ, true); }
+        else if (pq > 50) clearInterval(pt);
+      }, 100);
+    }
     apply(theme);
 
     if (location.hash === "#cari") {
